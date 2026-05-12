@@ -539,12 +539,12 @@
 <Data name="sequence"><value>2</value></Data>
 <Data name="place"><value>University of Glasgow</value></Data>
 <Data name="query"><value>University of Glasgow</value></Data>
-<Data name="latitude"><value>1.3076892</value></Data>
-<Data name="longitude"><value>103.7780353</value></Data>
+<Data name="latitude"><value>55.872121</value></Data>
+<Data name="longitude"><value>-4.2882</value></Data>
 <Data name="google_maps_url"><value>https://www.google.com/maps/search/?api=1&amp;query=University+of+Glasgow</value></Data>
 <Data name="source_text"><value>※ 9：00 University of Glasgow、TheMackintosh House、Hunterian Museum，野餐</value></Data>
 </ExtendedData>
-<Point><coordinates>103.7780353,1.3076892,0</coordinates></Point>
+<Point><coordinates>-4.2882,55.872121,0</coordinates></Point>
 </Placemark>
 <Placemark>
 <name>5/28 Day3-03 TheMackintosh House</name>
@@ -770,12 +770,12 @@
 <Data name="sequence"><value>13</value></Data>
 <Data name="place"><value>中央火車站</value></Data>
 <Data name="query"><value>Glasgow Central Station</value></Data>
-<Data name="latitude"><value>55.8607819</value></Data>
-<Data name="longitude"><value>-4.2586295</value></Data>
+<Data name="latitude"><value>55.859762</value></Data>
+<Data name="longitude"><value>-4.257633</value></Data>
 <Data name="google_maps_url"><value>https://www.google.com/maps/search/?api=1&amp;query=Glasgow+Central+Station</value></Data>
 <Data name="source_text"><value>The Lighthouse、Mackintosh Tower、中央火車站、</value></Data>
 </ExtendedData>
-<Point><coordinates>-4.2586295,55.8607819,0</coordinates></Point>
+<Point><coordinates>-4.257633,55.859762,0</coordinates></Point>
 </Placemark>
 <Placemark>
 <name>5/29 Day4-01 The OVO Hydro</name>
@@ -959,12 +959,12 @@
 <Data name="sequence"><value>5</value></Data>
 <Data name="place"><value>三姊妹山</value></Data>
 <Data name="query"><value>Three Sisters Glencoe Scotland</value></Data>
-<Data name="latitude"><value>55.7114483</value></Data>
-<Data name="longitude"><value>-4.9009129</value></Data>
+<Data name="latitude"><value>56.6687</value></Data>
+<Data name="longitude"><value>-4.9879</value></Data>
 <Data name="google_maps_url"><value>https://www.google.com/maps/search/?api=1&amp;query=Three+Sisters+Glencoe+Scotland</value></Data>
 <Data name="source_text"><value>※ 11：00行86Km Glencoe峽谷 三姊妹山，12：30起停留3hrs，野餐</value></Data>
 </ExtendedData>
-<Point><coordinates>-4.9009129,55.7114483,0</coordinates></Point>
+<Point><coordinates>-4.9879,56.6687,0</coordinates></Point>
 </Placemark>
 <Placemark>
 <name>5/30 Day5-06 Fort William</name>
@@ -1169,12 +1169,12 @@
 <Data name="sequence"><value>8</value></Data>
 <Data name="place"><value>Portree</value></Data>
 <Data name="query"><value>Portree Isle of Skye</value></Data>
-<Data name="latitude"><value>57.4178145</value></Data>
-<Data name="longitude"><value>-6.2099204</value></Data>
+<Data name="latitude"><value>57.412474</value></Data>
+<Data name="longitude"><value>-6.194992</value></Data>
 <Data name="google_maps_url"><value>https://www.google.com/maps/search/?api=1&amp;query=Portree+Isle+of+Skye</value></Data>
 <Data name="source_text"><value>※ 17：00行33Km Portree，進超市Co-op Food</value></Data>
 </ExtendedData>
-<Point><coordinates>-6.2099204,57.4178145,0</coordinates></Point>
+<Point><coordinates>-6.194992,57.412474,0</coordinates></Point>
 </Placemark>
 <Placemark>
 <name>6/01 Day7-01 The Old Man of Storr</name>
@@ -1211,12 +1211,12 @@
 <Data name="sequence"><value>2</value></Data>
 <Data name="place"><value>Loch Leathan Dam</value></Data>
 <Data name="query"><value>Loch Leathan Isle of Skye</value></Data>
-<Data name="latitude"><value>57.2816582</value></Data>
-<Data name="longitude"><value>-5.7158357</value></Data>
+<Data name="latitude"><value>57.5104</value></Data>
+<Data name="longitude"><value>-6.1771</value></Data>
 <Data name="google_maps_url"><value>https://www.google.com/maps/search/?api=1&amp;query=Loch+Leathan+Isle+of+Skye</value></Data>
 <Data name="source_text"><value>※ 行11Km，The Old Man of Storr，Loch Leathan Dam，3hrs。Kilt Rock裙岩瀑布</value></Data>
 </ExtendedData>
-<Point><coordinates>-5.7158357,57.2816582,0</coordinates></Point>
+<Point><coordinates>-6.1771,57.5104,0</coordinates></Point>
 </Placemark>
 <Placemark>
 <name>6/01 Day7-03 Kilt Rock裙岩瀑布</name>
@@ -1253,12 +1253,12 @@
 <Data name="sequence"><value>4</value></Data>
 <Data name="place"><value>Quiraing</value></Data>
 <Data name="query"><value>Quiraing Isle of Skye</value></Data>
-<Data name="latitude"><value>57.3630183</value></Data>
-<Data name="longitude"><value>-6.3023463</value></Data>
+<Data name="latitude"><value>57.6427</value></Data>
+<Data name="longitude"><value>-6.2657</value></Data>
 <Data name="google_maps_url"><value>https://www.google.com/maps/search/?api=1&amp;query=Quiraing+Isle+of+Skye</value></Data>
 <Data name="source_text"><value>※ 12：00行21Km Quiraing，午餐，停3hrs。</value></Data>
 </ExtendedData>
-<Point><coordinates>-6.3023463,57.3630183,0</coordinates></Point>
+<Point><coordinates>-6.2657,57.6427,0</coordinates></Point>
 </Placemark>
 <Placemark>
 <name>6/01 Day7-05 Fairy Glen</name>
@@ -1274,12 +1274,12 @@
 <Data name="sequence"><value>5</value></Data>
 <Data name="place"><value>Fairy Glen</value></Data>
 <Data name="query"><value>Fairy Glen Isle of Skye</value></Data>
-<Data name="latitude"><value>55.4917834</value></Data>
-<Data name="longitude"><value>-5.1010728</value></Data>
+<Data name="latitude"><value>57.5836</value></Data>
+<Data name="longitude"><value>-6.3412</value></Data>
 <Data name="google_maps_url"><value>https://www.google.com/maps/search/?api=1&amp;query=Fairy+Glen+Isle+of+Skye</value></Data>
 <Data name="source_text"><value>※ 15：30 行13Km Fairy Glen，Castle Ewen</value></Data>
 </ExtendedData>
-<Point><coordinates>-5.1010728,55.4917834,0</coordinates></Point>
+<Point><coordinates>-6.3412,57.5836,0</coordinates></Point>
 </Placemark>
 <Placemark>
 <name>6/01 Day7-06 Castle Ewen</name>
@@ -1316,12 +1316,12 @@
 <Data name="sequence"><value>7</value></Data>
 <Data name="place"><value>Portree</value></Data>
 <Data name="query"><value>Portree Isle of Skye</value></Data>
-<Data name="latitude"><value>57.4178145</value></Data>
-<Data name="longitude"><value>-6.2099204</value></Data>
+<Data name="latitude"><value>57.412474</value></Data>
+<Data name="longitude"><value>-6.194992</value></Data>
 <Data name="google_maps_url"><value>https://www.google.com/maps/search/?api=1&amp;query=Portree+Isle+of+Skye</value></Data>
 <Data name="source_text"><value>※ 17：30行25Km 回Portree</value></Data>
 </ExtendedData>
-<Point><coordinates>-6.2099204,57.4178145,0</coordinates></Point>
+<Point><coordinates>-6.194992,57.412474,0</coordinates></Point>
 </Placemark>
 <Placemark>
 <name>6/02 Day8-01 Dunvegan Castle</name>
@@ -1337,12 +1337,12 @@
 <Data name="sequence"><value>1</value></Data>
 <Data name="place"><value>Dunvegan Castle</value></Data>
 <Data name="query"><value>Dunvegan Castle Isle of Skye</value></Data>
-<Data name="latitude"><value>57.4141288</value></Data>
-<Data name="longitude"><value>-6.2081108</value></Data>
+<Data name="latitude"><value>57.4488</value></Data>
+<Data name="longitude"><value>-6.5894</value></Data>
 <Data name="google_maps_url"><value>https://www.google.com/maps/search/?api=1&amp;query=Dunvegan+Castle+Isle+of+Skye</value></Data>
 <Data name="source_text"><value>※ 行36Km Dunvegan Castle：</value></Data>
 </ExtendedData>
-<Point><coordinates>-6.2081108,57.4141288,0</coordinates></Point>
+<Point><coordinates>-6.5894,57.4488,0</coordinates></Point>
 </Placemark>
 <Placemark>
 <name>6/02 Day8-02 Neist Point</name>
@@ -1379,12 +1379,12 @@
 <Data name="sequence"><value>3</value></Data>
 <Data name="place"><value>Portree</value></Data>
 <Data name="query"><value>Portree Isle of Skye</value></Data>
-<Data name="latitude"><value>57.4178145</value></Data>
-<Data name="longitude"><value>-6.2099204</value></Data>
+<Data name="latitude"><value>57.412474</value></Data>
+<Data name="longitude"><value>-6.194992</value></Data>
 <Data name="google_maps_url"><value>https://www.google.com/maps/search/?api=1&amp;query=Portree+Isle+of+Skye</value></Data>
 <Data name="source_text"><value>※ 12：00行56Km 回Portree</value></Data>
 </ExtendedData>
-<Point><coordinates>-6.2099204,57.4178145,0</coordinates></Point>
+<Point><coordinates>-6.194992,57.412474,0</coordinates></Point>
 </Placemark>
 <Placemark>
 <name>6/02 Day8-04 Urquhart Castle</name>
@@ -1400,12 +1400,12 @@
 <Data name="sequence"><value>4</value></Data>
 <Data name="place"><value>Urquhart Castle</value></Data>
 <Data name="query"><value>Urquhart Castle Loch Ness</value></Data>
-<Data name="latitude"><value>57.3239648</value></Data>
-<Data name="longitude"><value>-4.4446256</value></Data>
+<Data name="latitude"><value>57.324</value></Data>
+<Data name="longitude"><value>-4.4427</value></Data>
 <Data name="google_maps_url"><value>https://www.google.com/maps/search/?api=1&amp;query=Urquhart+Castle+Loch+Ness</value></Data>
 <Data name="source_text"><value>※ 13：00行155Km 2.5hrs，Ness湖畔Urquhart Castle，已預約15：30進</value></Data>
 </ExtendedData>
-<Point><coordinates>-4.4446256,57.3239648,0</coordinates></Point>
+<Point><coordinates>-4.4427,57.324,0</coordinates></Point>
 </Placemark>
 <Placemark>
 <name>6/02 Day8-05 Inverness</name>
@@ -1904,12 +1904,12 @@
 <Data name="sequence"><value>4</value></Data>
 <Data name="place"><value>Smith Art Gallery &amp; Museum</value></Data>
 <Data name="query"><value>The Stirling Smith Art Gallery and Museum</value></Data>
-<Data name="latitude"><value>56.1190166</value></Data>
-<Data name="longitude"><value>-3.9463916</value></Data>
+<Data name="latitude"><value>56.1189</value></Data>
+<Data name="longitude"><value>-3.9464</value></Data>
 <Data name="google_maps_url"><value>https://www.google.com/maps/search/?api=1&amp;query=The+Stirling+Smith+Art+Gallery+and+Museum</value></Data>
 <Data name="source_text"><value>ofthe Holy Rude，Smith Art Gallery &amp; Museum，Bannockburn Heritage Center，</value></Data>
 </ExtendedData>
-<Point><coordinates>-3.9463916,56.1190166,0</coordinates></Point>
+<Point><coordinates>-3.9464,56.1189,0</coordinates></Point>
 </Placemark>
 <Placemark>
 <name>6/05 Day11-05 Bannockburn Heritage Center</name>
@@ -1925,12 +1925,12 @@
 <Data name="sequence"><value>5</value></Data>
 <Data name="place"><value>Bannockburn Heritage Center</value></Data>
 <Data name="query"><value>Bannockburn Visitor Centre</value></Data>
-<Data name="latitude"><value>57.8236451</value></Data>
-<Data name="longitude"><value>-4.0718316</value></Data>
+<Data name="latitude"><value>56.0922</value></Data>
+<Data name="longitude"><value>-3.9364</value></Data>
 <Data name="google_maps_url"><value>https://www.google.com/maps/search/?api=1&amp;query=Bannockburn+Visitor+Centre</value></Data>
 <Data name="source_text"><value>ofthe Holy Rude，Smith Art Gallery &amp; Museum，Bannockburn Heritage Center，</value></Data>
 </ExtendedData>
-<Point><coordinates>-4.0718316,57.8236451,0</coordinates></Point>
+<Point><coordinates>-3.9364,56.0922,0</coordinates></Point>
 </Placemark>
 <Placemark>
 <name>6/05 Day11-06 EDI機場</name>
@@ -2249,14 +2249,14 @@
 </Placemark>
 <Placemark>
 <name>6/07 Day13-01 Waverley Bridge</name>
-<styleUrl>#scotland-point</styleUrl>
-<description><![CDATA[<table><tr><td><b>日期</b></td><td>6/07 星期日</td></tr><tr><td><b>區域</b></td><td>蘇格蘭</td></tr><tr><td><b>路線</b></td><td>EDI機場→Copenhagen</td></tr><tr><td><b>順序</b></td><td>1</td></tr><tr><td><b>查詢名</b></td><td>Waverley Bridge Edinburgh</td></tr></table><p><a href="https://www.google.com/maps/search/?api=1&amp;query=Waverley+Bridge+Edinburgh">Google Maps</a></p>]]></description>
+<styleUrl>#denmark-point</styleUrl>
+<description><![CDATA[<table><tr><td><b>日期</b></td><td>6/07 星期日</td></tr><tr><td><b>區域</b></td><td>丹麥</td></tr><tr><td><b>路線</b></td><td>EDI機場→Copenhagen</td></tr><tr><td><b>順序</b></td><td>1</td></tr><tr><td><b>查詢名</b></td><td>Waverley Bridge Edinburgh</td></tr></table><p><a href="https://www.google.com/maps/search/?api=1&amp;query=Waverley+Bridge+Edinburgh">Google Maps</a></p>]]></description>
 <ExtendedData>
 <Data name="day_index"><value>14</value></Data>
 <Data name="date"><value>6/07</value></Data>
 <Data name="weekday"><value>星期日</value></Data>
 <Data name="day_label"><value>Day13</value></Data>
-<Data name="segment"><value>蘇格蘭</value></Data>
+<Data name="segment"><value>丹麥</value></Data>
 <Data name="route_title"><value>EDI機場→Copenhagen</value></Data>
 <Data name="sequence"><value>1</value></Data>
 <Data name="place"><value>Waverley Bridge</value></Data>
@@ -2270,14 +2270,14 @@
 </Placemark>
 <Placemark>
 <name>6/07 Day13-02 EDI機場</name>
-<styleUrl>#scotland-point</styleUrl>
-<description><![CDATA[<table><tr><td><b>日期</b></td><td>6/07 星期日</td></tr><tr><td><b>區域</b></td><td>蘇格蘭</td></tr><tr><td><b>路線</b></td><td>EDI機場→Copenhagen</td></tr><tr><td><b>順序</b></td><td>2</td></tr><tr><td><b>查詢名</b></td><td>Edinburgh Airport</td></tr></table><p><a href="https://www.google.com/maps/search/?api=1&amp;query=Edinburgh+Airport">Google Maps</a></p>]]></description>
+<styleUrl>#denmark-point</styleUrl>
+<description><![CDATA[<table><tr><td><b>日期</b></td><td>6/07 星期日</td></tr><tr><td><b>區域</b></td><td>丹麥</td></tr><tr><td><b>路線</b></td><td>EDI機場→Copenhagen</td></tr><tr><td><b>順序</b></td><td>2</td></tr><tr><td><b>查詢名</b></td><td>Edinburgh Airport</td></tr></table><p><a href="https://www.google.com/maps/search/?api=1&amp;query=Edinburgh+Airport">Google Maps</a></p>]]></description>
 <ExtendedData>
 <Data name="day_index"><value>14</value></Data>
 <Data name="date"><value>6/07</value></Data>
 <Data name="weekday"><value>星期日</value></Data>
 <Data name="day_label"><value>Day13</value></Data>
-<Data name="segment"><value>蘇格蘭</value></Data>
+<Data name="segment"><value>丹麥</value></Data>
 <Data name="route_title"><value>EDI機場→Copenhagen</value></Data>
 <Data name="sequence"><value>2</value></Data>
 <Data name="place"><value>EDI機場</value></Data>
@@ -2291,14 +2291,14 @@
 </Placemark>
 <Placemark>
 <name>6/07 Day13-03 Lufthavnen站</name>
-<styleUrl>#scotland-point</styleUrl>
-<description><![CDATA[<table><tr><td><b>日期</b></td><td>6/07 星期日</td></tr><tr><td><b>區域</b></td><td>蘇格蘭</td></tr><tr><td><b>路線</b></td><td>EDI機場→Copenhagen</td></tr><tr><td><b>順序</b></td><td>3</td></tr><tr><td><b>查詢名</b></td><td>Copenhagen Airport Lufthavnen Station</td></tr></table><p><a href="https://www.google.com/maps/search/?api=1&amp;query=Copenhagen+Airport+Lufthavnen+Station">Google Maps</a></p>]]></description>
+<styleUrl>#denmark-point</styleUrl>
+<description><![CDATA[<table><tr><td><b>日期</b></td><td>6/07 星期日</td></tr><tr><td><b>區域</b></td><td>丹麥</td></tr><tr><td><b>路線</b></td><td>EDI機場→Copenhagen</td></tr><tr><td><b>順序</b></td><td>3</td></tr><tr><td><b>查詢名</b></td><td>Copenhagen Airport Lufthavnen Station</td></tr></table><p><a href="https://www.google.com/maps/search/?api=1&amp;query=Copenhagen+Airport+Lufthavnen+Station">Google Maps</a></p>]]></description>
 <ExtendedData>
 <Data name="day_index"><value>14</value></Data>
 <Data name="date"><value>6/07</value></Data>
 <Data name="weekday"><value>星期日</value></Data>
 <Data name="day_label"><value>Day13</value></Data>
-<Data name="segment"><value>蘇格蘭</value></Data>
+<Data name="segment"><value>丹麥</value></Data>
 <Data name="route_title"><value>EDI機場→Copenhagen</value></Data>
 <Data name="sequence"><value>3</value></Data>
 <Data name="place"><value>Lufthavnen站</value></Data>
@@ -2312,14 +2312,14 @@
 </Placemark>
 <Placemark>
 <name>6/07 Day13-04 丹麥國家美術館 SMK</name>
-<styleUrl>#scotland-point</styleUrl>
-<description><![CDATA[<table><tr><td><b>日期</b></td><td>6/07 星期日</td></tr><tr><td><b>區域</b></td><td>蘇格蘭</td></tr><tr><td><b>路線</b></td><td>EDI機場→Copenhagen</td></tr><tr><td><b>順序</b></td><td>4</td></tr><tr><td><b>查詢名</b></td><td>SMK Statens Museum for Kunst Copenhagen</td></tr></table><p><a href="https://www.google.com/maps/search/?api=1&amp;query=SMK+Statens+Museum+for+Kunst+Copenhagen">Google Maps</a></p>]]></description>
+<styleUrl>#denmark-point</styleUrl>
+<description><![CDATA[<table><tr><td><b>日期</b></td><td>6/07 星期日</td></tr><tr><td><b>區域</b></td><td>丹麥</td></tr><tr><td><b>路線</b></td><td>EDI機場→Copenhagen</td></tr><tr><td><b>順序</b></td><td>4</td></tr><tr><td><b>查詢名</b></td><td>SMK Statens Museum for Kunst Copenhagen</td></tr></table><p><a href="https://www.google.com/maps/search/?api=1&amp;query=SMK+Statens+Museum+for+Kunst+Copenhagen">Google Maps</a></p>]]></description>
 <ExtendedData>
 <Data name="day_index"><value>14</value></Data>
 <Data name="date"><value>6/07</value></Data>
 <Data name="weekday"><value>星期日</value></Data>
 <Data name="day_label"><value>Day13</value></Data>
-<Data name="segment"><value>蘇格蘭</value></Data>
+<Data name="segment"><value>丹麥</value></Data>
 <Data name="route_title"><value>EDI機場→Copenhagen</value></Data>
 <Data name="sequence"><value>4</value></Data>
 <Data name="place"><value>丹麥國家美術館 SMK</value></Data>
@@ -2366,12 +2366,12 @@
 <Data name="sequence"><value>2</value></Data>
 <Data name="place"><value>Slotskirke</value></Data>
 <Data name="query"><value>Frederiksborg Castle Chapel</value></Data>
-<Data name="latitude"><value>55.9277451</value></Data>
-<Data name="longitude"><value>12.3108551</value></Data>
+<Data name="latitude"><value>55.9349</value></Data>
+<Data name="longitude"><value>12.3014</value></Data>
 <Data name="google_maps_url"><value>https://www.google.com/maps/search/?api=1&amp;query=Frederiksborg+Castle+Chapel</value></Data>
 <Data name="source_text"><value>9：50腓特烈堡城堡 Frederiksborg Slot ：（哥本卡10~17時)為國立歷史博物館，有教堂Slotskirke</value></Data>
 </ExtendedData>
-<Point><coordinates>12.3108551,55.9277451,0</coordinates></Point>
+<Point><coordinates>12.3014,55.9349,0</coordinates></Point>
 </Placemark>
 <Placemark>
 <name>6/08 Day14-03 Riddersal</name>
@@ -2387,12 +2387,12 @@
 <Data name="sequence"><value>3</value></Data>
 <Data name="place"><value>Riddersal</value></Data>
 <Data name="query"><value>Riddersalen Frederiksborg Castle</value></Data>
-<Data name="latitude"><value>55.6758777</value></Data>
-<Data name="longitude"><value>12.5317182</value></Data>
+<Data name="latitude"><value>55.9349</value></Data>
+<Data name="longitude"><value>12.3014</value></Data>
 <Data name="google_maps_url"><value>https://www.google.com/maps/search/?api=1&amp;query=Riddersalen+Frederiksborg+Castle</value></Data>
 <Data name="source_text"><value>及頂樓的大廳Riddersal及東北方的Barokhaven花園，野餐</value></Data>
 </ExtendedData>
-<Point><coordinates>12.5317182,55.6758777,0</coordinates></Point>
+<Point><coordinates>12.3014,55.9349,0</coordinates></Point>
 </Placemark>
 <Placemark>
 <name>6/08 Day14-04 Barokhaven</name>
@@ -2492,12 +2492,12 @@
 <Data name="sequence"><value>2</value></Data>
 <Data name="place"><value>安徒生Andersen博物館</value></Data>
 <Data name="query"><value>Hans Christian Andersen Experience Copenhagen</value></Data>
-<Data name="latitude"><value>55.6795774</value></Data>
-<Data name="longitude"><value>12.5903406</value></Data>
+<Data name="latitude"><value>55.6762</value></Data>
+<Data name="longitude"><value>12.5685</value></Data>
 <Data name="google_maps_url"><value>https://www.google.com/maps/search/?api=1&amp;query=Hans+Christian+Andersen+Experience+Copenhagen</value></Data>
 <Data name="source_text"><value>※ 中央車站，Tivoli Gardens 1843，安徒生Andersen博物館、雕像，市政廳廣場，</value></Data>
 </ExtendedData>
-<Point><coordinates>12.5903406,55.6795774,0</coordinates></Point>
+<Point><coordinates>12.5685,55.6762,0</coordinates></Point>
 </Placemark>
 <Placemark>
 <name>6/09 Day15-03 市政廳廣場</name>
@@ -2744,12 +2744,12 @@
 <Data name="sequence"><value>3</value></Data>
 <Data name="place"><value>Dansk Arkitektur Center</value></Data>
 <Data name="query"><value>Danish Architecture Center Copenhagen</value></Data>
-<Data name="latitude"><value>55.6721282</value></Data>
-<Data name="longitude"><value>12.5793149</value></Data>
+<Data name="latitude"><value>55.6721</value></Data>
+<Data name="longitude"><value>12.5797</value></Data>
 <Data name="google_maps_url"><value>https://www.google.com/maps/search/?api=1&amp;query=Danish+Architecture+Center+Copenhagen</value></Data>
 <Data name="source_text"><value>※ 14：00 Dansk Arkitektur Center</value></Data>
 </ExtendedData>
-<Point><coordinates>12.5793149,55.6721282,0</coordinates></Point>
+<Point><coordinates>12.5797,55.6721,0</coordinates></Point>
 </Placemark>
 <Placemark>
 <name>6/10 Day16-04 Christiansborg Palace</name>
@@ -2786,12 +2786,12 @@
 <Data name="sequence"><value>5</value></Data>
 <Data name="place"><value>皇家圖書館</value></Data>
 <Data name="query"><value>The Royal Danish Library Copenhagen</value></Data>
-<Data name="latitude"><value>55.6731787</value></Data>
-<Data name="longitude"><value>12.5737989</value></Data>
+<Data name="latitude"><value>55.6735</value></Data>
+<Data name="longitude"><value>12.5821</value></Data>
 <Data name="google_maps_url"><value>https://www.google.com/maps/search/?api=1&amp;query=The+Royal+Danish+Library+Copenhagen</value></Data>
 <Data name="source_text"><value>※ 17：30皇家圖書館：後館1648，新館1999稱黑鑽石，(8~18時，夜景美)</value></Data>
 </ExtendedData>
-<Point><coordinates>12.5737989,55.6731787,0</coordinates></Point>
+<Point><coordinates>12.5821,55.6735,0</coordinates></Point>
 </Placemark>
 <Placemark>
 <name>6/11 Day17-01 小美人魚雕像</name>
@@ -2954,12 +2954,12 @@
 <Data name="sequence"><value>8</value></Data>
 <Data name="place"><value>皇家劇場</value></Data>
 <Data name="query"><value>Royal Danish Theatre Copenhagen</value></Data>
-<Data name="latitude"><value>55.6731787</value></Data>
-<Data name="longitude"><value>12.5737989</value></Data>
+<Data name="latitude"><value>55.6796</value></Data>
+<Data name="longitude"><value>12.5863</value></Data>
 <Data name="google_maps_url"><value>https://www.google.com/maps/search/?api=1&amp;query=Royal+Danish+Theatre+Copenhagen</value></Data>
 <Data name="source_text"><value>14：00新港 Nyhavn：1673 運河，皇家劇場，眺望歌劇院</value></Data>
 </ExtendedData>
-<Point><coordinates>12.5737989,55.6731787,0</coordinates></Point>
+<Point><coordinates>12.5863,55.6796,0</coordinates></Point>
 </Placemark>
 <Placemark>
 <name>6/11 Day17-09 救主堂</name>
@@ -3026,14 +3026,14 @@
 </Placemark>
 <Placemark>
 <name>6/12 Day18-01 Lufthavnen站</name>
-<styleUrl>#denmark-point</styleUrl>
-<description><![CDATA[<table><tr><td><b>日期</b></td><td>6/12 星期五</td></tr><tr><td><b>區域</b></td><td>丹麥</td></tr><tr><td><b>路線</b></td><td>Copenhagen→Amsterdam</td></tr><tr><td><b>順序</b></td><td>1</td></tr><tr><td><b>查詢名</b></td><td>Copenhagen Airport Lufthavnen Station</td></tr></table><p><a href="https://www.google.com/maps/search/?api=1&amp;query=Copenhagen+Airport+Lufthavnen+Station">Google Maps</a></p>]]></description>
+<styleUrl>#netherlands-point</styleUrl>
+<description><![CDATA[<table><tr><td><b>日期</b></td><td>6/12 星期五</td></tr><tr><td><b>區域</b></td><td>荷蘭</td></tr><tr><td><b>路線</b></td><td>Copenhagen→Amsterdam</td></tr><tr><td><b>順序</b></td><td>1</td></tr><tr><td><b>查詢名</b></td><td>Copenhagen Airport Lufthavnen Station</td></tr></table><p><a href="https://www.google.com/maps/search/?api=1&amp;query=Copenhagen+Airport+Lufthavnen+Station">Google Maps</a></p>]]></description>
 <ExtendedData>
 <Data name="day_index"><value>19</value></Data>
 <Data name="date"><value>6/12</value></Data>
 <Data name="weekday"><value>星期五</value></Data>
 <Data name="day_label"><value>Day18</value></Data>
-<Data name="segment"><value>丹麥</value></Data>
+<Data name="segment"><value>荷蘭</value></Data>
 <Data name="route_title"><value>Copenhagen→Amsterdam</value></Data>
 <Data name="sequence"><value>1</value></Data>
 <Data name="place"><value>Lufthavnen站</value></Data>
@@ -3047,14 +3047,14 @@
 </Placemark>
 <Placemark>
 <name>6/12 Day18-02 CPH機場</name>
-<styleUrl>#denmark-point</styleUrl>
-<description><![CDATA[<table><tr><td><b>日期</b></td><td>6/12 星期五</td></tr><tr><td><b>區域</b></td><td>丹麥</td></tr><tr><td><b>路線</b></td><td>Copenhagen→Amsterdam</td></tr><tr><td><b>順序</b></td><td>2</td></tr><tr><td><b>查詢名</b></td><td>Copenhagen Airport</td></tr></table><p><a href="https://www.google.com/maps/search/?api=1&amp;query=Copenhagen+Airport">Google Maps</a></p>]]></description>
+<styleUrl>#netherlands-point</styleUrl>
+<description><![CDATA[<table><tr><td><b>日期</b></td><td>6/12 星期五</td></tr><tr><td><b>區域</b></td><td>荷蘭</td></tr><tr><td><b>路線</b></td><td>Copenhagen→Amsterdam</td></tr><tr><td><b>順序</b></td><td>2</td></tr><tr><td><b>查詢名</b></td><td>Copenhagen Airport</td></tr></table><p><a href="https://www.google.com/maps/search/?api=1&amp;query=Copenhagen+Airport">Google Maps</a></p>]]></description>
 <ExtendedData>
 <Data name="day_index"><value>19</value></Data>
 <Data name="date"><value>6/12</value></Data>
 <Data name="weekday"><value>星期五</value></Data>
 <Data name="day_label"><value>Day18</value></Data>
-<Data name="segment"><value>丹麥</value></Data>
+<Data name="segment"><value>荷蘭</value></Data>
 <Data name="route_title"><value>Copenhagen→Amsterdam</value></Data>
 <Data name="sequence"><value>2</value></Data>
 <Data name="place"><value>CPH機場</value></Data>
@@ -3068,14 +3068,14 @@
 </Placemark>
 <Placemark>
 <name>6/12 Day18-03 AMS史基浦機場</name>
-<styleUrl>#denmark-point</styleUrl>
-<description><![CDATA[<table><tr><td><b>日期</b></td><td>6/12 星期五</td></tr><tr><td><b>區域</b></td><td>丹麥</td></tr><tr><td><b>路線</b></td><td>Copenhagen→Amsterdam</td></tr><tr><td><b>順序</b></td><td>3</td></tr><tr><td><b>查詢名</b></td><td>Amsterdam Schiphol Airport</td></tr></table><p><a href="https://www.google.com/maps/search/?api=1&amp;query=Amsterdam+Schiphol+Airport">Google Maps</a></p>]]></description>
+<styleUrl>#netherlands-point</styleUrl>
+<description><![CDATA[<table><tr><td><b>日期</b></td><td>6/12 星期五</td></tr><tr><td><b>區域</b></td><td>荷蘭</td></tr><tr><td><b>路線</b></td><td>Copenhagen→Amsterdam</td></tr><tr><td><b>順序</b></td><td>3</td></tr><tr><td><b>查詢名</b></td><td>Amsterdam Schiphol Airport</td></tr></table><p><a href="https://www.google.com/maps/search/?api=1&amp;query=Amsterdam+Schiphol+Airport">Google Maps</a></p>]]></description>
 <ExtendedData>
 <Data name="day_index"><value>19</value></Data>
 <Data name="date"><value>6/12</value></Data>
 <Data name="weekday"><value>星期五</value></Data>
 <Data name="day_label"><value>Day18</value></Data>
-<Data name="segment"><value>丹麥</value></Data>
+<Data name="segment"><value>荷蘭</value></Data>
 <Data name="route_title"><value>Copenhagen→Amsterdam</value></Data>
 <Data name="sequence"><value>3</value></Data>
 <Data name="place"><value>AMS史基浦機場</value></Data>
@@ -3089,56 +3089,56 @@
 </Placemark>
 <Placemark>
 <name>6/12 Day18-04 I Amsterdam City Card</name>
-<styleUrl>#denmark-point</styleUrl>
-<description><![CDATA[<table><tr><td><b>日期</b></td><td>6/12 星期五</td></tr><tr><td><b>區域</b></td><td>丹麥</td></tr><tr><td><b>路線</b></td><td>Copenhagen→Amsterdam</td></tr><tr><td><b>順序</b></td><td>4</td></tr><tr><td><b>查詢名</b></td><td>I amsterdam Store Amsterdam</td></tr></table><p><a href="https://www.google.com/maps/search/?api=1&amp;query=I+amsterdam+Store+Amsterdam">Google Maps</a></p>]]></description>
+<styleUrl>#netherlands-point</styleUrl>
+<description><![CDATA[<table><tr><td><b>日期</b></td><td>6/12 星期五</td></tr><tr><td><b>區域</b></td><td>荷蘭</td></tr><tr><td><b>路線</b></td><td>Copenhagen→Amsterdam</td></tr><tr><td><b>順序</b></td><td>4</td></tr><tr><td><b>查詢名</b></td><td>I amsterdam Store Amsterdam</td></tr></table><p><a href="https://www.google.com/maps/search/?api=1&amp;query=I+amsterdam+Store+Amsterdam">Google Maps</a></p>]]></description>
 <ExtendedData>
 <Data name="day_index"><value>19</value></Data>
 <Data name="date"><value>6/12</value></Data>
 <Data name="weekday"><value>星期五</value></Data>
 <Data name="day_label"><value>Day18</value></Data>
-<Data name="segment"><value>丹麥</value></Data>
+<Data name="segment"><value>荷蘭</value></Data>
 <Data name="route_title"><value>Copenhagen→Amsterdam</value></Data>
 <Data name="sequence"><value>4</value></Data>
 <Data name="place"><value>I Amsterdam City Card</value></Data>
 <Data name="query"><value>I amsterdam Store Amsterdam</value></Data>
-<Data name="latitude"><value>41.8968617</value></Data>
-<Data name="longitude"><value>12.4822482</value></Data>
+<Data name="latitude"><value>52.379189</value></Data>
+<Data name="longitude"><value>4.899431</value></Data>
 <Data name="google_maps_url"><value>https://www.google.com/maps/search/?api=1&amp;query=I+amsterdam+Store+Amsterdam</value></Data>
 <Data name="source_text"><value>※ 蕭已購【阿姆卡】I Amsterdam City Card（3天115歐4313元*5人，兆豐卡，須至中央火車站</value></Data>
 </ExtendedData>
-<Point><coordinates>12.4822482,41.8968617,0</coordinates></Point>
+<Point><coordinates>4.899431,52.379189,0</coordinates></Point>
 </Placemark>
 <Placemark>
 <name>6/12 Day18-05 中央火車站</name>
-<styleUrl>#denmark-point</styleUrl>
-<description><![CDATA[<table><tr><td><b>日期</b></td><td>6/12 星期五</td></tr><tr><td><b>區域</b></td><td>丹麥</td></tr><tr><td><b>路線</b></td><td>Copenhagen→Amsterdam</td></tr><tr><td><b>順序</b></td><td>5</td></tr><tr><td><b>查詢名</b></td><td>Glasgow Central Station</td></tr></table><p><a href="https://www.google.com/maps/search/?api=1&amp;query=Glasgow+Central+Station">Google Maps</a></p>]]></description>
+<styleUrl>#netherlands-point</styleUrl>
+<description><![CDATA[<table><tr><td><b>日期</b></td><td>6/12 星期五</td></tr><tr><td><b>區域</b></td><td>荷蘭</td></tr><tr><td><b>路線</b></td><td>Copenhagen→Amsterdam</td></tr><tr><td><b>順序</b></td><td>5</td></tr><tr><td><b>查詢名</b></td><td>Amsterdam Centraal Station</td></tr></table><p><a href="https://www.google.com/maps/search/?api=1&amp;query=Amsterdam+Centraal+Station">Google Maps</a></p>]]></description>
 <ExtendedData>
 <Data name="day_index"><value>19</value></Data>
 <Data name="date"><value>6/12</value></Data>
 <Data name="weekday"><value>星期五</value></Data>
 <Data name="day_label"><value>Day18</value></Data>
-<Data name="segment"><value>丹麥</value></Data>
+<Data name="segment"><value>荷蘭</value></Data>
 <Data name="route_title"><value>Copenhagen→Amsterdam</value></Data>
 <Data name="sequence"><value>5</value></Data>
 <Data name="place"><value>中央火車站</value></Data>
-<Data name="query"><value>Glasgow Central Station</value></Data>
-<Data name="latitude"><value>55.8607819</value></Data>
-<Data name="longitude"><value>-4.2586295</value></Data>
-<Data name="google_maps_url"><value>https://www.google.com/maps/search/?api=1&amp;query=Glasgow+Central+Station</value></Data>
+<Data name="query"><value>Amsterdam Centraal Station</value></Data>
+<Data name="latitude"><value>52.379189</value></Data>
+<Data name="longitude"><value>4.899431</value></Data>
+<Data name="google_maps_url"><value>https://www.google.com/maps/search/?api=1&amp;query=Amsterdam+Centraal+Station</value></Data>
 <Data name="source_text"><value>※ 蕭已購【阿姆卡】I Amsterdam City Card（3天115歐4313元*5人，兆豐卡，須至中央火車站</value></Data>
 </ExtendedData>
-<Point><coordinates>-4.2586295,55.8607819,0</coordinates></Point>
+<Point><coordinates>4.899431,52.379189,0</coordinates></Point>
 </Placemark>
 <Placemark>
 <name>6/12 Day18-06 阿姆斯特丹運河遊船</name>
-<styleUrl>#denmark-point</styleUrl>
-<description><![CDATA[<table><tr><td><b>日期</b></td><td>6/12 星期五</td></tr><tr><td><b>區域</b></td><td>丹麥</td></tr><tr><td><b>路線</b></td><td>Copenhagen→Amsterdam</td></tr><tr><td><b>順序</b></td><td>6</td></tr><tr><td><b>查詢名</b></td><td>Amsterdam Canal Cruise</td></tr></table><p><a href="https://www.google.com/maps/search/?api=1&amp;query=Amsterdam+Canal+Cruise">Google Maps</a></p>]]></description>
+<styleUrl>#netherlands-point</styleUrl>
+<description><![CDATA[<table><tr><td><b>日期</b></td><td>6/12 星期五</td></tr><tr><td><b>區域</b></td><td>荷蘭</td></tr><tr><td><b>路線</b></td><td>Copenhagen→Amsterdam</td></tr><tr><td><b>順序</b></td><td>6</td></tr><tr><td><b>查詢名</b></td><td>Amsterdam Canal Cruise</td></tr></table><p><a href="https://www.google.com/maps/search/?api=1&amp;query=Amsterdam+Canal+Cruise">Google Maps</a></p>]]></description>
 <ExtendedData>
 <Data name="day_index"><value>19</value></Data>
 <Data name="date"><value>6/12</value></Data>
 <Data name="weekday"><value>星期五</value></Data>
 <Data name="day_label"><value>Day18</value></Data>
-<Data name="segment"><value>丹麥</value></Data>
+<Data name="segment"><value>荷蘭</value></Data>
 <Data name="route_title"><value>Copenhagen→Amsterdam</value></Data>
 <Data name="sequence"><value>6</value></Data>
 <Data name="place"><value>阿姆斯特丹運河遊船</value></Data>
@@ -3152,14 +3152,14 @@
 </Placemark>
 <Placemark>
 <name>6/12 Day18-07 阿丹瞭望台</name>
-<styleUrl>#denmark-point</styleUrl>
-<description><![CDATA[<table><tr><td><b>日期</b></td><td>6/12 星期五</td></tr><tr><td><b>區域</b></td><td>丹麥</td></tr><tr><td><b>路線</b></td><td>Copenhagen→Amsterdam</td></tr><tr><td><b>順序</b></td><td>7</td></tr><tr><td><b>查詢名</b></td><td>A&#x27;DAM Lookout Amsterdam</td></tr></table><p><a href="https://www.google.com/maps/search/?api=1&amp;query=A%27DAM+Lookout+Amsterdam">Google Maps</a></p>]]></description>
+<styleUrl>#netherlands-point</styleUrl>
+<description><![CDATA[<table><tr><td><b>日期</b></td><td>6/12 星期五</td></tr><tr><td><b>區域</b></td><td>荷蘭</td></tr><tr><td><b>路線</b></td><td>Copenhagen→Amsterdam</td></tr><tr><td><b>順序</b></td><td>7</td></tr><tr><td><b>查詢名</b></td><td>A&#x27;DAM Lookout Amsterdam</td></tr></table><p><a href="https://www.google.com/maps/search/?api=1&amp;query=A%27DAM+Lookout+Amsterdam">Google Maps</a></p>]]></description>
 <ExtendedData>
 <Data name="day_index"><value>19</value></Data>
 <Data name="date"><value>6/12</value></Data>
 <Data name="weekday"><value>星期五</value></Data>
 <Data name="day_label"><value>Day18</value></Data>
-<Data name="segment"><value>丹麥</value></Data>
+<Data name="segment"><value>荷蘭</value></Data>
 <Data name="route_title"><value>Copenhagen→Amsterdam</value></Data>
 <Data name="sequence"><value>7</value></Data>
 <Data name="place"><value>阿丹瞭望台</value></Data>
@@ -3173,14 +3173,14 @@
 </Placemark>
 <Placemark>
 <name>6/12 Day18-08 ARTIS阿姆斯特丹皇家動物園</name>
-<styleUrl>#denmark-point</styleUrl>
-<description><![CDATA[<table><tr><td><b>日期</b></td><td>6/12 星期五</td></tr><tr><td><b>區域</b></td><td>丹麥</td></tr><tr><td><b>路線</b></td><td>Copenhagen→Amsterdam</td></tr><tr><td><b>順序</b></td><td>8</td></tr><tr><td><b>查詢名</b></td><td>ARTIS Amsterdam Royal Zoo</td></tr></table><p><a href="https://www.google.com/maps/search/?api=1&amp;query=ARTIS+Amsterdam+Royal+Zoo">Google Maps</a></p>]]></description>
+<styleUrl>#netherlands-point</styleUrl>
+<description><![CDATA[<table><tr><td><b>日期</b></td><td>6/12 星期五</td></tr><tr><td><b>區域</b></td><td>荷蘭</td></tr><tr><td><b>路線</b></td><td>Copenhagen→Amsterdam</td></tr><tr><td><b>順序</b></td><td>8</td></tr><tr><td><b>查詢名</b></td><td>ARTIS Amsterdam Royal Zoo</td></tr></table><p><a href="https://www.google.com/maps/search/?api=1&amp;query=ARTIS+Amsterdam+Royal+Zoo">Google Maps</a></p>]]></description>
 <ExtendedData>
 <Data name="day_index"><value>19</value></Data>
 <Data name="date"><value>6/12</value></Data>
 <Data name="weekday"><value>星期五</value></Data>
 <Data name="day_label"><value>Day18</value></Data>
-<Data name="segment"><value>丹麥</value></Data>
+<Data name="segment"><value>荷蘭</value></Data>
 <Data name="route_title"><value>Copenhagen→Amsterdam</value></Data>
 <Data name="sequence"><value>8</value></Data>
 <Data name="place"><value>ARTIS阿姆斯特丹皇家動物園</value></Data>
@@ -3194,14 +3194,14 @@
 </Placemark>
 <Placemark>
 <name>6/12 Day18-09 市立博物館</name>
-<styleUrl>#denmark-point</styleUrl>
-<description><![CDATA[<table><tr><td><b>日期</b></td><td>6/12 星期五</td></tr><tr><td><b>區域</b></td><td>丹麥</td></tr><tr><td><b>路線</b></td><td>Copenhagen→Amsterdam</td></tr><tr><td><b>順序</b></td><td>9</td></tr><tr><td><b>查詢名</b></td><td>Stedelijk Museum Amsterdam</td></tr></table><p><a href="https://www.google.com/maps/search/?api=1&amp;query=Stedelijk+Museum+Amsterdam">Google Maps</a></p>]]></description>
+<styleUrl>#netherlands-point</styleUrl>
+<description><![CDATA[<table><tr><td><b>日期</b></td><td>6/12 星期五</td></tr><tr><td><b>區域</b></td><td>荷蘭</td></tr><tr><td><b>路線</b></td><td>Copenhagen→Amsterdam</td></tr><tr><td><b>順序</b></td><td>9</td></tr><tr><td><b>查詢名</b></td><td>Stedelijk Museum Amsterdam</td></tr></table><p><a href="https://www.google.com/maps/search/?api=1&amp;query=Stedelijk+Museum+Amsterdam">Google Maps</a></p>]]></description>
 <ExtendedData>
 <Data name="day_index"><value>19</value></Data>
 <Data name="date"><value>6/12</value></Data>
 <Data name="weekday"><value>星期五</value></Data>
 <Data name="day_label"><value>Day18</value></Data>
-<Data name="segment"><value>丹麥</value></Data>
+<Data name="segment"><value>荷蘭</value></Data>
 <Data name="route_title"><value>Copenhagen→Amsterdam</value></Data>
 <Data name="sequence"><value>9</value></Data>
 <Data name="place"><value>市立博物館</value></Data>
@@ -3215,14 +3215,14 @@
 </Placemark>
 <Placemark>
 <name>6/12 Day18-10 帕姆普斯堡</name>
-<styleUrl>#denmark-point</styleUrl>
-<description><![CDATA[<table><tr><td><b>日期</b></td><td>6/12 星期五</td></tr><tr><td><b>區域</b></td><td>丹麥</td></tr><tr><td><b>路線</b></td><td>Copenhagen→Amsterdam</td></tr><tr><td><b>順序</b></td><td>10</td></tr><tr><td><b>查詢名</b></td><td>Pampus Amsterdam</td></tr></table><p><a href="https://www.google.com/maps/search/?api=1&amp;query=Pampus+Amsterdam">Google Maps</a></p>]]></description>
+<styleUrl>#netherlands-point</styleUrl>
+<description><![CDATA[<table><tr><td><b>日期</b></td><td>6/12 星期五</td></tr><tr><td><b>區域</b></td><td>荷蘭</td></tr><tr><td><b>路線</b></td><td>Copenhagen→Amsterdam</td></tr><tr><td><b>順序</b></td><td>10</td></tr><tr><td><b>查詢名</b></td><td>Pampus Amsterdam</td></tr></table><p><a href="https://www.google.com/maps/search/?api=1&amp;query=Pampus+Amsterdam">Google Maps</a></p>]]></description>
 <ExtendedData>
 <Data name="day_index"><value>19</value></Data>
 <Data name="date"><value>6/12</value></Data>
 <Data name="weekday"><value>星期五</value></Data>
 <Data name="day_label"><value>Day18</value></Data>
-<Data name="segment"><value>丹麥</value></Data>
+<Data name="segment"><value>荷蘭</value></Data>
 <Data name="route_title"><value>Copenhagen→Amsterdam</value></Data>
 <Data name="sequence"><value>10</value></Data>
 <Data name="place"><value>帕姆普斯堡</value></Data>
@@ -3236,14 +3236,14 @@
 </Placemark>
 <Placemark>
 <name>6/12 Day18-11 猶太博物館</name>
-<styleUrl>#denmark-point</styleUrl>
-<description><![CDATA[<table><tr><td><b>日期</b></td><td>6/12 星期五</td></tr><tr><td><b>區域</b></td><td>丹麥</td></tr><tr><td><b>路線</b></td><td>Copenhagen→Amsterdam</td></tr><tr><td><b>順序</b></td><td>11</td></tr><tr><td><b>查詢名</b></td><td>Jewish Museum Amsterdam</td></tr></table><p><a href="https://www.google.com/maps/search/?api=1&amp;query=Jewish+Museum+Amsterdam">Google Maps</a></p>]]></description>
+<styleUrl>#netherlands-point</styleUrl>
+<description><![CDATA[<table><tr><td><b>日期</b></td><td>6/12 星期五</td></tr><tr><td><b>區域</b></td><td>荷蘭</td></tr><tr><td><b>路線</b></td><td>Copenhagen→Amsterdam</td></tr><tr><td><b>順序</b></td><td>11</td></tr><tr><td><b>查詢名</b></td><td>Jewish Museum Amsterdam</td></tr></table><p><a href="https://www.google.com/maps/search/?api=1&amp;query=Jewish+Museum+Amsterdam">Google Maps</a></p>]]></description>
 <ExtendedData>
 <Data name="day_index"><value>19</value></Data>
 <Data name="date"><value>6/12</value></Data>
 <Data name="weekday"><value>星期五</value></Data>
 <Data name="day_label"><value>Day18</value></Data>
-<Data name="segment"><value>丹麥</value></Data>
+<Data name="segment"><value>荷蘭</value></Data>
 <Data name="route_title"><value>Copenhagen→Amsterdam</value></Data>
 <Data name="sequence"><value>11</value></Data>
 <Data name="place"><value>猶太博物館</value></Data>
@@ -3257,14 +3257,14 @@
 </Placemark>
 <Placemark>
 <name>6/12 Day18-12 H&#x27;ART 博物館</name>
-<styleUrl>#denmark-point</styleUrl>
-<description><![CDATA[<table><tr><td><b>日期</b></td><td>6/12 星期五</td></tr><tr><td><b>區域</b></td><td>丹麥</td></tr><tr><td><b>路線</b></td><td>Copenhagen→Amsterdam</td></tr><tr><td><b>順序</b></td><td>12</td></tr><tr><td><b>查詢名</b></td><td>H&#x27;ART Museum Amsterdam</td></tr></table><p><a href="https://www.google.com/maps/search/?api=1&amp;query=H%27ART+Museum+Amsterdam">Google Maps</a></p>]]></description>
+<styleUrl>#netherlands-point</styleUrl>
+<description><![CDATA[<table><tr><td><b>日期</b></td><td>6/12 星期五</td></tr><tr><td><b>區域</b></td><td>荷蘭</td></tr><tr><td><b>路線</b></td><td>Copenhagen→Amsterdam</td></tr><tr><td><b>順序</b></td><td>12</td></tr><tr><td><b>查詢名</b></td><td>H&#x27;ART Museum Amsterdam</td></tr></table><p><a href="https://www.google.com/maps/search/?api=1&amp;query=H%27ART+Museum+Amsterdam">Google Maps</a></p>]]></description>
 <ExtendedData>
 <Data name="day_index"><value>19</value></Data>
 <Data name="date"><value>6/12</value></Data>
 <Data name="weekday"><value>星期五</value></Data>
 <Data name="day_label"><value>Day18</value></Data>
-<Data name="segment"><value>丹麥</value></Data>
+<Data name="segment"><value>荷蘭</value></Data>
 <Data name="route_title"><value>Copenhagen→Amsterdam</value></Data>
 <Data name="sequence"><value>12</value></Data>
 <Data name="place"><value>H&#x27;ART 博物館</value></Data>
@@ -3278,14 +3278,14 @@
 </Placemark>
 <Placemark>
 <name>6/12 Day18-13 鬱金香博物館</name>
-<styleUrl>#denmark-point</styleUrl>
-<description><![CDATA[<table><tr><td><b>日期</b></td><td>6/12 星期五</td></tr><tr><td><b>區域</b></td><td>丹麥</td></tr><tr><td><b>路線</b></td><td>Copenhagen→Amsterdam</td></tr><tr><td><b>順序</b></td><td>13</td></tr><tr><td><b>查詢名</b></td><td>Amsterdam Tulip Museum</td></tr></table><p><a href="https://www.google.com/maps/search/?api=1&amp;query=Amsterdam+Tulip+Museum">Google Maps</a></p>]]></description>
+<styleUrl>#netherlands-point</styleUrl>
+<description><![CDATA[<table><tr><td><b>日期</b></td><td>6/12 星期五</td></tr><tr><td><b>區域</b></td><td>荷蘭</td></tr><tr><td><b>路線</b></td><td>Copenhagen→Amsterdam</td></tr><tr><td><b>順序</b></td><td>13</td></tr><tr><td><b>查詢名</b></td><td>Amsterdam Tulip Museum</td></tr></table><p><a href="https://www.google.com/maps/search/?api=1&amp;query=Amsterdam+Tulip+Museum">Google Maps</a></p>]]></description>
 <ExtendedData>
 <Data name="day_index"><value>19</value></Data>
 <Data name="date"><value>6/12</value></Data>
 <Data name="weekday"><value>星期五</value></Data>
 <Data name="day_label"><value>Day18</value></Data>
-<Data name="segment"><value>丹麥</value></Data>
+<Data name="segment"><value>荷蘭</value></Data>
 <Data name="route_title"><value>Copenhagen→Amsterdam</value></Data>
 <Data name="sequence"><value>13</value></Data>
 <Data name="place"><value>鬱金香博物館</value></Data>
@@ -3299,14 +3299,14 @@
 </Placemark>
 <Placemark>
 <name>6/12 Day18-14 船屋博物館</name>
-<styleUrl>#denmark-point</styleUrl>
-<description><![CDATA[<table><tr><td><b>日期</b></td><td>6/12 星期五</td></tr><tr><td><b>區域</b></td><td>丹麥</td></tr><tr><td><b>路線</b></td><td>Copenhagen→Amsterdam</td></tr><tr><td><b>順序</b></td><td>14</td></tr><tr><td><b>查詢名</b></td><td>Houseboat Museum Amsterdam</td></tr></table><p><a href="https://www.google.com/maps/search/?api=1&amp;query=Houseboat+Museum+Amsterdam">Google Maps</a></p>]]></description>
+<styleUrl>#netherlands-point</styleUrl>
+<description><![CDATA[<table><tr><td><b>日期</b></td><td>6/12 星期五</td></tr><tr><td><b>區域</b></td><td>荷蘭</td></tr><tr><td><b>路線</b></td><td>Copenhagen→Amsterdam</td></tr><tr><td><b>順序</b></td><td>14</td></tr><tr><td><b>查詢名</b></td><td>Houseboat Museum Amsterdam</td></tr></table><p><a href="https://www.google.com/maps/search/?api=1&amp;query=Houseboat+Museum+Amsterdam">Google Maps</a></p>]]></description>
 <ExtendedData>
 <Data name="day_index"><value>19</value></Data>
 <Data name="date"><value>6/12</value></Data>
 <Data name="weekday"><value>星期五</value></Data>
 <Data name="day_label"><value>Day18</value></Data>
-<Data name="segment"><value>丹麥</value></Data>
+<Data name="segment"><value>荷蘭</value></Data>
 <Data name="route_title"><value>Copenhagen→Amsterdam</value></Data>
 <Data name="sequence"><value>14</value></Data>
 <Data name="place"><value>船屋博物館</value></Data>
@@ -3320,14 +3320,14 @@
 </Placemark>
 <Placemark>
 <name>6/12 Day18-15 鑽石博物館</name>
-<styleUrl>#denmark-point</styleUrl>
-<description><![CDATA[<table><tr><td><b>日期</b></td><td>6/12 星期五</td></tr><tr><td><b>區域</b></td><td>丹麥</td></tr><tr><td><b>路線</b></td><td>Copenhagen→Amsterdam</td></tr><tr><td><b>順序</b></td><td>15</td></tr><tr><td><b>查詢名</b></td><td>Diamond Museum Amsterdam</td></tr></table><p><a href="https://www.google.com/maps/search/?api=1&amp;query=Diamond+Museum+Amsterdam">Google Maps</a></p>]]></description>
+<styleUrl>#netherlands-point</styleUrl>
+<description><![CDATA[<table><tr><td><b>日期</b></td><td>6/12 星期五</td></tr><tr><td><b>區域</b></td><td>荷蘭</td></tr><tr><td><b>路線</b></td><td>Copenhagen→Amsterdam</td></tr><tr><td><b>順序</b></td><td>15</td></tr><tr><td><b>查詢名</b></td><td>Diamond Museum Amsterdam</td></tr></table><p><a href="https://www.google.com/maps/search/?api=1&amp;query=Diamond+Museum+Amsterdam">Google Maps</a></p>]]></description>
 <ExtendedData>
 <Data name="day_index"><value>19</value></Data>
 <Data name="date"><value>6/12</value></Data>
 <Data name="weekday"><value>星期五</value></Data>
 <Data name="day_label"><value>Day18</value></Data>
-<Data name="segment"><value>丹麥</value></Data>
+<Data name="segment"><value>荷蘭</value></Data>
 <Data name="route_title"><value>Copenhagen→Amsterdam</value></Data>
 <Data name="sequence"><value>15</value></Data>
 <Data name="place"><value>鑽石博物館</value></Data>
@@ -3341,14 +3341,14 @@
 </Placemark>
 <Placemark>
 <name>6/12 Day18-16 阿姆斯特丹新舊教堂</name>
-<styleUrl>#denmark-point</styleUrl>
-<description><![CDATA[<table><tr><td><b>日期</b></td><td>6/12 星期五</td></tr><tr><td><b>區域</b></td><td>丹麥</td></tr><tr><td><b>路線</b></td><td>Copenhagen→Amsterdam</td></tr><tr><td><b>順序</b></td><td>16</td></tr><tr><td><b>查詢名</b></td><td>Nieuwe Kerk and Oude Kerk Amsterdam</td></tr></table><p><a href="https://www.google.com/maps/search/?api=1&amp;query=Nieuwe+Kerk+and+Oude+Kerk+Amsterdam">Google Maps</a></p>]]></description>
+<styleUrl>#netherlands-point</styleUrl>
+<description><![CDATA[<table><tr><td><b>日期</b></td><td>6/12 星期五</td></tr><tr><td><b>區域</b></td><td>荷蘭</td></tr><tr><td><b>路線</b></td><td>Copenhagen→Amsterdam</td></tr><tr><td><b>順序</b></td><td>16</td></tr><tr><td><b>查詢名</b></td><td>Nieuwe Kerk and Oude Kerk Amsterdam</td></tr></table><p><a href="https://www.google.com/maps/search/?api=1&amp;query=Nieuwe+Kerk+and+Oude+Kerk+Amsterdam">Google Maps</a></p>]]></description>
 <ExtendedData>
 <Data name="day_index"><value>19</value></Data>
 <Data name="date"><value>6/12</value></Data>
 <Data name="weekday"><value>星期五</value></Data>
 <Data name="day_label"><value>Day18</value></Data>
-<Data name="segment"><value>丹麥</value></Data>
+<Data name="segment"><value>荷蘭</value></Data>
 <Data name="route_title"><value>Copenhagen→Amsterdam</value></Data>
 <Data name="sequence"><value>16</value></Data>
 <Data name="place"><value>阿姆斯特丹新舊教堂</value></Data>
@@ -3362,14 +3362,14 @@
 </Placemark>
 <Placemark>
 <name>6/12 Day18-17 林布蘭之家</name>
-<styleUrl>#denmark-point</styleUrl>
-<description><![CDATA[<table><tr><td><b>日期</b></td><td>6/12 星期五</td></tr><tr><td><b>區域</b></td><td>丹麥</td></tr><tr><td><b>路線</b></td><td>Copenhagen→Amsterdam</td></tr><tr><td><b>順序</b></td><td>17</td></tr><tr><td><b>查詢名</b></td><td>Rembrandt House Museum Amsterdam</td></tr></table><p><a href="https://www.google.com/maps/search/?api=1&amp;query=Rembrandt+House+Museum+Amsterdam">Google Maps</a></p>]]></description>
+<styleUrl>#netherlands-point</styleUrl>
+<description><![CDATA[<table><tr><td><b>日期</b></td><td>6/12 星期五</td></tr><tr><td><b>區域</b></td><td>荷蘭</td></tr><tr><td><b>路線</b></td><td>Copenhagen→Amsterdam</td></tr><tr><td><b>順序</b></td><td>17</td></tr><tr><td><b>查詢名</b></td><td>Rembrandt House Museum Amsterdam</td></tr></table><p><a href="https://www.google.com/maps/search/?api=1&amp;query=Rembrandt+House+Museum+Amsterdam">Google Maps</a></p>]]></description>
 <ExtendedData>
 <Data name="day_index"><value>19</value></Data>
 <Data name="date"><value>6/12</value></Data>
 <Data name="weekday"><value>星期五</value></Data>
 <Data name="day_label"><value>Day18</value></Data>
-<Data name="segment"><value>丹麥</value></Data>
+<Data name="segment"><value>荷蘭</value></Data>
 <Data name="route_title"><value>Copenhagen→Amsterdam</value></Data>
 <Data name="sequence"><value>17</value></Data>
 <Data name="place"><value>林布蘭之家</value></Data>
@@ -3383,14 +3383,14 @@
 </Placemark>
 <Placemark>
 <name>6/12 Day18-18 小貓博物館</name>
-<styleUrl>#denmark-point</styleUrl>
-<description><![CDATA[<table><tr><td><b>日期</b></td><td>6/12 星期五</td></tr><tr><td><b>區域</b></td><td>丹麥</td></tr><tr><td><b>路線</b></td><td>Copenhagen→Amsterdam</td></tr><tr><td><b>順序</b></td><td>18</td></tr><tr><td><b>查詢名</b></td><td>KattenKabinet Amsterdam</td></tr></table><p><a href="https://www.google.com/maps/search/?api=1&amp;query=KattenKabinet+Amsterdam">Google Maps</a></p>]]></description>
+<styleUrl>#netherlands-point</styleUrl>
+<description><![CDATA[<table><tr><td><b>日期</b></td><td>6/12 星期五</td></tr><tr><td><b>區域</b></td><td>荷蘭</td></tr><tr><td><b>路線</b></td><td>Copenhagen→Amsterdam</td></tr><tr><td><b>順序</b></td><td>18</td></tr><tr><td><b>查詢名</b></td><td>KattenKabinet Amsterdam</td></tr></table><p><a href="https://www.google.com/maps/search/?api=1&amp;query=KattenKabinet+Amsterdam">Google Maps</a></p>]]></description>
 <ExtendedData>
 <Data name="day_index"><value>19</value></Data>
 <Data name="date"><value>6/12</value></Data>
 <Data name="weekday"><value>星期五</value></Data>
 <Data name="day_label"><value>Day18</value></Data>
-<Data name="segment"><value>丹麥</value></Data>
+<Data name="segment"><value>荷蘭</value></Data>
 <Data name="route_title"><value>Copenhagen→Amsterdam</value></Data>
 <Data name="sequence"><value>18</value></Data>
 <Data name="place"><value>小貓博物館</value></Data>
@@ -3404,14 +3404,14 @@
 </Placemark>
 <Placemark>
 <name>6/12 Day18-19 Eye電影博物館</name>
-<styleUrl>#denmark-point</styleUrl>
-<description><![CDATA[<table><tr><td><b>日期</b></td><td>6/12 星期五</td></tr><tr><td><b>區域</b></td><td>丹麥</td></tr><tr><td><b>路線</b></td><td>Copenhagen→Amsterdam</td></tr><tr><td><b>順序</b></td><td>19</td></tr><tr><td><b>查詢名</b></td><td>Eye Filmmuseum Amsterdam</td></tr></table><p><a href="https://www.google.com/maps/search/?api=1&amp;query=Eye+Filmmuseum+Amsterdam">Google Maps</a></p>]]></description>
+<styleUrl>#netherlands-point</styleUrl>
+<description><![CDATA[<table><tr><td><b>日期</b></td><td>6/12 星期五</td></tr><tr><td><b>區域</b></td><td>荷蘭</td></tr><tr><td><b>路線</b></td><td>Copenhagen→Amsterdam</td></tr><tr><td><b>順序</b></td><td>19</td></tr><tr><td><b>查詢名</b></td><td>Eye Filmmuseum Amsterdam</td></tr></table><p><a href="https://www.google.com/maps/search/?api=1&amp;query=Eye+Filmmuseum+Amsterdam">Google Maps</a></p>]]></description>
 <ExtendedData>
 <Data name="day_index"><value>19</value></Data>
 <Data name="date"><value>6/12</value></Data>
 <Data name="weekday"><value>星期五</value></Data>
 <Data name="day_label"><value>Day18</value></Data>
-<Data name="segment"><value>丹麥</value></Data>
+<Data name="segment"><value>荷蘭</value></Data>
 <Data name="route_title"><value>Copenhagen→Amsterdam</value></Data>
 <Data name="sequence"><value>19</value></Data>
 <Data name="place"><value>Eye電影博物館</value></Data>
@@ -3425,14 +3425,14 @@
 </Placemark>
 <Placemark>
 <name>6/12 Day18-20 MOCO博物館</name>
-<styleUrl>#denmark-point</styleUrl>
-<description><![CDATA[<table><tr><td><b>日期</b></td><td>6/12 星期五</td></tr><tr><td><b>區域</b></td><td>丹麥</td></tr><tr><td><b>路線</b></td><td>Copenhagen→Amsterdam</td></tr><tr><td><b>順序</b></td><td>20</td></tr><tr><td><b>查詢名</b></td><td>Moco Museum Amsterdam</td></tr></table><p><a href="https://www.google.com/maps/search/?api=1&amp;query=Moco+Museum+Amsterdam">Google Maps</a></p>]]></description>
+<styleUrl>#netherlands-point</styleUrl>
+<description><![CDATA[<table><tr><td><b>日期</b></td><td>6/12 星期五</td></tr><tr><td><b>區域</b></td><td>荷蘭</td></tr><tr><td><b>路線</b></td><td>Copenhagen→Amsterdam</td></tr><tr><td><b>順序</b></td><td>20</td></tr><tr><td><b>查詢名</b></td><td>Moco Museum Amsterdam</td></tr></table><p><a href="https://www.google.com/maps/search/?api=1&amp;query=Moco+Museum+Amsterdam">Google Maps</a></p>]]></description>
 <ExtendedData>
 <Data name="day_index"><value>19</value></Data>
 <Data name="date"><value>6/12</value></Data>
 <Data name="weekday"><value>星期五</value></Data>
 <Data name="day_label"><value>Day18</value></Data>
-<Data name="segment"><value>丹麥</value></Data>
+<Data name="segment"><value>荷蘭</value></Data>
 <Data name="route_title"><value>Copenhagen→Amsterdam</value></Data>
 <Data name="sequence"><value>20</value></Data>
 <Data name="place"><value>MOCO博物館</value></Data>
@@ -3446,14 +3446,14 @@
 </Placemark>
 <Placemark>
 <name>6/12 Day18-21 船事博物館</name>
-<styleUrl>#denmark-point</styleUrl>
-<description><![CDATA[<table><tr><td><b>日期</b></td><td>6/12 星期五</td></tr><tr><td><b>區域</b></td><td>丹麥</td></tr><tr><td><b>路線</b></td><td>Copenhagen→Amsterdam</td></tr><tr><td><b>順序</b></td><td>21</td></tr><tr><td><b>查詢名</b></td><td>Het Scheepvaartmuseum Amsterdam</td></tr></table><p><a href="https://www.google.com/maps/search/?api=1&amp;query=Het+Scheepvaartmuseum+Amsterdam">Google Maps</a></p>]]></description>
+<styleUrl>#netherlands-point</styleUrl>
+<description><![CDATA[<table><tr><td><b>日期</b></td><td>6/12 星期五</td></tr><tr><td><b>區域</b></td><td>荷蘭</td></tr><tr><td><b>路線</b></td><td>Copenhagen→Amsterdam</td></tr><tr><td><b>順序</b></td><td>21</td></tr><tr><td><b>查詢名</b></td><td>Het Scheepvaartmuseum Amsterdam</td></tr></table><p><a href="https://www.google.com/maps/search/?api=1&amp;query=Het+Scheepvaartmuseum+Amsterdam">Google Maps</a></p>]]></description>
 <ExtendedData>
 <Data name="day_index"><value>19</value></Data>
 <Data name="date"><value>6/12</value></Data>
 <Data name="weekday"><value>星期五</value></Data>
 <Data name="day_label"><value>Day18</value></Data>
-<Data name="segment"><value>丹麥</value></Data>
+<Data name="segment"><value>荷蘭</value></Data>
 <Data name="route_title"><value>Copenhagen→Amsterdam</value></Data>
 <Data name="sequence"><value>21</value></Data>
 <Data name="place"><value>船事博物館</value></Data>
@@ -3467,14 +3467,14 @@
 </Placemark>
 <Placemark>
 <name>6/12 Day18-22 海尼根博物館</name>
-<styleUrl>#denmark-point</styleUrl>
-<description><![CDATA[<table><tr><td><b>日期</b></td><td>6/12 星期五</td></tr><tr><td><b>區域</b></td><td>丹麥</td></tr><tr><td><b>路線</b></td><td>Copenhagen→Amsterdam</td></tr><tr><td><b>順序</b></td><td>22</td></tr><tr><td><b>查詢名</b></td><td>Heineken Experience Amsterdam</td></tr></table><p><a href="https://www.google.com/maps/search/?api=1&amp;query=Heineken+Experience+Amsterdam">Google Maps</a></p>]]></description>
+<styleUrl>#netherlands-point</styleUrl>
+<description><![CDATA[<table><tr><td><b>日期</b></td><td>6/12 星期五</td></tr><tr><td><b>區域</b></td><td>荷蘭</td></tr><tr><td><b>路線</b></td><td>Copenhagen→Amsterdam</td></tr><tr><td><b>順序</b></td><td>22</td></tr><tr><td><b>查詢名</b></td><td>Heineken Experience Amsterdam</td></tr></table><p><a href="https://www.google.com/maps/search/?api=1&amp;query=Heineken+Experience+Amsterdam">Google Maps</a></p>]]></description>
 <ExtendedData>
 <Data name="day_index"><value>19</value></Data>
 <Data name="date"><value>6/12</value></Data>
 <Data name="weekday"><value>星期五</value></Data>
 <Data name="day_label"><value>Day18</value></Data>
-<Data name="segment"><value>丹麥</value></Data>
+<Data name="segment"><value>荷蘭</value></Data>
 <Data name="route_title"><value>Copenhagen→Amsterdam</value></Data>
 <Data name="sequence"><value>22</value></Data>
 <Data name="place"><value>海尼根博物館</value></Data>
@@ -3488,14 +3488,14 @@
 </Placemark>
 <Placemark>
 <name>6/12 Day18-23 蠟像館</name>
-<styleUrl>#denmark-point</styleUrl>
-<description><![CDATA[<table><tr><td><b>日期</b></td><td>6/12 星期五</td></tr><tr><td><b>區域</b></td><td>丹麥</td></tr><tr><td><b>路線</b></td><td>Copenhagen→Amsterdam</td></tr><tr><td><b>順序</b></td><td>23</td></tr><tr><td><b>查詢名</b></td><td>Madame Tussauds Amsterdam</td></tr></table><p><a href="https://www.google.com/maps/search/?api=1&amp;query=Madame+Tussauds+Amsterdam">Google Maps</a></p>]]></description>
+<styleUrl>#netherlands-point</styleUrl>
+<description><![CDATA[<table><tr><td><b>日期</b></td><td>6/12 星期五</td></tr><tr><td><b>區域</b></td><td>荷蘭</td></tr><tr><td><b>路線</b></td><td>Copenhagen→Amsterdam</td></tr><tr><td><b>順序</b></td><td>23</td></tr><tr><td><b>查詢名</b></td><td>Madame Tussauds Amsterdam</td></tr></table><p><a href="https://www.google.com/maps/search/?api=1&amp;query=Madame+Tussauds+Amsterdam">Google Maps</a></p>]]></description>
 <ExtendedData>
 <Data name="day_index"><value>19</value></Data>
 <Data name="date"><value>6/12</value></Data>
 <Data name="weekday"><value>星期五</value></Data>
 <Data name="day_label"><value>Day18</value></Data>
-<Data name="segment"><value>丹麥</value></Data>
+<Data name="segment"><value>荷蘭</value></Data>
 <Data name="route_title"><value>Copenhagen→Amsterdam</value></Data>
 <Data name="sequence"><value>23</value></Data>
 <Data name="place"><value>蠟像館</value></Data>
@@ -3509,14 +3509,14 @@
 </Placemark>
 <Placemark>
 <name>6/12 Day18-24 琴酒之家</name>
-<styleUrl>#denmark-point</styleUrl>
-<description><![CDATA[<table><tr><td><b>日期</b></td><td>6/12 星期五</td></tr><tr><td><b>區域</b></td><td>丹麥</td></tr><tr><td><b>路線</b></td><td>Copenhagen→Amsterdam</td></tr><tr><td><b>順序</b></td><td>24</td></tr><tr><td><b>查詢名</b></td><td>House of Bols Amsterdam</td></tr></table><p><a href="https://www.google.com/maps/search/?api=1&amp;query=House+of+Bols+Amsterdam">Google Maps</a></p>]]></description>
+<styleUrl>#netherlands-point</styleUrl>
+<description><![CDATA[<table><tr><td><b>日期</b></td><td>6/12 星期五</td></tr><tr><td><b>區域</b></td><td>荷蘭</td></tr><tr><td><b>路線</b></td><td>Copenhagen→Amsterdam</td></tr><tr><td><b>順序</b></td><td>24</td></tr><tr><td><b>查詢名</b></td><td>House of Bols Amsterdam</td></tr></table><p><a href="https://www.google.com/maps/search/?api=1&amp;query=House+of+Bols+Amsterdam">Google Maps</a></p>]]></description>
 <ExtendedData>
 <Data name="day_index"><value>19</value></Data>
 <Data name="date"><value>6/12</value></Data>
 <Data name="weekday"><value>星期五</value></Data>
 <Data name="day_label"><value>Day18</value></Data>
-<Data name="segment"><value>丹麥</value></Data>
+<Data name="segment"><value>荷蘭</value></Data>
 <Data name="route_title"><value>Copenhagen→Amsterdam</value></Data>
 <Data name="sequence"><value>24</value></Data>
 <Data name="place"><value>琴酒之家</value></Data>
@@ -3530,14 +3530,14 @@
 </Placemark>
 <Placemark>
 <name>6/12 Day18-25 Damrak大街</name>
-<styleUrl>#denmark-point</styleUrl>
-<description><![CDATA[<table><tr><td><b>日期</b></td><td>6/12 星期五</td></tr><tr><td><b>區域</b></td><td>丹麥</td></tr><tr><td><b>路線</b></td><td>Copenhagen→Amsterdam</td></tr><tr><td><b>順序</b></td><td>25</td></tr><tr><td><b>查詢名</b></td><td>Damrak Amsterdam</td></tr></table><p><a href="https://www.google.com/maps/search/?api=1&amp;query=Damrak+Amsterdam">Google Maps</a></p>]]></description>
+<styleUrl>#netherlands-point</styleUrl>
+<description><![CDATA[<table><tr><td><b>日期</b></td><td>6/12 星期五</td></tr><tr><td><b>區域</b></td><td>荷蘭</td></tr><tr><td><b>路線</b></td><td>Copenhagen→Amsterdam</td></tr><tr><td><b>順序</b></td><td>25</td></tr><tr><td><b>查詢名</b></td><td>Damrak Amsterdam</td></tr></table><p><a href="https://www.google.com/maps/search/?api=1&amp;query=Damrak+Amsterdam">Google Maps</a></p>]]></description>
 <ExtendedData>
 <Data name="day_index"><value>19</value></Data>
 <Data name="date"><value>6/12</value></Data>
 <Data name="weekday"><value>星期五</value></Data>
 <Data name="day_label"><value>Day18</value></Data>
-<Data name="segment"><value>丹麥</value></Data>
+<Data name="segment"><value>荷蘭</value></Data>
 <Data name="route_title"><value>Copenhagen→Amsterdam</value></Data>
 <Data name="sequence"><value>25</value></Data>
 <Data name="place"><value>Damrak大街</value></Data>
@@ -3551,14 +3551,14 @@
 </Placemark>
 <Placemark>
 <name>6/12 Day18-26 水壩廣場 Dam Square</name>
-<styleUrl>#denmark-point</styleUrl>
-<description><![CDATA[<table><tr><td><b>日期</b></td><td>6/12 星期五</td></tr><tr><td><b>區域</b></td><td>丹麥</td></tr><tr><td><b>路線</b></td><td>Copenhagen→Amsterdam</td></tr><tr><td><b>順序</b></td><td>26</td></tr><tr><td><b>查詢名</b></td><td>Dam Square Amsterdam</td></tr></table><p><a href="https://www.google.com/maps/search/?api=1&amp;query=Dam+Square+Amsterdam">Google Maps</a></p>]]></description>
+<styleUrl>#netherlands-point</styleUrl>
+<description><![CDATA[<table><tr><td><b>日期</b></td><td>6/12 星期五</td></tr><tr><td><b>區域</b></td><td>荷蘭</td></tr><tr><td><b>路線</b></td><td>Copenhagen→Amsterdam</td></tr><tr><td><b>順序</b></td><td>26</td></tr><tr><td><b>查詢名</b></td><td>Dam Square Amsterdam</td></tr></table><p><a href="https://www.google.com/maps/search/?api=1&amp;query=Dam+Square+Amsterdam">Google Maps</a></p>]]></description>
 <ExtendedData>
 <Data name="day_index"><value>19</value></Data>
 <Data name="date"><value>6/12</value></Data>
 <Data name="weekday"><value>星期五</value></Data>
 <Data name="day_label"><value>Day18</value></Data>
-<Data name="segment"><value>丹麥</value></Data>
+<Data name="segment"><value>荷蘭</value></Data>
 <Data name="route_title"><value>Copenhagen→Amsterdam</value></Data>
 <Data name="sequence"><value>26</value></Data>
 <Data name="place"><value>水壩廣場 Dam Square</value></Data>
@@ -3572,14 +3572,14 @@
 </Placemark>
 <Placemark>
 <name>6/12 Day18-27 Royal Palace Amsterdam</name>
-<styleUrl>#denmark-point</styleUrl>
-<description><![CDATA[<table><tr><td><b>日期</b></td><td>6/12 星期五</td></tr><tr><td><b>區域</b></td><td>丹麥</td></tr><tr><td><b>路線</b></td><td>Copenhagen→Amsterdam</td></tr><tr><td><b>順序</b></td><td>27</td></tr><tr><td><b>查詢名</b></td><td>Royal Palace Amsterdam</td></tr></table><p><a href="https://www.google.com/maps/search/?api=1&amp;query=Royal+Palace+Amsterdam">Google Maps</a></p>]]></description>
+<styleUrl>#netherlands-point</styleUrl>
+<description><![CDATA[<table><tr><td><b>日期</b></td><td>6/12 星期五</td></tr><tr><td><b>區域</b></td><td>荷蘭</td></tr><tr><td><b>路線</b></td><td>Copenhagen→Amsterdam</td></tr><tr><td><b>順序</b></td><td>27</td></tr><tr><td><b>查詢名</b></td><td>Royal Palace Amsterdam</td></tr></table><p><a href="https://www.google.com/maps/search/?api=1&amp;query=Royal+Palace+Amsterdam">Google Maps</a></p>]]></description>
 <ExtendedData>
 <Data name="day_index"><value>19</value></Data>
 <Data name="date"><value>6/12</value></Data>
 <Data name="weekday"><value>星期五</value></Data>
 <Data name="day_label"><value>Day18</value></Data>
-<Data name="segment"><value>丹麥</value></Data>
+<Data name="segment"><value>荷蘭</value></Data>
 <Data name="route_title"><value>Copenhagen→Amsterdam</value></Data>
 <Data name="sequence"><value>27</value></Data>
 <Data name="place"><value>Royal Palace Amsterdam</value></Data>
@@ -3593,14 +3593,14 @@
 </Placemark>
 <Placemark>
 <name>6/12 Day18-28 新教堂（用卡）</name>
-<styleUrl>#denmark-point</styleUrl>
-<description><![CDATA[<table><tr><td><b>日期</b></td><td>6/12 星期五</td></tr><tr><td><b>區域</b></td><td>丹麥</td></tr><tr><td><b>路線</b></td><td>Copenhagen→Amsterdam</td></tr><tr><td><b>順序</b></td><td>28</td></tr><tr><td><b>查詢名</b></td><td>Nieuwe Kerk Amsterdam</td></tr></table><p><a href="https://www.google.com/maps/search/?api=1&amp;query=Nieuwe+Kerk+Amsterdam">Google Maps</a></p>]]></description>
+<styleUrl>#netherlands-point</styleUrl>
+<description><![CDATA[<table><tr><td><b>日期</b></td><td>6/12 星期五</td></tr><tr><td><b>區域</b></td><td>荷蘭</td></tr><tr><td><b>路線</b></td><td>Copenhagen→Amsterdam</td></tr><tr><td><b>順序</b></td><td>28</td></tr><tr><td><b>查詢名</b></td><td>Nieuwe Kerk Amsterdam</td></tr></table><p><a href="https://www.google.com/maps/search/?api=1&amp;query=Nieuwe+Kerk+Amsterdam">Google Maps</a></p>]]></description>
 <ExtendedData>
 <Data name="day_index"><value>19</value></Data>
 <Data name="date"><value>6/12</value></Data>
 <Data name="weekday"><value>星期五</value></Data>
 <Data name="day_label"><value>Day18</value></Data>
-<Data name="segment"><value>丹麥</value></Data>
+<Data name="segment"><value>荷蘭</value></Data>
 <Data name="route_title"><value>Copenhagen→Amsterdam</value></Data>
 <Data name="sequence"><value>28</value></Data>
 <Data name="place"><value>新教堂（用卡）</value></Data>
@@ -3614,14 +3614,14 @@
 </Placemark>
 <Placemark>
 <name>6/12 Day18-29 Singel河</name>
-<styleUrl>#denmark-point</styleUrl>
-<description><![CDATA[<table><tr><td><b>日期</b></td><td>6/12 星期五</td></tr><tr><td><b>區域</b></td><td>丹麥</td></tr><tr><td><b>路線</b></td><td>Copenhagen→Amsterdam</td></tr><tr><td><b>順序</b></td><td>29</td></tr><tr><td><b>查詢名</b></td><td>Singel Amsterdam</td></tr></table><p><a href="https://www.google.com/maps/search/?api=1&amp;query=Singel+Amsterdam">Google Maps</a></p>]]></description>
+<styleUrl>#netherlands-point</styleUrl>
+<description><![CDATA[<table><tr><td><b>日期</b></td><td>6/12 星期五</td></tr><tr><td><b>區域</b></td><td>荷蘭</td></tr><tr><td><b>路線</b></td><td>Copenhagen→Amsterdam</td></tr><tr><td><b>順序</b></td><td>29</td></tr><tr><td><b>查詢名</b></td><td>Singel Amsterdam</td></tr></table><p><a href="https://www.google.com/maps/search/?api=1&amp;query=Singel+Amsterdam">Google Maps</a></p>]]></description>
 <ExtendedData>
 <Data name="day_index"><value>19</value></Data>
 <Data name="date"><value>6/12</value></Data>
 <Data name="weekday"><value>星期五</value></Data>
 <Data name="day_label"><value>Day18</value></Data>
-<Data name="segment"><value>丹麥</value></Data>
+<Data name="segment"><value>荷蘭</value></Data>
 <Data name="route_title"><value>Copenhagen→Amsterdam</value></Data>
 <Data name="sequence"><value>29</value></Data>
 <Data name="place"><value>Singel河</value></Data>
@@ -3635,14 +3635,14 @@
 </Placemark>
 <Placemark>
 <name>6/12 Day18-30 辛格花市</name>
-<styleUrl>#denmark-point</styleUrl>
-<description><![CDATA[<table><tr><td><b>日期</b></td><td>6/12 星期五</td></tr><tr><td><b>區域</b></td><td>丹麥</td></tr><tr><td><b>路線</b></td><td>Copenhagen→Amsterdam</td></tr><tr><td><b>順序</b></td><td>30</td></tr><tr><td><b>查詢名</b></td><td>Bloemenmarkt Amsterdam</td></tr></table><p><a href="https://www.google.com/maps/search/?api=1&amp;query=Bloemenmarkt+Amsterdam">Google Maps</a></p>]]></description>
+<styleUrl>#netherlands-point</styleUrl>
+<description><![CDATA[<table><tr><td><b>日期</b></td><td>6/12 星期五</td></tr><tr><td><b>區域</b></td><td>荷蘭</td></tr><tr><td><b>路線</b></td><td>Copenhagen→Amsterdam</td></tr><tr><td><b>順序</b></td><td>30</td></tr><tr><td><b>查詢名</b></td><td>Bloemenmarkt Amsterdam</td></tr></table><p><a href="https://www.google.com/maps/search/?api=1&amp;query=Bloemenmarkt+Amsterdam">Google Maps</a></p>]]></description>
 <ExtendedData>
 <Data name="day_index"><value>19</value></Data>
 <Data name="date"><value>6/12</value></Data>
 <Data name="weekday"><value>星期五</value></Data>
 <Data name="day_label"><value>Day18</value></Data>
-<Data name="segment"><value>丹麥</value></Data>
+<Data name="segment"><value>荷蘭</value></Data>
 <Data name="route_title"><value>Copenhagen→Amsterdam</value></Data>
 <Data name="sequence"><value>30</value></Data>
 <Data name="place"><value>辛格花市</value></Data>
@@ -3656,14 +3656,14 @@
 </Placemark>
 <Placemark>
 <name>6/12 Day18-31 紳士運河Herengracht</name>
-<styleUrl>#denmark-point</styleUrl>
-<description><![CDATA[<table><tr><td><b>日期</b></td><td>6/12 星期五</td></tr><tr><td><b>區域</b></td><td>丹麥</td></tr><tr><td><b>路線</b></td><td>Copenhagen→Amsterdam</td></tr><tr><td><b>順序</b></td><td>31</td></tr><tr><td><b>查詢名</b></td><td>Herengracht Amsterdam</td></tr></table><p><a href="https://www.google.com/maps/search/?api=1&amp;query=Herengracht+Amsterdam">Google Maps</a></p>]]></description>
+<styleUrl>#netherlands-point</styleUrl>
+<description><![CDATA[<table><tr><td><b>日期</b></td><td>6/12 星期五</td></tr><tr><td><b>區域</b></td><td>荷蘭</td></tr><tr><td><b>路線</b></td><td>Copenhagen→Amsterdam</td></tr><tr><td><b>順序</b></td><td>31</td></tr><tr><td><b>查詢名</b></td><td>Herengracht Amsterdam</td></tr></table><p><a href="https://www.google.com/maps/search/?api=1&amp;query=Herengracht+Amsterdam">Google Maps</a></p>]]></description>
 <ExtendedData>
 <Data name="day_index"><value>19</value></Data>
 <Data name="date"><value>6/12</value></Data>
 <Data name="weekday"><value>星期五</value></Data>
 <Data name="day_label"><value>Day18</value></Data>
-<Data name="segment"><value>丹麥</value></Data>
+<Data name="segment"><value>荷蘭</value></Data>
 <Data name="route_title"><value>Copenhagen→Amsterdam</value></Data>
 <Data name="sequence"><value>31</value></Data>
 <Data name="place"><value>紳士運河Herengracht</value></Data>
@@ -3677,14 +3677,14 @@
 </Placemark>
 <Placemark>
 <name>6/12 Day18-32 運河博物館</name>
-<styleUrl>#denmark-point</styleUrl>
-<description><![CDATA[<table><tr><td><b>日期</b></td><td>6/12 星期五</td></tr><tr><td><b>區域</b></td><td>丹麥</td></tr><tr><td><b>路線</b></td><td>Copenhagen→Amsterdam</td></tr><tr><td><b>順序</b></td><td>32</td></tr><tr><td><b>查詢名</b></td><td>Museum of the Canals Amsterdam</td></tr></table><p><a href="https://www.google.com/maps/search/?api=1&amp;query=Museum+of+the+Canals+Amsterdam">Google Maps</a></p>]]></description>
+<styleUrl>#netherlands-point</styleUrl>
+<description><![CDATA[<table><tr><td><b>日期</b></td><td>6/12 星期五</td></tr><tr><td><b>區域</b></td><td>荷蘭</td></tr><tr><td><b>路線</b></td><td>Copenhagen→Amsterdam</td></tr><tr><td><b>順序</b></td><td>32</td></tr><tr><td><b>查詢名</b></td><td>Museum of the Canals Amsterdam</td></tr></table><p><a href="https://www.google.com/maps/search/?api=1&amp;query=Museum+of+the+Canals+Amsterdam">Google Maps</a></p>]]></description>
 <ExtendedData>
 <Data name="day_index"><value>19</value></Data>
 <Data name="date"><value>6/12</value></Data>
 <Data name="weekday"><value>星期五</value></Data>
 <Data name="day_label"><value>Day18</value></Data>
-<Data name="segment"><value>丹麥</value></Data>
+<Data name="segment"><value>荷蘭</value></Data>
 <Data name="route_title"><value>Copenhagen→Amsterdam</value></Data>
 <Data name="sequence"><value>32</value></Data>
 <Data name="place"><value>運河博物館</value></Data>
@@ -3698,14 +3698,14 @@
 </Placemark>
 <Placemark>
 <name>6/12 Day18-33 皇帝運河Keizersgracht</name>
-<styleUrl>#denmark-point</styleUrl>
-<description><![CDATA[<table><tr><td><b>日期</b></td><td>6/12 星期五</td></tr><tr><td><b>區域</b></td><td>丹麥</td></tr><tr><td><b>路線</b></td><td>Copenhagen→Amsterdam</td></tr><tr><td><b>順序</b></td><td>33</td></tr><tr><td><b>查詢名</b></td><td>Keizersgracht Amsterdam</td></tr></table><p><a href="https://www.google.com/maps/search/?api=1&amp;query=Keizersgracht+Amsterdam">Google Maps</a></p>]]></description>
+<styleUrl>#netherlands-point</styleUrl>
+<description><![CDATA[<table><tr><td><b>日期</b></td><td>6/12 星期五</td></tr><tr><td><b>區域</b></td><td>荷蘭</td></tr><tr><td><b>路線</b></td><td>Copenhagen→Amsterdam</td></tr><tr><td><b>順序</b></td><td>33</td></tr><tr><td><b>查詢名</b></td><td>Keizersgracht Amsterdam</td></tr></table><p><a href="https://www.google.com/maps/search/?api=1&amp;query=Keizersgracht+Amsterdam">Google Maps</a></p>]]></description>
 <ExtendedData>
 <Data name="day_index"><value>19</value></Data>
 <Data name="date"><value>6/12</value></Data>
 <Data name="weekday"><value>星期五</value></Data>
 <Data name="day_label"><value>Day18</value></Data>
-<Data name="segment"><value>丹麥</value></Data>
+<Data name="segment"><value>荷蘭</value></Data>
 <Data name="route_title"><value>Copenhagen→Amsterdam</value></Data>
 <Data name="sequence"><value>33</value></Data>
 <Data name="place"><value>皇帝運河Keizersgracht</value></Data>
@@ -3719,14 +3719,14 @@
 </Placemark>
 <Placemark>
 <name>6/12 Day18-34 王子運河Prinsengracht</name>
-<styleUrl>#denmark-point</styleUrl>
-<description><![CDATA[<table><tr><td><b>日期</b></td><td>6/12 星期五</td></tr><tr><td><b>區域</b></td><td>丹麥</td></tr><tr><td><b>路線</b></td><td>Copenhagen→Amsterdam</td></tr><tr><td><b>順序</b></td><td>34</td></tr><tr><td><b>查詢名</b></td><td>Prinsengracht Amsterdam</td></tr></table><p><a href="https://www.google.com/maps/search/?api=1&amp;query=Prinsengracht+Amsterdam">Google Maps</a></p>]]></description>
+<styleUrl>#netherlands-point</styleUrl>
+<description><![CDATA[<table><tr><td><b>日期</b></td><td>6/12 星期五</td></tr><tr><td><b>區域</b></td><td>荷蘭</td></tr><tr><td><b>路線</b></td><td>Copenhagen→Amsterdam</td></tr><tr><td><b>順序</b></td><td>34</td></tr><tr><td><b>查詢名</b></td><td>Prinsengracht Amsterdam</td></tr></table><p><a href="https://www.google.com/maps/search/?api=1&amp;query=Prinsengracht+Amsterdam">Google Maps</a></p>]]></description>
 <ExtendedData>
 <Data name="day_index"><value>19</value></Data>
 <Data name="date"><value>6/12</value></Data>
 <Data name="weekday"><value>星期五</value></Data>
 <Data name="day_label"><value>Day18</value></Data>
-<Data name="segment"><value>丹麥</value></Data>
+<Data name="segment"><value>荷蘭</value></Data>
 <Data name="route_title"><value>Copenhagen→Amsterdam</value></Data>
 <Data name="sequence"><value>34</value></Data>
 <Data name="place"><value>王子運河Prinsengracht</value></Data>
@@ -3740,14 +3740,14 @@
 </Placemark>
 <Placemark>
 <name>6/12 Day18-35 辛格運河Singelgracht</name>
-<styleUrl>#denmark-point</styleUrl>
-<description><![CDATA[<table><tr><td><b>日期</b></td><td>6/12 星期五</td></tr><tr><td><b>區域</b></td><td>丹麥</td></tr><tr><td><b>路線</b></td><td>Copenhagen→Amsterdam</td></tr><tr><td><b>順序</b></td><td>35</td></tr><tr><td><b>查詢名</b></td><td>Singelgracht Amsterdam</td></tr></table><p><a href="https://www.google.com/maps/search/?api=1&amp;query=Singelgracht+Amsterdam">Google Maps</a></p>]]></description>
+<styleUrl>#netherlands-point</styleUrl>
+<description><![CDATA[<table><tr><td><b>日期</b></td><td>6/12 星期五</td></tr><tr><td><b>區域</b></td><td>荷蘭</td></tr><tr><td><b>路線</b></td><td>Copenhagen→Amsterdam</td></tr><tr><td><b>順序</b></td><td>35</td></tr><tr><td><b>查詢名</b></td><td>Singelgracht Amsterdam</td></tr></table><p><a href="https://www.google.com/maps/search/?api=1&amp;query=Singelgracht+Amsterdam">Google Maps</a></p>]]></description>
 <ExtendedData>
 <Data name="day_index"><value>19</value></Data>
 <Data name="date"><value>6/12</value></Data>
 <Data name="weekday"><value>星期五</value></Data>
 <Data name="day_label"><value>Day18</value></Data>
-<Data name="segment"><value>丹麥</value></Data>
+<Data name="segment"><value>荷蘭</value></Data>
 <Data name="route_title"><value>Copenhagen→Amsterdam</value></Data>
 <Data name="sequence"><value>35</value></Data>
 <Data name="place"><value>辛格運河Singelgracht</value></Data>
@@ -4277,12 +4277,12 @@
 <Data name="sequence"><value>4</value></Data>
 <Data name="place"><value>Museonder地下生態博物館</value></Data>
 <Data name="query"><value>Museonder De Hoge Veluwe</value></Data>
-<Data name="latitude"><value>52.0797058</value></Data>
-<Data name="longitude"><value>5.8310773</value></Data>
+<Data name="latitude"><value>52.098069</value></Data>
+<Data name="longitude"><value>5.829171</value></Data>
 <Data name="google_maps_url"><value>https://www.google.com/maps/search/?api=1&amp;query=Museonder+De+Hoge+Veluwe</value></Data>
 <Data name="source_text"><value>可免費租腳踏車。Museonder地下生態博物館（免費），</value></Data>
 </ExtendedData>
-<Point><coordinates>5.8310773,52.0797058,0</coordinates></Point>
+<Point><coordinates>5.829171,52.098069,0</coordinates></Point>
 </Placemark>
 <Placemark>
 <name>6/16 Day22-05 庫勒慕勒美術館</name>
@@ -4361,12 +4361,12 @@
 <Data name="sequence"><value>8</value></Data>
 <Data name="place"><value>聖馬丁主教座堂Domkerk</value></Data>
 <Data name="query"><value>Dom Church Utrecht</value></Data>
-<Data name="latitude"><value>52.0944469</value></Data>
-<Data name="longitude"><value>5.1225085</value></Data>
+<Data name="latitude"><value>52.0909</value></Data>
+<Data name="longitude"><value>5.1217</value></Data>
 <Data name="google_maps_url"><value>https://www.google.com/maps/search/?api=1&amp;query=Dom+Church+Utrecht</value></Data>
 <Data name="source_text"><value>六百多年聖馬丁主教座堂Domkerk，★主教塔 Domtoren :高112m，14.5歐可登456階上塔頂、</value></Data>
 </ExtendedData>
-<Point><coordinates>5.1225085,52.0944469,0</coordinates></Point>
+<Point><coordinates>5.1217,52.0909,0</coordinates></Point>
 </Placemark>
 <Placemark>
 <name>6/16 Day22-09 Domtoren</name>
@@ -4413,7 +4413,7 @@
 <Placemark>
 <name>6/16 Day22-11 中央火車站</name>
 <styleUrl>#netherlands-point</styleUrl>
-<description><![CDATA[<table><tr><td><b>日期</b></td><td>6/16 星期二</td></tr><tr><td><b>區域</b></td><td>荷蘭</td></tr><tr><td><b>路線</b></td><td>羊角村→190Km→Utrecht</td></tr><tr><td><b>順序</b></td><td>11</td></tr><tr><td><b>查詢名</b></td><td>Glasgow Central Station</td></tr></table><p><a href="https://www.google.com/maps/search/?api=1&amp;query=Glasgow+Central+Station">Google Maps</a></p>]]></description>
+<description><![CDATA[<table><tr><td><b>日期</b></td><td>6/16 星期二</td></tr><tr><td><b>區域</b></td><td>荷蘭</td></tr><tr><td><b>路線</b></td><td>羊角村→190Km→Utrecht</td></tr><tr><td><b>順序</b></td><td>11</td></tr><tr><td><b>查詢名</b></td><td>Utrecht Centraal</td></tr></table><p><a href="https://www.google.com/maps/search/?api=1&amp;query=Utrecht+Centraal">Google Maps</a></p>]]></description>
 <ExtendedData>
 <Data name="day_index"><value>23</value></Data>
 <Data name="date"><value>6/16</value></Data>
@@ -4423,13 +4423,13 @@
 <Data name="route_title"><value>羊角村→190Km→Utrecht</value></Data>
 <Data name="sequence"><value>11</value></Data>
 <Data name="place"><value>中央火車站</value></Data>
-<Data name="query"><value>Glasgow Central Station</value></Data>
-<Data name="latitude"><value>55.8607819</value></Data>
-<Data name="longitude"><value>-4.2586295</value></Data>
-<Data name="google_maps_url"><value>https://www.google.com/maps/search/?api=1&amp;query=Glasgow+Central+Station</value></Data>
+<Data name="query"><value>Utrecht Centraal</value></Data>
+<Data name="latitude"><value>52.089444</value></Data>
+<Data name="longitude"><value>5.110278</value></Data>
+<Data name="google_maps_url"><value>https://www.google.com/maps/search/?api=1&amp;query=Utrecht+Centraal</value></Data>
 <Data name="source_text"><value>國立音樂與管風琴博物館Nationaal Museum van Speelklok tot Prerement、超現代感的中央火車站、</value></Data>
 </ExtendedData>
-<Point><coordinates>-4.2586295,55.8607819,0</coordinates></Point>
+<Point><coordinates>5.110278,52.089444,0</coordinates></Point>
 </Placemark>
 <Placemark>
 <name>6/16 Day22-12 Hoog Catharijne</name>
@@ -4970,12 +4970,12 @@
 <Data name="sequence"><value>23</value></Data>
 <Data name="place"><value>方塊屋Kijk-Kubus</value></Data>
 <Data name="query"><value>Cube Houses Rotterdam</value></Data>
-<Data name="latitude"><value>51.9398654</value></Data>
-<Data name="longitude"><value>4.4816519</value></Data>
+<Data name="latitude"><value>51.9203</value></Data>
+<Data name="longitude"><value>4.4897</value></Data>
 <Data name="google_maps_url"><value>https://www.google.com/maps/search/?api=1&amp;query=Cube+Houses+Rotterdam</value></Data>
 <Data name="source_text"><value>市集～Markthal 市場（Market Hall）、方塊屋Kijk-Kubus、布萊克地鐵站Blaak、紅蘋果The Red</value></Data>
 </ExtendedData>
-<Point><coordinates>4.4816519,51.9398654,0</coordinates></Point>
+<Point><coordinates>4.4897,51.9203,0</coordinates></Point>
 </Placemark>
 <Placemark>
 <name>6/17 Day23-24 Blaak</name>
@@ -5147,14 +5147,14 @@
 </Placemark>
 <Placemark>
 <name>6/18 Day24-01 小孩堤防Kinderdijk風車群</name>
-<styleUrl>#netherlands-point</styleUrl>
-<description><![CDATA[<table><tr><td><b>日期</b></td><td>6/18 星期四</td></tr><tr><td><b>區域</b></td><td>荷蘭</td></tr><tr><td><b>路線</b></td><td>Rotterdam→Anterwerpen</td></tr><tr><td><b>順序</b></td><td>1</td></tr><tr><td><b>查詢名</b></td><td>Kinderdijk windmills Netherlands</td></tr></table><p><a href="https://www.google.com/maps/search/?api=1&amp;query=Kinderdijk+windmills+Netherlands">Google Maps</a></p>]]></description>
+<styleUrl>#belgium-point</styleUrl>
+<description><![CDATA[<table><tr><td><b>日期</b></td><td>6/18 星期四</td></tr><tr><td><b>區域</b></td><td>比利時</td></tr><tr><td><b>路線</b></td><td>Rotterdam→Anterwerpen</td></tr><tr><td><b>順序</b></td><td>1</td></tr><tr><td><b>查詢名</b></td><td>Kinderdijk windmills Netherlands</td></tr></table><p><a href="https://www.google.com/maps/search/?api=1&amp;query=Kinderdijk+windmills+Netherlands">Google Maps</a></p>]]></description>
 <ExtendedData>
 <Data name="day_index"><value>25</value></Data>
 <Data name="date"><value>6/18</value></Data>
 <Data name="weekday"><value>星期四</value></Data>
 <Data name="day_label"><value>Day24</value></Data>
-<Data name="segment"><value>荷蘭</value></Data>
+<Data name="segment"><value>比利時</value></Data>
 <Data name="route_title"><value>Rotterdam→Anterwerpen</value></Data>
 <Data name="sequence"><value>1</value></Data>
 <Data name="place"><value>小孩堤防Kinderdijk風車群</value></Data>
@@ -5168,14 +5168,14 @@
 </Placemark>
 <Placemark>
 <name>6/18 Day24-02 Antwerpen安特衛普</name>
-<styleUrl>#netherlands-point</styleUrl>
-<description><![CDATA[<table><tr><td><b>日期</b></td><td>6/18 星期四</td></tr><tr><td><b>區域</b></td><td>荷蘭</td></tr><tr><td><b>路線</b></td><td>Rotterdam→Anterwerpen</td></tr><tr><td><b>順序</b></td><td>2</td></tr><tr><td><b>查詢名</b></td><td>Antwerp Belgium</td></tr></table><p><a href="https://www.google.com/maps/search/?api=1&amp;query=Antwerp+Belgium">Google Maps</a></p>]]></description>
+<styleUrl>#belgium-point</styleUrl>
+<description><![CDATA[<table><tr><td><b>日期</b></td><td>6/18 星期四</td></tr><tr><td><b>區域</b></td><td>比利時</td></tr><tr><td><b>路線</b></td><td>Rotterdam→Anterwerpen</td></tr><tr><td><b>順序</b></td><td>2</td></tr><tr><td><b>查詢名</b></td><td>Antwerp Belgium</td></tr></table><p><a href="https://www.google.com/maps/search/?api=1&amp;query=Antwerp+Belgium">Google Maps</a></p>]]></description>
 <ExtendedData>
 <Data name="day_index"><value>25</value></Data>
 <Data name="date"><value>6/18</value></Data>
 <Data name="weekday"><value>星期四</value></Data>
 <Data name="day_label"><value>Day24</value></Data>
-<Data name="segment"><value>荷蘭</value></Data>
+<Data name="segment"><value>比利時</value></Data>
 <Data name="route_title"><value>Rotterdam→Anterwerpen</value></Data>
 <Data name="sequence"><value>2</value></Data>
 <Data name="place"><value>Antwerpen安特衛普</value></Data>
@@ -5189,14 +5189,14 @@
 </Placemark>
 <Placemark>
 <name>6/18 Day24-03 中央車站（鐵道聖殿）</name>
-<styleUrl>#netherlands-point</styleUrl>
-<description><![CDATA[<table><tr><td><b>日期</b></td><td>6/18 星期四</td></tr><tr><td><b>區域</b></td><td>荷蘭</td></tr><tr><td><b>路線</b></td><td>Rotterdam→Anterwerpen</td></tr><tr><td><b>順序</b></td><td>3</td></tr><tr><td><b>查詢名</b></td><td>Antwerpen-Centraal</td></tr></table><p><a href="https://www.google.com/maps/search/?api=1&amp;query=Antwerpen-Centraal">Google Maps</a></p>]]></description>
+<styleUrl>#belgium-point</styleUrl>
+<description><![CDATA[<table><tr><td><b>日期</b></td><td>6/18 星期四</td></tr><tr><td><b>區域</b></td><td>比利時</td></tr><tr><td><b>路線</b></td><td>Rotterdam→Anterwerpen</td></tr><tr><td><b>順序</b></td><td>3</td></tr><tr><td><b>查詢名</b></td><td>Antwerpen-Centraal</td></tr></table><p><a href="https://www.google.com/maps/search/?api=1&amp;query=Antwerpen-Centraal">Google Maps</a></p>]]></description>
 <ExtendedData>
 <Data name="day_index"><value>25</value></Data>
 <Data name="date"><value>6/18</value></Data>
 <Data name="weekday"><value>星期四</value></Data>
 <Data name="day_label"><value>Day24</value></Data>
-<Data name="segment"><value>荷蘭</value></Data>
+<Data name="segment"><value>比利時</value></Data>
 <Data name="route_title"><value>Rotterdam→Anterwerpen</value></Data>
 <Data name="sequence"><value>3</value></Data>
 <Data name="place"><value>中央車站（鐵道聖殿）</value></Data>
@@ -5210,14 +5210,14 @@
 </Placemark>
 <Placemark>
 <name>6/18 Day24-04 Vlaamse Opera</name>
-<styleUrl>#netherlands-point</styleUrl>
-<description><![CDATA[<table><tr><td><b>日期</b></td><td>6/18 星期四</td></tr><tr><td><b>區域</b></td><td>荷蘭</td></tr><tr><td><b>路線</b></td><td>Rotterdam→Anterwerpen</td></tr><tr><td><b>順序</b></td><td>4</td></tr><tr><td><b>查詢名</b></td><td>Opera Antwerpen</td></tr></table><p><a href="https://www.google.com/maps/search/?api=1&amp;query=Opera+Antwerpen">Google Maps</a></p>]]></description>
+<styleUrl>#belgium-point</styleUrl>
+<description><![CDATA[<table><tr><td><b>日期</b></td><td>6/18 星期四</td></tr><tr><td><b>區域</b></td><td>比利時</td></tr><tr><td><b>路線</b></td><td>Rotterdam→Anterwerpen</td></tr><tr><td><b>順序</b></td><td>4</td></tr><tr><td><b>查詢名</b></td><td>Opera Antwerpen</td></tr></table><p><a href="https://www.google.com/maps/search/?api=1&amp;query=Opera+Antwerpen">Google Maps</a></p>]]></description>
 <ExtendedData>
 <Data name="day_index"><value>25</value></Data>
 <Data name="date"><value>6/18</value></Data>
 <Data name="weekday"><value>星期四</value></Data>
 <Data name="day_label"><value>Day24</value></Data>
-<Data name="segment"><value>荷蘭</value></Data>
+<Data name="segment"><value>比利時</value></Data>
 <Data name="route_title"><value>Rotterdam→Anterwerpen</value></Data>
 <Data name="sequence"><value>4</value></Data>
 <Data name="place"><value>Vlaamse Opera</value></Data>
@@ -5231,14 +5231,14 @@
 </Placemark>
 <Placemark>
 <name>6/18 Day24-05 梅爾徒步區Meir</name>
-<styleUrl>#netherlands-point</styleUrl>
-<description><![CDATA[<table><tr><td><b>日期</b></td><td>6/18 星期四</td></tr><tr><td><b>區域</b></td><td>荷蘭</td></tr><tr><td><b>路線</b></td><td>Rotterdam→Anterwerpen</td></tr><tr><td><b>順序</b></td><td>5</td></tr><tr><td><b>查詢名</b></td><td>Meir Antwerp</td></tr></table><p><a href="https://www.google.com/maps/search/?api=1&amp;query=Meir+Antwerp">Google Maps</a></p>]]></description>
+<styleUrl>#belgium-point</styleUrl>
+<description><![CDATA[<table><tr><td><b>日期</b></td><td>6/18 星期四</td></tr><tr><td><b>區域</b></td><td>比利時</td></tr><tr><td><b>路線</b></td><td>Rotterdam→Anterwerpen</td></tr><tr><td><b>順序</b></td><td>5</td></tr><tr><td><b>查詢名</b></td><td>Meir Antwerp</td></tr></table><p><a href="https://www.google.com/maps/search/?api=1&amp;query=Meir+Antwerp">Google Maps</a></p>]]></description>
 <ExtendedData>
 <Data name="day_index"><value>25</value></Data>
 <Data name="date"><value>6/18</value></Data>
 <Data name="weekday"><value>星期四</value></Data>
 <Data name="day_label"><value>Day24</value></Data>
-<Data name="segment"><value>荷蘭</value></Data>
+<Data name="segment"><value>比利時</value></Data>
 <Data name="route_title"><value>Rotterdam→Anterwerpen</value></Data>
 <Data name="sequence"><value>5</value></Data>
 <Data name="place"><value>梅爾徒步區Meir</value></Data>
@@ -5252,35 +5252,35 @@
 </Placemark>
 <Placemark>
 <name>6/18 Day24-06 Anthony Van Dyck雕像</name>
-<styleUrl>#netherlands-point</styleUrl>
-<description><![CDATA[<table><tr><td><b>日期</b></td><td>6/18 星期四</td></tr><tr><td><b>區域</b></td><td>荷蘭</td></tr><tr><td><b>路線</b></td><td>Rotterdam→Anterwerpen</td></tr><tr><td><b>順序</b></td><td>6</td></tr><tr><td><b>查詢名</b></td><td>Anthony van Dyck statue Antwerp</td></tr></table><p><a href="https://www.google.com/maps/search/?api=1&amp;query=Anthony+van+Dyck+statue+Antwerp">Google Maps</a></p>]]></description>
+<styleUrl>#belgium-point</styleUrl>
+<description><![CDATA[<table><tr><td><b>日期</b></td><td>6/18 星期四</td></tr><tr><td><b>區域</b></td><td>比利時</td></tr><tr><td><b>路線</b></td><td>Rotterdam→Anterwerpen</td></tr><tr><td><b>順序</b></td><td>6</td></tr><tr><td><b>查詢名</b></td><td>Anthony van Dyck statue Antwerp</td></tr></table><p><a href="https://www.google.com/maps/search/?api=1&amp;query=Anthony+van+Dyck+statue+Antwerp">Google Maps</a></p>]]></description>
 <ExtendedData>
 <Data name="day_index"><value>25</value></Data>
 <Data name="date"><value>6/18</value></Data>
 <Data name="weekday"><value>星期四</value></Data>
 <Data name="day_label"><value>Day24</value></Data>
-<Data name="segment"><value>荷蘭</value></Data>
+<Data name="segment"><value>比利時</value></Data>
 <Data name="route_title"><value>Rotterdam→Anterwerpen</value></Data>
 <Data name="sequence"><value>6</value></Data>
 <Data name="place"><value>Anthony Van Dyck雕像</value></Data>
 <Data name="query"><value>Anthony van Dyck statue Antwerp</value></Data>
-<Data name="latitude"><value>51.0617737</value></Data>
-<Data name="longitude"><value>4.3604949</value></Data>
+<Data name="latitude"><value>51.2187</value></Data>
+<Data name="longitude"><value>4.4082</value></Data>
 <Data name="google_maps_url"><value>https://www.google.com/maps/search/?api=1&amp;query=Anthony+van+Dyck+statue+Antwerp</value></Data>
 <Data name="source_text"><value>Anthony Van Dyck雕像→南方280m魯本斯故居Rubenshuis、梅爾地鐵站、聖嘉祿•鮑榮茂教堂</value></Data>
 </ExtendedData>
-<Point><coordinates>4.3604949,51.0617737,0</coordinates></Point>
+<Point><coordinates>4.4082,51.2187,0</coordinates></Point>
 </Placemark>
 <Placemark>
 <name>6/18 Day24-07 魯本斯故居Rubenshuis</name>
-<styleUrl>#netherlands-point</styleUrl>
-<description><![CDATA[<table><tr><td><b>日期</b></td><td>6/18 星期四</td></tr><tr><td><b>區域</b></td><td>荷蘭</td></tr><tr><td><b>路線</b></td><td>Rotterdam→Anterwerpen</td></tr><tr><td><b>順序</b></td><td>7</td></tr><tr><td><b>查詢名</b></td><td>Rubenshuis Antwerp</td></tr></table><p><a href="https://www.google.com/maps/search/?api=1&amp;query=Rubenshuis+Antwerp">Google Maps</a></p>]]></description>
+<styleUrl>#belgium-point</styleUrl>
+<description><![CDATA[<table><tr><td><b>日期</b></td><td>6/18 星期四</td></tr><tr><td><b>區域</b></td><td>比利時</td></tr><tr><td><b>路線</b></td><td>Rotterdam→Anterwerpen</td></tr><tr><td><b>順序</b></td><td>7</td></tr><tr><td><b>查詢名</b></td><td>Rubenshuis Antwerp</td></tr></table><p><a href="https://www.google.com/maps/search/?api=1&amp;query=Rubenshuis+Antwerp">Google Maps</a></p>]]></description>
 <ExtendedData>
 <Data name="day_index"><value>25</value></Data>
 <Data name="date"><value>6/18</value></Data>
 <Data name="weekday"><value>星期四</value></Data>
 <Data name="day_label"><value>Day24</value></Data>
-<Data name="segment"><value>荷蘭</value></Data>
+<Data name="segment"><value>比利時</value></Data>
 <Data name="route_title"><value>Rotterdam→Anterwerpen</value></Data>
 <Data name="sequence"><value>7</value></Data>
 <Data name="place"><value>魯本斯故居Rubenshuis</value></Data>
@@ -5294,14 +5294,14 @@
 </Placemark>
 <Placemark>
 <name>6/18 Day24-08 聖嘉祿•鮑榮茂教堂</name>
-<styleUrl>#netherlands-point</styleUrl>
-<description><![CDATA[<table><tr><td><b>日期</b></td><td>6/18 星期四</td></tr><tr><td><b>區域</b></td><td>荷蘭</td></tr><tr><td><b>路線</b></td><td>Rotterdam→Anterwerpen</td></tr><tr><td><b>順序</b></td><td>8</td></tr><tr><td><b>查詢名</b></td><td>St. Charles Borromeo Church Antwerp</td></tr></table><p><a href="https://www.google.com/maps/search/?api=1&amp;query=St.+Charles+Borromeo+Church+Antwerp">Google Maps</a></p>]]></description>
+<styleUrl>#belgium-point</styleUrl>
+<description><![CDATA[<table><tr><td><b>日期</b></td><td>6/18 星期四</td></tr><tr><td><b>區域</b></td><td>比利時</td></tr><tr><td><b>路線</b></td><td>Rotterdam→Anterwerpen</td></tr><tr><td><b>順序</b></td><td>8</td></tr><tr><td><b>查詢名</b></td><td>St. Charles Borromeo Church Antwerp</td></tr></table><p><a href="https://www.google.com/maps/search/?api=1&amp;query=St.+Charles+Borromeo+Church+Antwerp">Google Maps</a></p>]]></description>
 <ExtendedData>
 <Data name="day_index"><value>25</value></Data>
 <Data name="date"><value>6/18</value></Data>
 <Data name="weekday"><value>星期四</value></Data>
 <Data name="day_label"><value>Day24</value></Data>
-<Data name="segment"><value>荷蘭</value></Data>
+<Data name="segment"><value>比利時</value></Data>
 <Data name="route_title"><value>Rotterdam→Anterwerpen</value></Data>
 <Data name="sequence"><value>8</value></Data>
 <Data name="place"><value>聖嘉祿•鮑榮茂教堂</value></Data>
@@ -5315,14 +5315,14 @@
 </Placemark>
 <Placemark>
 <name>6/18 Day24-09 Onze-Lieve-Vrouwekathedraal</name>
-<styleUrl>#netherlands-point</styleUrl>
-<description><![CDATA[<table><tr><td><b>日期</b></td><td>6/18 星期四</td></tr><tr><td><b>區域</b></td><td>荷蘭</td></tr><tr><td><b>路線</b></td><td>Rotterdam→Anterwerpen</td></tr><tr><td><b>順序</b></td><td>9</td></tr><tr><td><b>查詢名</b></td><td>Cathedral of Our Lady Antwerp</td></tr></table><p><a href="https://www.google.com/maps/search/?api=1&amp;query=Cathedral+of+Our+Lady+Antwerp">Google Maps</a></p>]]></description>
+<styleUrl>#belgium-point</styleUrl>
+<description><![CDATA[<table><tr><td><b>日期</b></td><td>6/18 星期四</td></tr><tr><td><b>區域</b></td><td>比利時</td></tr><tr><td><b>路線</b></td><td>Rotterdam→Anterwerpen</td></tr><tr><td><b>順序</b></td><td>9</td></tr><tr><td><b>查詢名</b></td><td>Cathedral of Our Lady Antwerp</td></tr></table><p><a href="https://www.google.com/maps/search/?api=1&amp;query=Cathedral+of+Our+Lady+Antwerp">Google Maps</a></p>]]></description>
 <ExtendedData>
 <Data name="day_index"><value>25</value></Data>
 <Data name="date"><value>6/18</value></Data>
 <Data name="weekday"><value>星期四</value></Data>
 <Data name="day_label"><value>Day24</value></Data>
-<Data name="segment"><value>荷蘭</value></Data>
+<Data name="segment"><value>比利時</value></Data>
 <Data name="route_title"><value>Rotterdam→Anterwerpen</value></Data>
 <Data name="sequence"><value>9</value></Data>
 <Data name="place"><value>Onze-Lieve-Vrouwekathedraal</value></Data>
@@ -5336,14 +5336,14 @@
 </Placemark>
 <Placemark>
 <name>6/18 Day24-10 Vlaaikensgang</name>
-<styleUrl>#netherlands-point</styleUrl>
-<description><![CDATA[<table><tr><td><b>日期</b></td><td>6/18 星期四</td></tr><tr><td><b>區域</b></td><td>荷蘭</td></tr><tr><td><b>路線</b></td><td>Rotterdam→Anterwerpen</td></tr><tr><td><b>順序</b></td><td>10</td></tr><tr><td><b>查詢名</b></td><td>Vlaeykensgang Antwerp</td></tr></table><p><a href="https://www.google.com/maps/search/?api=1&amp;query=Vlaeykensgang+Antwerp">Google Maps</a></p>]]></description>
+<styleUrl>#belgium-point</styleUrl>
+<description><![CDATA[<table><tr><td><b>日期</b></td><td>6/18 星期四</td></tr><tr><td><b>區域</b></td><td>比利時</td></tr><tr><td><b>路線</b></td><td>Rotterdam→Anterwerpen</td></tr><tr><td><b>順序</b></td><td>10</td></tr><tr><td><b>查詢名</b></td><td>Vlaeykensgang Antwerp</td></tr></table><p><a href="https://www.google.com/maps/search/?api=1&amp;query=Vlaeykensgang+Antwerp">Google Maps</a></p>]]></description>
 <ExtendedData>
 <Data name="day_index"><value>25</value></Data>
 <Data name="date"><value>6/18</value></Data>
 <Data name="weekday"><value>星期四</value></Data>
 <Data name="day_label"><value>Day24</value></Data>
-<Data name="segment"><value>荷蘭</value></Data>
+<Data name="segment"><value>比利時</value></Data>
 <Data name="route_title"><value>Rotterdam→Anterwerpen</value></Data>
 <Data name="sequence"><value>10</value></Data>
 <Data name="place"><value>Vlaaikensgang</value></Data>
@@ -5357,14 +5357,14 @@
 </Placemark>
 <Placemark>
 <name>6/18 Day24-11 市集大廣場Town Square</name>
-<styleUrl>#netherlands-point</styleUrl>
-<description><![CDATA[<table><tr><td><b>日期</b></td><td>6/18 星期四</td></tr><tr><td><b>區域</b></td><td>荷蘭</td></tr><tr><td><b>路線</b></td><td>Rotterdam→Anterwerpen</td></tr><tr><td><b>順序</b></td><td>11</td></tr><tr><td><b>查詢名</b></td><td>Grote Markt Antwerp</td></tr></table><p><a href="https://www.google.com/maps/search/?api=1&amp;query=Grote+Markt+Antwerp">Google Maps</a></p>]]></description>
+<styleUrl>#belgium-point</styleUrl>
+<description><![CDATA[<table><tr><td><b>日期</b></td><td>6/18 星期四</td></tr><tr><td><b>區域</b></td><td>比利時</td></tr><tr><td><b>路線</b></td><td>Rotterdam→Anterwerpen</td></tr><tr><td><b>順序</b></td><td>11</td></tr><tr><td><b>查詢名</b></td><td>Grote Markt Antwerp</td></tr></table><p><a href="https://www.google.com/maps/search/?api=1&amp;query=Grote+Markt+Antwerp">Google Maps</a></p>]]></description>
 <ExtendedData>
 <Data name="day_index"><value>25</value></Data>
 <Data name="date"><value>6/18</value></Data>
 <Data name="weekday"><value>星期四</value></Data>
 <Data name="day_label"><value>Day24</value></Data>
-<Data name="segment"><value>荷蘭</value></Data>
+<Data name="segment"><value>比利時</value></Data>
 <Data name="route_title"><value>Rotterdam→Anterwerpen</value></Data>
 <Data name="sequence"><value>11</value></Data>
 <Data name="place"><value>市集大廣場Town Square</value></Data>
@@ -5378,14 +5378,14 @@
 </Placemark>
 <Placemark>
 <name>6/18 Day24-12 Brabofontein</name>
-<styleUrl>#netherlands-point</styleUrl>
-<description><![CDATA[<table><tr><td><b>日期</b></td><td>6/18 星期四</td></tr><tr><td><b>區域</b></td><td>荷蘭</td></tr><tr><td><b>路線</b></td><td>Rotterdam→Anterwerpen</td></tr><tr><td><b>順序</b></td><td>12</td></tr><tr><td><b>查詢名</b></td><td>Brabo Fountain Antwerp</td></tr></table><p><a href="https://www.google.com/maps/search/?api=1&amp;query=Brabo+Fountain+Antwerp">Google Maps</a></p>]]></description>
+<styleUrl>#belgium-point</styleUrl>
+<description><![CDATA[<table><tr><td><b>日期</b></td><td>6/18 星期四</td></tr><tr><td><b>區域</b></td><td>比利時</td></tr><tr><td><b>路線</b></td><td>Rotterdam→Anterwerpen</td></tr><tr><td><b>順序</b></td><td>12</td></tr><tr><td><b>查詢名</b></td><td>Brabo Fountain Antwerp</td></tr></table><p><a href="https://www.google.com/maps/search/?api=1&amp;query=Brabo+Fountain+Antwerp">Google Maps</a></p>]]></description>
 <ExtendedData>
 <Data name="day_index"><value>25</value></Data>
 <Data name="date"><value>6/18</value></Data>
 <Data name="weekday"><value>星期四</value></Data>
 <Data name="day_label"><value>Day24</value></Data>
-<Data name="segment"><value>荷蘭</value></Data>
+<Data name="segment"><value>比利時</value></Data>
 <Data name="route_title"><value>Rotterdam→Anterwerpen</value></Data>
 <Data name="sequence"><value>12</value></Data>
 <Data name="place"><value>Brabofontein</value></Data>
@@ -5399,14 +5399,14 @@
 </Placemark>
 <Placemark>
 <name>6/18 Day24-13 Het Steen</name>
-<styleUrl>#netherlands-point</styleUrl>
-<description><![CDATA[<table><tr><td><b>日期</b></td><td>6/18 星期四</td></tr><tr><td><b>區域</b></td><td>荷蘭</td></tr><tr><td><b>路線</b></td><td>Rotterdam→Anterwerpen</td></tr><tr><td><b>順序</b></td><td>13</td></tr><tr><td><b>查詢名</b></td><td>Het Steen Antwerp</td></tr></table><p><a href="https://www.google.com/maps/search/?api=1&amp;query=Het+Steen+Antwerp">Google Maps</a></p>]]></description>
+<styleUrl>#belgium-point</styleUrl>
+<description><![CDATA[<table><tr><td><b>日期</b></td><td>6/18 星期四</td></tr><tr><td><b>區域</b></td><td>比利時</td></tr><tr><td><b>路線</b></td><td>Rotterdam→Anterwerpen</td></tr><tr><td><b>順序</b></td><td>13</td></tr><tr><td><b>查詢名</b></td><td>Het Steen Antwerp</td></tr></table><p><a href="https://www.google.com/maps/search/?api=1&amp;query=Het+Steen+Antwerp">Google Maps</a></p>]]></description>
 <ExtendedData>
 <Data name="day_index"><value>25</value></Data>
 <Data name="date"><value>6/18</value></Data>
 <Data name="weekday"><value>星期四</value></Data>
 <Data name="day_label"><value>Day24</value></Data>
-<Data name="segment"><value>荷蘭</value></Data>
+<Data name="segment"><value>比利時</value></Data>
 <Data name="route_title"><value>Rotterdam→Anterwerpen</value></Data>
 <Data name="sequence"><value>13</value></Data>
 <Data name="place"><value>Het Steen</value></Data>
@@ -5420,35 +5420,35 @@
 </Placemark>
 <Placemark>
 <name>6/18 Day24-14 Druon Antigoon雕像</name>
-<styleUrl>#netherlands-point</styleUrl>
-<description><![CDATA[<table><tr><td><b>日期</b></td><td>6/18 星期四</td></tr><tr><td><b>區域</b></td><td>荷蘭</td></tr><tr><td><b>路線</b></td><td>Rotterdam→Anterwerpen</td></tr><tr><td><b>順序</b></td><td>14</td></tr><tr><td><b>查詢名</b></td><td>Druon Antigoon statue Antwerp</td></tr></table><p><a href="https://www.google.com/maps/search/?api=1&amp;query=Druon+Antigoon+statue+Antwerp">Google Maps</a></p>]]></description>
+<styleUrl>#belgium-point</styleUrl>
+<description><![CDATA[<table><tr><td><b>日期</b></td><td>6/18 星期四</td></tr><tr><td><b>區域</b></td><td>比利時</td></tr><tr><td><b>路線</b></td><td>Rotterdam→Anterwerpen</td></tr><tr><td><b>順序</b></td><td>14</td></tr><tr><td><b>查詢名</b></td><td>Druon Antigoon statue Antwerp</td></tr></table><p><a href="https://www.google.com/maps/search/?api=1&amp;query=Druon+Antigoon+statue+Antwerp">Google Maps</a></p>]]></description>
 <ExtendedData>
 <Data name="day_index"><value>25</value></Data>
 <Data name="date"><value>6/18</value></Data>
 <Data name="weekday"><value>星期四</value></Data>
 <Data name="day_label"><value>Day24</value></Data>
-<Data name="segment"><value>荷蘭</value></Data>
+<Data name="segment"><value>比利時</value></Data>
 <Data name="route_title"><value>Rotterdam→Anterwerpen</value></Data>
 <Data name="sequence"><value>14</value></Data>
 <Data name="place"><value>Druon Antigoon雕像</value></Data>
 <Data name="query"><value>Druon Antigoon statue Antwerp</value></Data>
-<Data name="latitude"><value>51.2152554</value></Data>
-<Data name="longitude"><value>4.4089373</value></Data>
+<Data name="latitude"><value>51.2213</value></Data>
+<Data name="longitude"><value>4.3972</value></Data>
 <Data name="google_maps_url"><value>https://www.google.com/maps/search/?api=1&amp;query=Druon+Antigoon+statue+Antwerp</value></Data>
 <Data name="source_text"><value>Guild Houses、史汀城堡Het Steen（巨人Druon Antigoon雕像）、聖保祿教堂Sint-Pauluskerk、</value></Data>
 </ExtendedData>
-<Point><coordinates>4.4089373,51.2152554,0</coordinates></Point>
+<Point><coordinates>4.3972,51.2213,0</coordinates></Point>
 </Placemark>
 <Placemark>
 <name>6/18 Day24-15 Sint-Pauluskerk</name>
-<styleUrl>#netherlands-point</styleUrl>
-<description><![CDATA[<table><tr><td><b>日期</b></td><td>6/18 星期四</td></tr><tr><td><b>區域</b></td><td>荷蘭</td></tr><tr><td><b>路線</b></td><td>Rotterdam→Anterwerpen</td></tr><tr><td><b>順序</b></td><td>15</td></tr><tr><td><b>查詢名</b></td><td>St Paul&#x27;s Church Antwerp</td></tr></table><p><a href="https://www.google.com/maps/search/?api=1&amp;query=St+Paul%27s+Church+Antwerp">Google Maps</a></p>]]></description>
+<styleUrl>#belgium-point</styleUrl>
+<description><![CDATA[<table><tr><td><b>日期</b></td><td>6/18 星期四</td></tr><tr><td><b>區域</b></td><td>比利時</td></tr><tr><td><b>路線</b></td><td>Rotterdam→Anterwerpen</td></tr><tr><td><b>順序</b></td><td>15</td></tr><tr><td><b>查詢名</b></td><td>St Paul&#x27;s Church Antwerp</td></tr></table><p><a href="https://www.google.com/maps/search/?api=1&amp;query=St+Paul%27s+Church+Antwerp">Google Maps</a></p>]]></description>
 <ExtendedData>
 <Data name="day_index"><value>25</value></Data>
 <Data name="date"><value>6/18</value></Data>
 <Data name="weekday"><value>星期四</value></Data>
 <Data name="day_label"><value>Day24</value></Data>
-<Data name="segment"><value>荷蘭</value></Data>
+<Data name="segment"><value>比利時</value></Data>
 <Data name="route_title"><value>Rotterdam→Anterwerpen</value></Data>
 <Data name="sequence"><value>15</value></Data>
 <Data name="place"><value>Sint-Pauluskerk</value></Data>
@@ -5462,14 +5462,14 @@
 </Placemark>
 <Placemark>
 <name>6/18 Day24-16 Museum Plantin-Moretus</name>
-<styleUrl>#netherlands-point</styleUrl>
-<description><![CDATA[<table><tr><td><b>日期</b></td><td>6/18 星期四</td></tr><tr><td><b>區域</b></td><td>荷蘭</td></tr><tr><td><b>路線</b></td><td>Rotterdam→Anterwerpen</td></tr><tr><td><b>順序</b></td><td>16</td></tr><tr><td><b>查詢名</b></td><td>Museum Plantin-Moretus Antwerp</td></tr></table><p><a href="https://www.google.com/maps/search/?api=1&amp;query=Museum+Plantin-Moretus+Antwerp">Google Maps</a></p>]]></description>
+<styleUrl>#belgium-point</styleUrl>
+<description><![CDATA[<table><tr><td><b>日期</b></td><td>6/18 星期四</td></tr><tr><td><b>區域</b></td><td>比利時</td></tr><tr><td><b>路線</b></td><td>Rotterdam→Anterwerpen</td></tr><tr><td><b>順序</b></td><td>16</td></tr><tr><td><b>查詢名</b></td><td>Museum Plantin-Moretus Antwerp</td></tr></table><p><a href="https://www.google.com/maps/search/?api=1&amp;query=Museum+Plantin-Moretus+Antwerp">Google Maps</a></p>]]></description>
 <ExtendedData>
 <Data name="day_index"><value>25</value></Data>
 <Data name="date"><value>6/18</value></Data>
 <Data name="weekday"><value>星期四</value></Data>
 <Data name="day_label"><value>Day24</value></Data>
-<Data name="segment"><value>荷蘭</value></Data>
+<Data name="segment"><value>比利時</value></Data>
 <Data name="route_title"><value>Rotterdam→Anterwerpen</value></Data>
 <Data name="sequence"><value>16</value></Data>
 <Data name="place"><value>Museum Plantin-Moretus</value></Data>
@@ -5483,14 +5483,14 @@
 </Placemark>
 <Placemark>
 <name>6/18 Day24-17 Groen Plaats</name>
-<styleUrl>#netherlands-point</styleUrl>
-<description><![CDATA[<table><tr><td><b>日期</b></td><td>6/18 星期四</td></tr><tr><td><b>區域</b></td><td>荷蘭</td></tr><tr><td><b>路線</b></td><td>Rotterdam→Anterwerpen</td></tr><tr><td><b>順序</b></td><td>17</td></tr><tr><td><b>查詢名</b></td><td>Groenplaats Antwerp</td></tr></table><p><a href="https://www.google.com/maps/search/?api=1&amp;query=Groenplaats+Antwerp">Google Maps</a></p>]]></description>
+<styleUrl>#belgium-point</styleUrl>
+<description><![CDATA[<table><tr><td><b>日期</b></td><td>6/18 星期四</td></tr><tr><td><b>區域</b></td><td>比利時</td></tr><tr><td><b>路線</b></td><td>Rotterdam→Anterwerpen</td></tr><tr><td><b>順序</b></td><td>17</td></tr><tr><td><b>查詢名</b></td><td>Groenplaats Antwerp</td></tr></table><p><a href="https://www.google.com/maps/search/?api=1&amp;query=Groenplaats+Antwerp">Google Maps</a></p>]]></description>
 <ExtendedData>
 <Data name="day_index"><value>25</value></Data>
 <Data name="date"><value>6/18</value></Data>
 <Data name="weekday"><value>星期四</value></Data>
 <Data name="day_label"><value>Day24</value></Data>
-<Data name="segment"><value>荷蘭</value></Data>
+<Data name="segment"><value>比利時</value></Data>
 <Data name="route_title"><value>Rotterdam→Anterwerpen</value></Data>
 <Data name="sequence"><value>17</value></Data>
 <Data name="place"><value>Groen Plaats</value></Data>
@@ -6251,12 +6251,12 @@
 <Data name="sequence"><value>9</value></Data>
 <Data name="place"><value>國會柱</value></Data>
 <Data name="query"><value>Congress Column Brussels</value></Data>
-<Data name="latitude"><value>50.8518345</value></Data>
-<Data name="longitude"><value>4.362627</value></Data>
+<Data name="latitude"><value>50.8509</value></Data>
+<Data name="longitude"><value>4.3632</value></Data>
 <Data name="google_maps_url"><value>https://www.google.com/maps/search/?api=1&amp;query=Congress+Column+Brussels</value></Data>
 <Data name="source_text"><value>Pis、聖彌額爾聖古都勒主教座堂Cathédrale Saints-Michel-et-Gudule、國會柱、野餐</value></Data>
 </ExtendedData>
-<Point><coordinates>4.362627,50.8518345,0</coordinates></Point>
+<Point><coordinates>4.3632,50.8509,0</coordinates></Point>
 </Placemark>
 <Placemark>
 <name>6/20 Day26-10 Bruxelles-Central</name>
@@ -6356,12 +6356,12 @@
 <Data name="sequence"><value>14</value></Data>
 <Data name="place"><value>Palais Royal de Bruxelles</value></Data>
 <Data name="query"><value>Royal Palace of Brussels</value></Data>
-<Data name="latitude"><value>50.8862976</value></Data>
-<Data name="longitude"><value>4.3599657</value></Data>
+<Data name="latitude"><value>50.8419</value></Data>
+<Data name="longitude"><value>4.362</value></Data>
 <Data name="google_maps_url"><value>https://www.google.com/maps/search/?api=1&amp;query=Royal+Palace+of+Brussels</value></Data>
 <Data name="source_text"><value>皇家廣場Place Royale Bruxelles、布魯塞爾王宮Palais Royal de Bruxelles（周邊有公園）、</value></Data>
 </ExtendedData>
-<Point><coordinates>4.3599657,50.8862976,0</coordinates></Point>
+<Point><coordinates>4.362,50.8419,0</coordinates></Point>
 </Placemark>
 <Placemark>
 <name>6/20 Day26-15 Musées Royaux des Beaux-Arts de Belgique</name>
