@@ -185,6 +185,33 @@
       min-width: 0;
     }
     .point-link:hover span:last-child { text-decoration: underline; }
+    .point-toggle {
+      display: grid;
+      grid-template-columns: 24px 1fr;
+      align-items: center;
+      gap: 8px;
+      min-width: 0;
+      color: #0f5f59;
+      font-size: 13px;
+      line-height: 1.32;
+    }
+    .point-toggle button {
+      appearance: none;
+      border: 0;
+      background: transparent;
+      color: inherit;
+      min-height: 0;
+      padding: 0;
+      font: inherit;
+      font-weight: 700;
+      text-align: left;
+      cursor: pointer;
+    }
+    .point-toggle button:hover { text-decoration: underline; }
+    .point-toggle button:focus-visible {
+      outline: 2px solid var(--active);
+      outline-offset: 3px;
+    }
     .num {
       width: 24px;
       height: 24px;
@@ -335,6 +362,8 @@
     const markerLayer = L.layerGroup().addTo(map);
     const lineLayer = L.layerGroup().addTo(map);
     const markersByDay = new Map();
+    const expandedDayIds = new Set();
+    let pendingPointToggleFocus = null;
 
     function visibleDays() {
       return TRIP.days.filter(day => activeSegment === "all" || day.segmentId === activeSegment);
@@ -389,8 +418,10 @@
     function renderDayList() {
       const list = document.getElementById("day-list");
       list.innerHTML = visibleDays().map(day => {
+        const isExpanded = expandedDayIds.has(day.id);
         const preview = day.points.slice(0, 8);
-        const hidden = Math.max(day.points.length - preview.length, 0);
+        const remaining = isExpanded ? day.points.slice(8) : [];
+        const hidden = isExpanded ? 0 : Math.max(day.points.length - preview.length, 0);
         return `
           <article class="day-card ${day.id === selectedDayId ? "selected" : ""}" style="border-left-color:${day.color}" data-day="${day.id}">
             <div class="day-head">
@@ -409,7 +440,26 @@
                   </a>
                 </li>
               `).join("")}
-              ${hidden ? `<li class="point-link"><span></span><span>還有 ${hidden} 個點位</span></li>` : ""}
+              ${hidden ? `
+                <li class="point-toggle">
+                  <span></span>
+                  <button type="button" data-expand-day="${day.id}">還有 ${hidden} 個點位</button>
+                </li>
+              ` : ""}
+              ${isExpanded && day.points.length > 8 ? `
+                <li class="point-toggle">
+                  <span></span>
+                  <button type="button" data-collapse-day="${day.id}">收合點位</button>
+                </li>
+              ` : ""}
+              ${remaining.map(point => `
+                <li>
+                  <a class="point-link" href="${point.googleMapsUrl}" target="_blank" rel="noopener">
+                    <span class="num" style="background:${point.color}">${point.sequence}</span>
+                    <span>${escapeHtml(point.label)}</span>
+                  </a>
+                </li>
+              `).join("")}
             </ul>
             <div class="day-actions">
               <a href="${day.routeUrl || "#"}" target="_blank" rel="noopener">開啟當日 Google Maps</a>
@@ -419,11 +469,34 @@
       }).join("");
       list.querySelectorAll(".day-card").forEach(card => {
         card.addEventListener("click", event => {
-          if (event.target.closest("a")) return;
+          if (event.target.closest("a, button")) return;
           selectedDayId = card.dataset.day;
           render();
         });
       });
+      list.querySelectorAll("[data-expand-day]").forEach(button => {
+        button.addEventListener("click", () => {
+          selectedDayId = button.dataset.expandDay;
+          expandedDayIds.add(button.dataset.expandDay);
+          pendingPointToggleFocus = { action: "collapse", dayId: button.dataset.expandDay };
+          render();
+        });
+      });
+      list.querySelectorAll("[data-collapse-day]").forEach(button => {
+        button.addEventListener("click", () => {
+          selectedDayId = button.dataset.collapseDay;
+          expandedDayIds.delete(button.dataset.collapseDay);
+          pendingPointToggleFocus = { action: "expand", dayId: button.dataset.collapseDay };
+          render();
+        });
+      });
+      if (pendingPointToggleFocus) {
+        const { action, dayId } = pendingPointToggleFocus;
+        pendingPointToggleFocus = null;
+        requestAnimationFrame(() => {
+          list.querySelector(`[data-${action}-day="${dayId}"]`)?.focus();
+        });
+      }
     }
 
     function renderMap() {
