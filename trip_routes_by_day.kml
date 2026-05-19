@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <kml xmlns="http://www.opengis.net/kml/2.2">
 <Document>
-<name>2026 蘇格蘭丹麥荷比自助遊行程 6版 - 每日不同色路線</name>
+<name>2026 蘇格蘭丹麥荷比自助遊行程 6.1版 - 每日不同色路線</name>
 <Style id="scotland-point"><IconStyle><color>ffED3A7C</color><scale>0.85</scale></IconStyle></Style>
 <Style id="scotland-line"><LineStyle><color>ccED3A7C</color><width>4</width></LineStyle></Style>
 <Style id="denmark-point"><IconStyle><color>ff577804</color><scale>0.85</scale></IconStyle></Style>
@@ -59,7 +59,7 @@
 <Data name="latitude"><value>25.081383</value></Data>
 <Data name="longitude"><value>121.237995</value></Data>
 <Data name="google_maps_url"><value>https://www.google.com/maps/search/?api=1&amp;query=Taiwan+Taoyuan+International+Airport+Terminal+1</value></Data>
-<Data name="source_text"><value>6人搭通天小巴，02：50接沈、侯，2：55接碧珠，3：00接蕭、蔡、許，5：30抵桃機第一航廈，</value></Data>
+<Data name="source_text"><value>6人搭通天小巴，03:00接沈、侯，3:10接碧珠，3：15接蕭、蔡、許，5：30抵桃機第一航廈，</value></Data>
 </ExtendedData>
 <Point><coordinates>121.237995,25.081383,0</coordinates></Point>
 </Placemark>
@@ -101,7 +101,7 @@
 <Data name="latitude"><value>55.950785</value></Data>
 <Data name="longitude"><value>-3.361453</value></Data>
 <Data name="google_maps_url"><value>https://www.google.com/maps/search/?api=1&amp;query=Edinburgh+Airport</value></Data>
-<Data name="source_text"><value>搭英航BA 1464，20：15飛往愛丁堡EDI，21：35到。 【考慮在機場寄存大行李？10P/天】</value></Data>
+<Data name="source_text"><value>搭英航BA 1464，21:35飛往愛丁堡EDI，22:50到。 【在機場寄存大行李10P/天】</value></Data>
 </ExtendedData>
 <Point><coordinates>-3.361453,55.950785,0</coordinates></Point>
 </Placemark>
@@ -579,7 +579,7 @@
 <Placemark>
 <name>5/28 Day3-02 University of Glasgow</name>
 <styleUrl>#scotland-point</styleUrl>
-<description><![CDATA[<table><tr><td><b>日期</b></td><td>5/28 星期四</td></tr><tr><td><b>區域</b></td><td>蘇格蘭</td></tr><tr><td><b>路線</b></td><td>Glasgow</td></tr><tr><td><b>順序</b></td><td>2</td></tr><tr><td><b>查詢名</b></td><td>University of Glasgow</td></tr></table><p><a href="https://www.google.com/maps/search/?api=1&amp;query=University+of+Glasgow">Google Maps</a></p>]]></description>
+<description><![CDATA[<table><tr><td><b>日期</b></td><td>5/28 星期四</td></tr><tr><td><b>區域</b></td><td>蘇格蘭</td></tr><tr><td><b>路線</b></td><td>Glasgow</td></tr><tr><td><b>順序</b></td><td>2</td></tr><tr><td><b>查詢名</b></td><td>University of Glasgow Main Building Glasgow</td></tr></table><p><a href="https://www.google.com/maps/search/?api=1&amp;query=University+of+Glasgow+Main+Building+Glasgow">Google Maps</a></p>]]></description>
 <ExtendedData>
 <Data name="day_index"><value>4</value></Data>
 <Data name="date"><value>5/28</value></Data>
@@ -589,10 +589,10 @@
 <Data name="route_title"><value>Glasgow</value></Data>
 <Data name="sequence"><value>2</value></Data>
 <Data name="place"><value>University of Glasgow</value></Data>
-<Data name="query"><value>University of Glasgow</value></Data>
+<Data name="query"><value>University of Glasgow Main Building Glasgow</value></Data>
 <Data name="latitude"><value>55.872121</value></Data>
 <Data name="longitude"><value>-4.2882</value></Data>
-<Data name="google_maps_url"><value>https://www.google.com/maps/search/?api=1&amp;query=University+of+Glasgow</value></Data>
+<Data name="google_maps_url"><value>https://www.google.com/maps/search/?api=1&amp;query=University+of+Glasgow+Main+Building+Glasgow</value></Data>
 <Data name="source_text"><value>※ 9：00 University of Glasgow、TheMackintosh House、Hunterian Museum，野餐</value></Data>
 </ExtendedData>
 <Point><coordinates>-4.2882,55.872121,0</coordinates></Point>
@@ -719,7 +719,7 @@
 <Data name="latitude"><value>55.863013</value></Data>
 <Data name="longitude"><value>-4.2346182</value></Data>
 <Data name="google_maps_url"><value>https://www.google.com/maps/search/?api=1&amp;query=Glasgow+Cathedral</value></Data>
-<Data name="source_text"><value>※ 15：00 Glasgow Cathedral、回公寓停車，女王街火車站、喬治廣場、市政廳、</value></Data>
+<Data name="source_text"><value>※ 15：00 Glasgow Cathedral、進超市，回公寓停車，女王街火車站、喬治廣場、市政廳、</value></Data>
 </ExtendedData>
 <Point><coordinates>-4.2346182,55.863013,0</coordinates></Point>
 </Placemark>
@@ -740,7 +740,7 @@
 <Data name="latitude"><value>55.8625587</value></Data>
 <Data name="longitude"><value>-4.2511172</value></Data>
 <Data name="google_maps_url"><value>https://www.google.com/maps/search/?api=1&amp;query=Glasgow+Queen+Street+Station</value></Data>
-<Data name="source_text"><value>※ 15：00 Glasgow Cathedral、回公寓停車，女王街火車站、喬治廣場、市政廳、</value></Data>
+<Data name="source_text"><value>※ 15：00 Glasgow Cathedral、進超市，回公寓停車，女王街火車站、喬治廣場、市政廳、</value></Data>
 </ExtendedData>
 <Point><coordinates>-4.2511172,55.8625587,0</coordinates></Point>
 </Placemark>
@@ -761,7 +761,7 @@
 <Data name="latitude"><value>55.8611567</value></Data>
 <Data name="longitude"><value>-4.2502189</value></Data>
 <Data name="google_maps_url"><value>https://www.google.com/maps/search/?api=1&amp;query=George+Square+Glasgow</value></Data>
-<Data name="source_text"><value>※ 15：00 Glasgow Cathedral、回公寓停車，女王街火車站、喬治廣場、市政廳、</value></Data>
+<Data name="source_text"><value>※ 15：00 Glasgow Cathedral、進超市，回公寓停車，女王街火車站、喬治廣場、市政廳、</value></Data>
 </ExtendedData>
 <Point><coordinates>-4.2502189,55.8611567,0</coordinates></Point>
 </Placemark>
@@ -831,7 +831,7 @@
 <Placemark>
 <name>5/28 Day3 route - Glasgow</name>
 <styleUrl>#day-04-line</styleUrl>
-<description><![CDATA[5/28 星期四<br>Glasgow<br><a href="https://www.google.com/maps/dir/?api=1&amp;origin=Mackintosh+Queen%27s+Cross+Glasgow&amp;destination=Glasgow+Central+Station&amp;travelmode=driving&amp;waypoints=University+of+Glasgow|The+Mackintosh+House+Glasgow|Hunterian+Museum+Glasgow|Kelvingrove+Art+Gallery+and+Museum+Glasgow|Kelvin+Hall+Glasgow|Riverside+Museum+Glasgow|Glasgow+Cathedral|Glasgow+Queen+Street+Station">Google Maps route</a>]]></description>
+<description><![CDATA[5/28 星期四<br>Glasgow<br><a href="https://www.google.com/maps/dir/?api=1&amp;origin=Mackintosh+Queen%27s+Cross+Glasgow&amp;destination=Glasgow+Central+Station&amp;travelmode=driving&amp;waypoints=University+of+Glasgow+Main+Building+Glasgow|The+Mackintosh+House+Glasgow|Hunterian+Museum+Glasgow|Kelvingrove+Art+Gallery+and+Museum+Glasgow|Kelvin+Hall+Glasgow|Riverside+Museum+Glasgow|Glasgow+Cathedral|Glasgow+Queen+Street+Station">Google Maps route</a>]]></description>
 <ExtendedData>
 <Data name="day_index"><value>4</value></Data>
 <Data name="date"><value>5/28</value></Data>
@@ -839,7 +839,7 @@
 <Data name="day_label"><value>Day3</value></Data>
 <Data name="segment"><value>蘇格蘭</value></Data>
 <Data name="route_title"><value>Glasgow</value></Data>
-<Data name="google_maps_route_url"><value>https://www.google.com/maps/dir/?api=1&amp;origin=Mackintosh+Queen%27s+Cross+Glasgow&amp;destination=Glasgow+Central+Station&amp;travelmode=driving&amp;waypoints=University+of+Glasgow|The+Mackintosh+House+Glasgow|Hunterian+Museum+Glasgow|Kelvingrove+Art+Gallery+and+Museum+Glasgow|Kelvin+Hall+Glasgow|Riverside+Museum+Glasgow|Glasgow+Cathedral|Glasgow+Queen+Street+Station</value></Data>
+<Data name="google_maps_route_url"><value>https://www.google.com/maps/dir/?api=1&amp;origin=Mackintosh+Queen%27s+Cross+Glasgow&amp;destination=Glasgow+Central+Station&amp;travelmode=driving&amp;waypoints=University+of+Glasgow+Main+Building+Glasgow|The+Mackintosh+House+Glasgow|Hunterian+Museum+Glasgow|Kelvingrove+Art+Gallery+and+Museum+Glasgow|Kelvin+Hall+Glasgow|Riverside+Museum+Glasgow|Glasgow+Cathedral|Glasgow+Queen+Street+Station</value></Data>
 </ExtendedData>
 <LineString><tessellate>1</tessellate><coordinates>
 -4.2718978,55.8802974,0 -4.2882,55.872121,0 -4.2888692,55.8729269,0 -4.2883349,55.8717786,0 -4.2906278,55.8685825,0 -4.2942503,55.8685554,0 -4.3061682,55.8652309,0 -4.2346182,55.863013,0 -4.2511172,55.8625587,0 -4.2502189,55.8611567,0 -4.255458,55.8596561,0 -4.2556371,55.8597569,0 -4.257633,55.859762,0
@@ -925,7 +925,7 @@
 <Data name="latitude"><value>55.8308906</value></Data>
 <Data name="longitude"><value>-4.3076388</value></Data>
 <Data name="google_maps_url"><value>https://www.google.com/maps/search/?api=1&amp;query=Pollok+Country+Park+Glasgow</value></Data>
-<Data name="source_text"><value>※ 下午行73Km 1h20，Pollok Country Park 高地牛，停2hrs</value></Data>
+<Data name="source_text"><value>※ 下午行73Km 1h20，Pollok Country Park 高地牛， The BurrelCollection停2hrs</value></Data>
 </ExtendedData>
 <Point><coordinates>-4.3076388,55.8308906,0</coordinates></Point>
 </Placemark>
@@ -1518,7 +1518,7 @@
 <Data name="latitude"><value>57.412474</value></Data>
 <Data name="longitude"><value>-6.194992</value></Data>
 <Data name="google_maps_url"><value>https://www.google.com/maps/search/?api=1&amp;query=Portree+Isle+of+Skye</value></Data>
-<Data name="source_text"><value>※ 12：00行56Km 回Portree</value></Data>
+<Data name="source_text"><value>※ 11：30行56Km 回Portree</value></Data>
 </ExtendedData>
 <Point><coordinates>-6.194992,57.412474,0</coordinates></Point>
 </Placemark>
@@ -1539,7 +1539,7 @@
 <Data name="latitude"><value>57.324</value></Data>
 <Data name="longitude"><value>-4.4427</value></Data>
 <Data name="google_maps_url"><value>https://www.google.com/maps/search/?api=1&amp;query=Urquhart+Castle+Loch+Ness</value></Data>
-<Data name="source_text"><value>※ 13：00行155Km 2.5hrs，Ness湖畔Urquhart Castle，已預約15：30進</value></Data>
+<Data name="source_text"><value>※ 12：30行155Km 2.5hrs，Ness湖畔Urquhart Castle，已預約15：30進</value></Data>
 </ExtendedData>
 <Point><coordinates>-4.4427,57.324,0</coordinates></Point>
 </Placemark>
@@ -1703,7 +1703,7 @@
 <Data name="latitude"><value>57.1645248</value></Data>
 <Data name="longitude"><value>-2.1018364</value></Data>
 <Data name="google_maps_url"><value>https://www.google.com/maps/search/?api=1&amp;query=University+of+Aberdeen</value></Data>
-<Data name="source_text"><value>St.Machar，亞伯丁大學，校園內的King’s College Chapel，Lidl超市，Cathedral</value></Data>
+<Data name="source_text"><value>St.Machar，亞伯丁大學，校園內的King’s College Chapel，Lidl超市 ， Cathedral</value></Data>
 </ExtendedData>
 <Point><coordinates>-2.1018364,57.1645248,0</coordinates></Point>
 </Placemark>
@@ -1724,7 +1724,7 @@
 <Data name="latitude"><value>57.1641291</value></Data>
 <Data name="longitude"><value>-2.1012875</value></Data>
 <Data name="google_maps_url"><value>https://www.google.com/maps/search/?api=1&amp;query=King%27s+College+Chapel+Aberdeen</value></Data>
-<Data name="source_text"><value>St.Machar，亞伯丁大學，校園內的King’s College Chapel，Lidl超市，Cathedral</value></Data>
+<Data name="source_text"><value>St.Machar，亞伯丁大學，校園內的King’s College Chapel，Lidl超市 ， Cathedral</value></Data>
 </ExtendedData>
 <Point><coordinates>-2.1012875,57.1641291,0</coordinates></Point>
 </Placemark>
@@ -1745,7 +1745,7 @@
 <Data name="latitude"><value>57.1454044</value></Data>
 <Data name="longitude"><value>-2.1063856</value></Data>
 <Data name="google_maps_url"><value>https://www.google.com/maps/search/?api=1&amp;query=St+Mary%27s+Cathedral+Aberdeen</value></Data>
-<Data name="source_text"><value>of Mary of the Assumption，</value></Data>
+<Data name="source_text"><value>of Mary of the Assumption</value></Data>
 </ExtendedData>
 <Point><coordinates>-2.1063856,57.1454044,0</coordinates></Point>
 </Placemark>
@@ -2101,7 +2101,7 @@
 <Placemark>
 <name>6/05 Day11-05 Bannockburn Heritage Center</name>
 <styleUrl>#scotland-point</styleUrl>
-<description><![CDATA[<table><tr><td><b>日期</b></td><td>6/05 星期五</td></tr><tr><td><b>區域</b></td><td>蘇格蘭</td></tr><tr><td><b>路線</b></td><td>Stirling→EDI機場→Edinburgh</td></tr><tr><td><b>順序</b></td><td>5</td></tr><tr><td><b>查詢名</b></td><td>Bannockburn Visitor Centre</td></tr></table><p><a href="https://www.google.com/maps/search/?api=1&amp;query=Bannockburn+Visitor+Centre">Google Maps</a></p>]]></description>
+<description><![CDATA[<table><tr><td><b>日期</b></td><td>6/05 星期五</td></tr><tr><td><b>區域</b></td><td>蘇格蘭</td></tr><tr><td><b>路線</b></td><td>Stirling→EDI機場→Edinburgh</td></tr><tr><td><b>順序</b></td><td>5</td></tr><tr><td><b>查詢名</b></td><td>Battle of Bannockburn Visitor Centre Stirling</td></tr></table><p><a href="https://www.google.com/maps/search/?api=1&amp;query=Battle+of+Bannockburn+Visitor+Centre+Stirling">Google Maps</a></p>]]></description>
 <ExtendedData>
 <Data name="day_index"><value>12</value></Data>
 <Data name="date"><value>6/05</value></Data>
@@ -2111,10 +2111,10 @@
 <Data name="route_title"><value>Stirling→EDI機場→Edinburgh</value></Data>
 <Data name="sequence"><value>5</value></Data>
 <Data name="place"><value>Bannockburn Heritage Center</value></Data>
-<Data name="query"><value>Bannockburn Visitor Centre</value></Data>
+<Data name="query"><value>Battle of Bannockburn Visitor Centre Stirling</value></Data>
 <Data name="latitude"><value>56.0922</value></Data>
 <Data name="longitude"><value>-3.9364</value></Data>
-<Data name="google_maps_url"><value>https://www.google.com/maps/search/?api=1&amp;query=Bannockburn+Visitor+Centre</value></Data>
+<Data name="google_maps_url"><value>https://www.google.com/maps/search/?api=1&amp;query=Battle+of+Bannockburn+Visitor+Centre+Stirling</value></Data>
 <Data name="source_text"><value>ofthe Holy Rude，Smith Art Gallery &amp; Museum，Bannockburn Heritage Center，</value></Data>
 </ExtendedData>
 <Point><coordinates>-3.9364,56.0922,0</coordinates></Point>
@@ -2136,7 +2136,7 @@
 <Data name="latitude"><value>55.950785</value></Data>
 <Data name="longitude"><value>-3.361453</value></Data>
 <Data name="google_maps_url"><value>https://www.google.com/maps/search/?api=1&amp;query=Edinburgh+Airport</value></Data>
-<Data name="source_text"><value>13：20可延後，行56Km，加油，14：30 EDI機場還車，      （10天約行車1600Km）</value></Data>
+<Data name="source_text"><value>13：20可延後，行56Km，（加油，14：30 EDI機場還車）    （10天約行車1600Km）</value></Data>
 </ExtendedData>
 <Point><coordinates>-3.361453,55.950785,0</coordinates></Point>
 </Placemark>
@@ -2178,14 +2178,14 @@
 <Data name="latitude"><value>55.9506704</value></Data>
 <Data name="longitude"><value>-3.1839798</value></Data>
 <Data name="google_maps_url"><value>https://www.google.com/maps/search/?api=1&amp;query=Royal+Mile+Edinburgh</value></Data>
-<Data name="source_text"><value>※ 16：30 The Royal Mile，進超市</value></Data>
+<Data name="source_text"><value>The Royal Mile</value></Data>
 </ExtendedData>
 <Point><coordinates>-3.1839798,55.9506704,0</coordinates></Point>
 </Placemark>
 <Placemark>
 <name>6/05 Day11 route - Stirling→EDI機場→Edinburgh</name>
 <styleUrl>#day-12-line</styleUrl>
-<description><![CDATA[6/05 星期五<br>Stirling→EDI機場→Edinburgh<br><a href="https://www.google.com/maps/dir/?api=1&amp;origin=National+Wallace+Monument+Stirling&amp;destination=Royal+Mile+Edinburgh&amp;travelmode=driving&amp;waypoints=Stirling+Castle|Church+of+the+Holy+Rude+Stirling|The+Stirling+Smith+Art+Gallery+and+Museum|Bannockburn+Visitor+Centre|Edinburgh+Airport|Waverley+Bridge+Edinburgh">Google Maps route</a>]]></description>
+<description><![CDATA[6/05 星期五<br>Stirling→EDI機場→Edinburgh<br><a href="https://www.google.com/maps/dir/?api=1&amp;origin=National+Wallace+Monument+Stirling&amp;destination=Royal+Mile+Edinburgh&amp;travelmode=driving&amp;waypoints=Stirling+Castle|Church+of+the+Holy+Rude+Stirling|The+Stirling+Smith+Art+Gallery+and+Museum|Battle+of+Bannockburn+Visitor+Centre+Stirling|Edinburgh+Airport|Waverley+Bridge+Edinburgh">Google Maps route</a>]]></description>
 <ExtendedData>
 <Data name="day_index"><value>12</value></Data>
 <Data name="date"><value>6/05</value></Data>
@@ -2193,7 +2193,7 @@
 <Data name="day_label"><value>Day11</value></Data>
 <Data name="segment"><value>蘇格蘭</value></Data>
 <Data name="route_title"><value>Stirling→EDI機場→Edinburgh</value></Data>
-<Data name="google_maps_route_url"><value>https://www.google.com/maps/dir/?api=1&amp;origin=National+Wallace+Monument+Stirling&amp;destination=Royal+Mile+Edinburgh&amp;travelmode=driving&amp;waypoints=Stirling+Castle|Church+of+the+Holy+Rude+Stirling|The+Stirling+Smith+Art+Gallery+and+Museum|Bannockburn+Visitor+Centre|Edinburgh+Airport|Waverley+Bridge+Edinburgh</value></Data>
+<Data name="google_maps_route_url"><value>https://www.google.com/maps/dir/?api=1&amp;origin=National+Wallace+Monument+Stirling&amp;destination=Royal+Mile+Edinburgh&amp;travelmode=driving&amp;waypoints=Stirling+Castle|Church+of+the+Holy+Rude+Stirling|The+Stirling+Smith+Art+Gallery+and+Museum|Battle+of+Bannockburn+Visitor+Centre+Stirling|Edinburgh+Airport|Waverley+Bridge+Edinburgh</value></Data>
 </ExtendedData>
 <LineString><tessellate>1</tessellate><coordinates>
 -3.9176162,56.1387387,0 -3.9480016,56.1240308,0 -3.9445321,56.1207972,0 -3.9464,56.1189,0 -3.9364,56.0922,0 -3.361453,55.950785,0 -3.1916356,55.951554,0 -3.1839798,55.9506704,0
@@ -2977,7 +2977,7 @@
 <Data name="latitude"><value>56.039052</value></Data>
 <Data name="longitude"><value>12.6212071</value></Data>
 <Data name="google_maps_url"><value>https://www.google.com/maps/search/?api=1&amp;query=Kronborg+Castle+Helsing%C3%B8r</value></Data>
-<Data name="source_text"><value>※ 在Copenhagen H中央車站，搭Re普通列車46Km 45分到Helsingor站，走15分到克倫堡 Kronborg：        （哥本卡10~17時UNESCO）Hamlet場景，宮殿2F展示室、3F大廳，外有砲台，</value></Data>
+<Data name="source_text"><value>※ 在Copenhagen H中央車站，搭Re普通列車46Km 45分到Helsingor站，走15分到克倫堡 Kronborg：        （哥本卡10~17時UNESCO）Hkamlet場景，宮殿2F展示室、3F大廳，外有砲台，</value></Data>
 </ExtendedData>
 <Point><coordinates>12.6212071,56.039052,0</coordinates></Point>
 </Placemark>
@@ -3389,14 +3389,14 @@
 <Data name="latitude"><value>52.310539</value></Data>
 <Data name="longitude"><value>4.768274</value></Data>
 <Data name="google_maps_url"><value>https://www.google.com/maps/search/?api=1&amp;query=Amsterdam+Schiphol+Airport</value></Data>
-<Data name="source_text"><value>AMS史基浦機場，9：40到。                  許麗芳離隊，搭華航11：00先行返台。</value></Data>
+<Data name="source_text"><value>AMS史基浦機場，9：40到。                  送許麗芳離隊，搭華航11：00先行返台。</value></Data>
 </ExtendedData>
 <Point><coordinates>4.768274,52.310539,0</coordinates></Point>
 </Placemark>
 <Placemark>
 <name>6/12 Day18-04 I Amsterdam City Card</name>
 <styleUrl>#netherlands-point</styleUrl>
-<description><![CDATA[<table><tr><td><b>日期</b></td><td>6/12 星期五</td></tr><tr><td><b>區域</b></td><td>荷蘭</td></tr><tr><td><b>路線</b></td><td>Copenhagen→Amsterdam</td></tr><tr><td><b>順序</b></td><td>4</td></tr><tr><td><b>查詢名</b></td><td>I amsterdam Store Amsterdam</td></tr></table><p><a href="https://www.google.com/maps/search/?api=1&amp;query=I+amsterdam+Store+Amsterdam">Google Maps</a></p>]]></description>
+<description><![CDATA[<table><tr><td><b>日期</b></td><td>6/12 星期五</td></tr><tr><td><b>區域</b></td><td>荷蘭</td></tr><tr><td><b>路線</b></td><td>Copenhagen→Amsterdam</td></tr><tr><td><b>順序</b></td><td>4</td></tr><tr><td><b>查詢名</b></td><td>I amsterdam Store Amsterdam Centraal</td></tr></table><p><a href="https://www.google.com/maps/search/?api=1&amp;query=I+amsterdam+Store+Amsterdam+Centraal">Google Maps</a></p>]]></description>
 <ExtendedData>
 <Data name="day_index"><value>19</value></Data>
 <Data name="date"><value>6/12</value></Data>
@@ -3406,10 +3406,10 @@
 <Data name="route_title"><value>Copenhagen→Amsterdam</value></Data>
 <Data name="sequence"><value>4</value></Data>
 <Data name="place"><value>I Amsterdam City Card</value></Data>
-<Data name="query"><value>I amsterdam Store Amsterdam</value></Data>
+<Data name="query"><value>I amsterdam Store Amsterdam Centraal</value></Data>
 <Data name="latitude"><value>52.379189</value></Data>
 <Data name="longitude"><value>4.899431</value></Data>
-<Data name="google_maps_url"><value>https://www.google.com/maps/search/?api=1&amp;query=I+amsterdam+Store+Amsterdam</value></Data>
+<Data name="google_maps_url"><value>https://www.google.com/maps/search/?api=1&amp;query=I+amsterdam+Store+Amsterdam+Centraal</value></Data>
 <Data name="source_text"><value>※ 蕭已購【阿姆卡】I Amsterdam City Card（3天115歐4313元*5人，兆豐卡，須至中央火車站</value></Data>
 </ExtendedData>
 <Point><coordinates>4.899431,52.379189,0</coordinates></Point>
@@ -4068,7 +4068,7 @@
 <Placemark>
 <name>6/12 Day18 route - Copenhagen→Amsterdam</name>
 <styleUrl>#day-19-line</styleUrl>
-<description><![CDATA[6/12 星期五<br>Copenhagen→Amsterdam<br><a href="https://www.google.com/maps/dir/?api=1&amp;origin=Copenhagen+Airport+Lufthavnen+Station&amp;destination=Singelgracht+Amsterdam&amp;travelmode=driving&amp;waypoints=Copenhagen+Airport|Amsterdam+Schiphol+Airport|I+amsterdam+Store+Amsterdam|Amsterdam+Centraal+Station|Amsterdam+Canal+Cruise|A%27DAM+Lookout+Amsterdam|ARTIS+Amsterdam+Royal+Zoo|Stedelijk+Museum+Amsterdam">Google Maps route</a>]]></description>
+<description><![CDATA[6/12 星期五<br>Copenhagen→Amsterdam<br><a href="https://www.google.com/maps/dir/?api=1&amp;origin=Copenhagen+Airport+Lufthavnen+Station&amp;destination=Singelgracht+Amsterdam&amp;travelmode=driving&amp;waypoints=Copenhagen+Airport|Amsterdam+Schiphol+Airport|I+amsterdam+Store+Amsterdam+Centraal|Amsterdam+Centraal+Station|Amsterdam+Canal+Cruise|A%27DAM+Lookout+Amsterdam|ARTIS+Amsterdam+Royal+Zoo|Stedelijk+Museum+Amsterdam">Google Maps route</a>]]></description>
 <ExtendedData>
 <Data name="day_index"><value>19</value></Data>
 <Data name="date"><value>6/12</value></Data>
@@ -4076,7 +4076,7 @@
 <Data name="day_label"><value>Day18</value></Data>
 <Data name="segment"><value>荷蘭</value></Data>
 <Data name="route_title"><value>Copenhagen→Amsterdam</value></Data>
-<Data name="google_maps_route_url"><value>https://www.google.com/maps/dir/?api=1&amp;origin=Copenhagen+Airport+Lufthavnen+Station&amp;destination=Singelgracht+Amsterdam&amp;travelmode=driving&amp;waypoints=Copenhagen+Airport|Amsterdam+Schiphol+Airport|I+amsterdam+Store+Amsterdam|Amsterdam+Centraal+Station|Amsterdam+Canal+Cruise|A%27DAM+Lookout+Amsterdam|ARTIS+Amsterdam+Royal+Zoo|Stedelijk+Museum+Amsterdam</value></Data>
+<Data name="google_maps_route_url"><value>https://www.google.com/maps/dir/?api=1&amp;origin=Copenhagen+Airport+Lufthavnen+Station&amp;destination=Singelgracht+Amsterdam&amp;travelmode=driving&amp;waypoints=Copenhagen+Airport|Amsterdam+Schiphol+Airport|I+amsterdam+Store+Amsterdam+Centraal|Amsterdam+Centraal+Station|Amsterdam+Canal+Cruise|A%27DAM+Lookout+Amsterdam|ARTIS+Amsterdam+Royal+Zoo|Stedelijk+Museum+Amsterdam</value></Data>
 </ExtendedData>
 <LineString><tessellate>1</tessellate><coordinates>
 12.649502,55.630879,0 12.650762,55.618023,0 4.768274,52.310539,0 4.899431,52.379189,0 4.899431,52.379189,0 4.880547,52.3635339,0 4.9021028,52.3838564,0 4.912379,52.366281,0 4.8798598,52.3579003,0 5.0391621,52.3794524,0 4.9037833,52.3671491,0 4.9022137,52.3656522,0 4.8841751,52.3763169,0 4.882602,52.3701526,0 4.881017,52.358435,0 4.891331,52.373229,0 4.9012497,52.3693692,0 4.8915478,52.365606,0 4.900812,52.384335,0 4.8819619,52.3587165,0 4.9149527,52.372005,0 4.891784,52.3578404,0 4.8925927,52.3725869,0 4.8812453,52.3591009,0 4.8980545,52.3761096,0 4.8923511,52.3731162,0 4.8913363,52.3731449,0 4.8916924,52.3739231,0 4.8935232,52.3670469,0 4.8907645,52.3669308,0 4.8867082,52.3678411,0 4.8862198,52.3678921,0 4.8865795,52.3658854,0 4.8832819,52.375223,0 4.891145,52.3583454,0
@@ -4724,7 +4724,7 @@
 <Placemark>
 <name>6/16 Day22-08 聖馬丁主教座堂Domkerk</name>
 <styleUrl>#netherlands-point</styleUrl>
-<description><![CDATA[<table><tr><td><b>日期</b></td><td>6/16 星期二</td></tr><tr><td><b>區域</b></td><td>荷蘭</td></tr><tr><td><b>路線</b></td><td>羊角村→190Km→Utrecht</td></tr><tr><td><b>順序</b></td><td>8</td></tr><tr><td><b>查詢名</b></td><td>Dom Church Utrecht</td></tr></table><p><a href="https://www.google.com/maps/search/?api=1&amp;query=Dom+Church+Utrecht">Google Maps</a></p>]]></description>
+<description><![CDATA[<table><tr><td><b>日期</b></td><td>6/16 星期二</td></tr><tr><td><b>區域</b></td><td>荷蘭</td></tr><tr><td><b>路線</b></td><td>羊角村→190Km→Utrecht</td></tr><tr><td><b>順序</b></td><td>8</td></tr><tr><td><b>查詢名</b></td><td>Domkerk Utrecht</td></tr></table><p><a href="https://www.google.com/maps/search/?api=1&amp;query=Domkerk+Utrecht">Google Maps</a></p>]]></description>
 <ExtendedData>
 <Data name="day_index"><value>23</value></Data>
 <Data name="date"><value>6/16</value></Data>
@@ -4734,10 +4734,10 @@
 <Data name="route_title"><value>羊角村→190Km→Utrecht</value></Data>
 <Data name="sequence"><value>8</value></Data>
 <Data name="place"><value>聖馬丁主教座堂Domkerk</value></Data>
-<Data name="query"><value>Dom Church Utrecht</value></Data>
+<Data name="query"><value>Domkerk Utrecht</value></Data>
 <Data name="latitude"><value>52.0909</value></Data>
 <Data name="longitude"><value>5.1217</value></Data>
-<Data name="google_maps_url"><value>https://www.google.com/maps/search/?api=1&amp;query=Dom+Church+Utrecht</value></Data>
+<Data name="google_maps_url"><value>https://www.google.com/maps/search/?api=1&amp;query=Domkerk+Utrecht</value></Data>
 <Data name="source_text"><value>六百多年聖馬丁主教座堂Domkerk，★主教塔 Domtoren :高112m，14.5歐可登456階上塔頂、</value></Data>
 </ExtendedData>
 <Point><coordinates>5.1217,52.0909,0</coordinates></Point>
@@ -4871,7 +4871,7 @@
 <Placemark>
 <name>6/16 Day22 route - 羊角村→190Km→Utrecht</name>
 <styleUrl>#day-23-line</styleUrl>
-<description><![CDATA[6/16 星期二<br>羊角村→190Km→Utrecht<br><a href="https://www.google.com/maps/dir/?api=1&amp;origin=Grote+Kerk+Zwolle&amp;destination=Museum+Catharijneconvent+Utrecht&amp;travelmode=driving&amp;waypoints=Paleis+Het+Loo+Apeldoorn|De+Hoge+Veluwe+National+Park|Museonder+De+Hoge+Veluwe|Kr%C3%B6ller-M%C3%BCller+Museum|Kasteel+de+Haar|Utrecht+Netherlands|Dom+Church+Utrecht|Dom+Tower+Utrecht">Google Maps route</a>]]></description>
+<description><![CDATA[6/16 星期二<br>羊角村→190Km→Utrecht<br><a href="https://www.google.com/maps/dir/?api=1&amp;origin=Grote+Kerk+Zwolle&amp;destination=Museum+Catharijneconvent+Utrecht&amp;travelmode=driving&amp;waypoints=Paleis+Het+Loo+Apeldoorn|De+Hoge+Veluwe+National+Park|Museonder+De+Hoge+Veluwe|Kr%C3%B6ller-M%C3%BCller+Museum|Kasteel+de+Haar|Utrecht+Netherlands|Domkerk+Utrecht|Dom+Tower+Utrecht">Google Maps route</a>]]></description>
 <ExtendedData>
 <Data name="day_index"><value>23</value></Data>
 <Data name="date"><value>6/16</value></Data>
@@ -4879,7 +4879,7 @@
 <Data name="day_label"><value>Day22</value></Data>
 <Data name="segment"><value>荷蘭</value></Data>
 <Data name="route_title"><value>羊角村→190Km→Utrecht</value></Data>
-<Data name="google_maps_route_url"><value>https://www.google.com/maps/dir/?api=1&amp;origin=Grote+Kerk+Zwolle&amp;destination=Museum+Catharijneconvent+Utrecht&amp;travelmode=driving&amp;waypoints=Paleis+Het+Loo+Apeldoorn|De+Hoge+Veluwe+National+Park|Museonder+De+Hoge+Veluwe|Kr%C3%B6ller-M%C3%BCller+Museum|Kasteel+de+Haar|Utrecht+Netherlands|Dom+Church+Utrecht|Dom+Tower+Utrecht</value></Data>
+<Data name="google_maps_route_url"><value>https://www.google.com/maps/dir/?api=1&amp;origin=Grote+Kerk+Zwolle&amp;destination=Museum+Catharijneconvent+Utrecht&amp;travelmode=driving&amp;waypoints=Paleis+Het+Loo+Apeldoorn|De+Hoge+Veluwe+National+Park|Museonder+De+Hoge+Veluwe|Kr%C3%B6ller-M%C3%BCller+Museum|Kasteel+de+Haar|Utrecht+Netherlands|Domkerk+Utrecht|Dom+Tower+Utrecht</value></Data>
 </ExtendedData>
 <LineString><tessellate>1</tessellate><coordinates>
 6.0918775,52.5115871,0 5.9454656,52.2337719,0 5.8310773,52.0797058,0 5.829171,52.098069,0 5.8178298,52.0959135,0 4.9862156,52.1214446,0 5.1215634,52.0907006,0 5.1217,52.0909,0 5.1213086,52.0906531,0 5.1194134,52.0907282,0 5.110278,52.089444,0 5.111988,52.0908341,0 5.1127685,52.0924542,0 5.123977,52.0874931,0
@@ -6549,14 +6549,14 @@
 <Data name="latitude"><value>50.8467372</value></Data>
 <Data name="longitude"><value>4.352493</value></Data>
 <Data name="google_maps_url"><value>https://www.google.com/maps/search/?api=1&amp;query=Brussels+Belgium</value></Data>
-<Data name="source_text"><value>※ 10：00行5Km Bruxelles布魯塞爾：               注意扒手！</value></Data>
+<Data name="source_text"><value>※ 10：00赴Bruxelles布魯塞爾：               注意扒手！</value></Data>
 </ExtendedData>
 <Point><coordinates>4.352493,50.8467372,0</coordinates></Point>
 </Placemark>
 <Placemark>
-<name>6/20 Day26-03 La Monnaie</name>
+<name>6/20 Day26-03 Parc du Cinquantenaire</name>
 <styleUrl>#belgium-point</styleUrl>
-<description><![CDATA[<table><tr><td><b>日期</b></td><td>6/20 星期六</td></tr><tr><td><b>區域</b></td><td>比利時</td></tr><tr><td><b>路線</b></td><td>Gent→Bruxelles</td></tr><tr><td><b>順序</b></td><td>3</td></tr><tr><td><b>查詢名</b></td><td>La Monnaie Brussels</td></tr></table><p><a href="https://www.google.com/maps/search/?api=1&amp;query=La+Monnaie+Brussels">Google Maps</a></p>]]></description>
+<description><![CDATA[<table><tr><td><b>日期</b></td><td>6/20 星期六</td></tr><tr><td><b>區域</b></td><td>比利時</td></tr><tr><td><b>路線</b></td><td>Gent→Bruxelles</td></tr><tr><td><b>順序</b></td><td>3</td></tr><tr><td><b>查詢名</b></td><td>Parc du Cinquantenaire Brussels</td></tr></table><p><a href="https://www.google.com/maps/search/?api=1&amp;query=Parc+du+Cinquantenaire+Brussels">Google Maps</a></p>]]></description>
 <ExtendedData>
 <Data name="day_index"><value>27</value></Data>
 <Data name="date"><value>6/20</value></Data>
@@ -6565,19 +6565,19 @@
 <Data name="segment"><value>比利時</value></Data>
 <Data name="route_title"><value>Gent→Bruxelles</value></Data>
 <Data name="sequence"><value>3</value></Data>
-<Data name="place"><value>La Monnaie</value></Data>
-<Data name="query"><value>La Monnaie Brussels</value></Data>
-<Data name="latitude"><value>50.8496004</value></Data>
-<Data name="longitude"><value>4.3542408</value></Data>
-<Data name="google_maps_url"><value>https://www.google.com/maps/search/?api=1&amp;query=La+Monnaie+Brussels</value></Data>
-<Data name="source_text"><value>●皇家鑄幣局劇院La Monnaie、尿尿小妹Jeanneke Pis、聖休伯特拱廊街Galeries Royales Saint</value></Data>
+<Data name="place"><value>Parc du Cinquantenaire</value></Data>
+<Data name="query"><value>Parc du Cinquantenaire Brussels</value></Data>
+<Data name="latitude"><value>50.8410369</value></Data>
+<Data name="longitude"><value>4.3934924</value></Data>
+<Data name="google_maps_url"><value>https://www.google.com/maps/search/?api=1&amp;query=Parc+du+Cinquantenaire+Brussels</value></Data>
+<Data name="source_text"><value>● 行7km五十週年紀念公園Parc du Cinquantenaire</value></Data>
 </ExtendedData>
-<Point><coordinates>4.3542408,50.8496004,0</coordinates></Point>
+<Point><coordinates>4.3934924,50.8410369,0</coordinates></Point>
 </Placemark>
 <Placemark>
-<name>6/20 Day26-04 Jeanneke Pis</name>
+<name>6/20 Day26-04 歐盟總部</name>
 <styleUrl>#belgium-point</styleUrl>
-<description><![CDATA[<table><tr><td><b>日期</b></td><td>6/20 星期六</td></tr><tr><td><b>區域</b></td><td>比利時</td></tr><tr><td><b>路線</b></td><td>Gent→Bruxelles</td></tr><tr><td><b>順序</b></td><td>4</td></tr><tr><td><b>查詢名</b></td><td>Jeanneke Pis Brussels</td></tr></table><p><a href="https://www.google.com/maps/search/?api=1&amp;query=Jeanneke+Pis+Brussels">Google Maps</a></p>]]></description>
+<description><![CDATA[<table><tr><td><b>日期</b></td><td>6/20 星期六</td></tr><tr><td><b>區域</b></td><td>比利時</td></tr><tr><td><b>路線</b></td><td>Gent→Bruxelles</td></tr><tr><td><b>順序</b></td><td>4</td></tr><tr><td><b>查詢名</b></td><td>European Commission Berlaymont Brussels</td></tr></table><p><a href="https://www.google.com/maps/search/?api=1&amp;query=European+Commission+Berlaymont+Brussels">Google Maps</a></p>]]></description>
 <ExtendedData>
 <Data name="day_index"><value>27</value></Data>
 <Data name="date"><value>6/20</value></Data>
@@ -6586,19 +6586,19 @@
 <Data name="segment"><value>比利時</value></Data>
 <Data name="route_title"><value>Gent→Bruxelles</value></Data>
 <Data name="sequence"><value>4</value></Data>
-<Data name="place"><value>Jeanneke Pis</value></Data>
-<Data name="query"><value>Jeanneke Pis Brussels</value></Data>
-<Data name="latitude"><value>50.8485237</value></Data>
-<Data name="longitude"><value>4.3541145</value></Data>
-<Data name="google_maps_url"><value>https://www.google.com/maps/search/?api=1&amp;query=Jeanneke+Pis+Brussels</value></Data>
-<Data name="source_text"><value>●皇家鑄幣局劇院La Monnaie、尿尿小妹Jeanneke Pis、聖休伯特拱廊街Galeries Royales Saint</value></Data>
+<Data name="place"><value>歐盟總部</value></Data>
+<Data name="query"><value>European Commission Berlaymont Brussels</value></Data>
+<Data name="latitude"><value>50.8431372</value></Data>
+<Data name="longitude"><value>4.3831577</value></Data>
+<Data name="google_maps_url"><value>https://www.google.com/maps/search/?api=1&amp;query=European+Commission+Berlaymont+Brussels</value></Data>
+<Data name="source_text"><value>● 行3Km歐盟總部、歐洲議會，野餐</value></Data>
 </ExtendedData>
-<Point><coordinates>4.3541145,50.8485237,0</coordinates></Point>
+<Point><coordinates>4.3831577,50.8431372,0</coordinates></Point>
 </Placemark>
 <Placemark>
-<name>6/20 Day26-05 聖休伯特拱廊街</name>
+<name>6/20 Day26-05 歐洲議會</name>
 <styleUrl>#belgium-point</styleUrl>
-<description><![CDATA[<table><tr><td><b>日期</b></td><td>6/20 星期六</td></tr><tr><td><b>區域</b></td><td>比利時</td></tr><tr><td><b>路線</b></td><td>Gent→Bruxelles</td></tr><tr><td><b>順序</b></td><td>5</td></tr><tr><td><b>查詢名</b></td><td>Royal Gallery of Saint Hubert Brussels</td></tr></table><p><a href="https://www.google.com/maps/search/?api=1&amp;query=Royal+Gallery+of+Saint+Hubert+Brussels">Google Maps</a></p>]]></description>
+<description><![CDATA[<table><tr><td><b>日期</b></td><td>6/20 星期六</td></tr><tr><td><b>區域</b></td><td>比利時</td></tr><tr><td><b>路線</b></td><td>Gent→Bruxelles</td></tr><tr><td><b>順序</b></td><td>5</td></tr><tr><td><b>查詢名</b></td><td>European Parliament Brussels</td></tr></table><p><a href="https://www.google.com/maps/search/?api=1&amp;query=European+Parliament+Brussels">Google Maps</a></p>]]></description>
 <ExtendedData>
 <Data name="day_index"><value>27</value></Data>
 <Data name="date"><value>6/20</value></Data>
@@ -6607,19 +6607,19 @@
 <Data name="segment"><value>比利時</value></Data>
 <Data name="route_title"><value>Gent→Bruxelles</value></Data>
 <Data name="sequence"><value>5</value></Data>
-<Data name="place"><value>聖休伯特拱廊街</value></Data>
-<Data name="query"><value>Royal Gallery of Saint Hubert Brussels</value></Data>
-<Data name="latitude"><value>50.848192</value></Data>
-<Data name="longitude"><value>4.3551287</value></Data>
-<Data name="google_maps_url"><value>https://www.google.com/maps/search/?api=1&amp;query=Royal+Gallery+of+Saint+Hubert+Brussels</value></Data>
-<Data name="source_text"><value>●皇家鑄幣局劇院La Monnaie、尿尿小妹Jeanneke Pis、聖休伯特拱廊街Galeries Royales Saint</value></Data>
+<Data name="place"><value>歐洲議會</value></Data>
+<Data name="query"><value>European Parliament Brussels</value></Data>
+<Data name="latitude"><value>50.8388017</value></Data>
+<Data name="longitude"><value>4.3747747</value></Data>
+<Data name="google_maps_url"><value>https://www.google.com/maps/search/?api=1&amp;query=European+Parliament+Brussels</value></Data>
+<Data name="source_text"><value>● 行3Km歐盟總部、歐洲議會，野餐</value></Data>
 </ExtendedData>
-<Point><coordinates>4.3551287,50.848192,0</coordinates></Point>
+<Point><coordinates>4.3747747,50.8388017,0</coordinates></Point>
 </Placemark>
 <Placemark>
-<name>6/20 Day26-06 Grand-Place</name>
+<name>6/20 Day26-06 Museum Hôtel Solvay</name>
 <styleUrl>#belgium-point</styleUrl>
-<description><![CDATA[<table><tr><td><b>日期</b></td><td>6/20 星期六</td></tr><tr><td><b>區域</b></td><td>比利時</td></tr><tr><td><b>路線</b></td><td>Gent→Bruxelles</td></tr><tr><td><b>順序</b></td><td>6</td></tr><tr><td><b>查詢名</b></td><td>Grand Place Brussels</td></tr></table><p><a href="https://www.google.com/maps/search/?api=1&amp;query=Grand+Place+Brussels">Google Maps</a></p>]]></description>
+<description><![CDATA[<table><tr><td><b>日期</b></td><td>6/20 星期六</td></tr><tr><td><b>區域</b></td><td>比利時</td></tr><tr><td><b>路線</b></td><td>Gent→Bruxelles</td></tr><tr><td><b>順序</b></td><td>6</td></tr><tr><td><b>查詢名</b></td><td>Hotel Solvay Brussels</td></tr></table><p><a href="https://www.google.com/maps/search/?api=1&amp;query=Hotel+Solvay+Brussels">Google Maps</a></p>]]></description>
 <ExtendedData>
 <Data name="day_index"><value>27</value></Data>
 <Data name="date"><value>6/20</value></Data>
@@ -6628,19 +6628,19 @@
 <Data name="segment"><value>比利時</value></Data>
 <Data name="route_title"><value>Gent→Bruxelles</value></Data>
 <Data name="sequence"><value>6</value></Data>
-<Data name="place"><value>Grand-Place</value></Data>
-<Data name="query"><value>Grand Place Brussels</value></Data>
-<Data name="latitude"><value>50.8467139</value></Data>
-<Data name="longitude"><value>4.3525151</value></Data>
-<Data name="google_maps_url"><value>https://www.google.com/maps/search/?api=1&amp;query=Grand+Place+Brussels</value></Data>
-<Data name="source_text"><value>Hubert、布魯塞爾大廣場Grand-Place --Unesco（市政廳、城市博物館）、尿尿小童Manneken</value></Data>
+<Data name="place"><value>Museum Hôtel Solvay</value></Data>
+<Data name="query"><value>Hotel Solvay Brussels</value></Data>
+<Data name="latitude"><value>50.82637</value></Data>
+<Data name="longitude"><value>4.3654641</value></Data>
+<Data name="google_maps_url"><value>https://www.google.com/maps/search/?api=1&amp;query=Hotel+Solvay+Brussels</value></Data>
+<Data name="source_text"><value>● 12：00行3Km.Victor Horta新藝術建築-UNESCO：索爾維公館Museum Hôtel Solvay、塔希爾公館Hôtel Tassel、奧塔博物館Musée Victor Horta</value></Data>
 </ExtendedData>
-<Point><coordinates>4.3525151,50.8467139,0</coordinates></Point>
+<Point><coordinates>4.3654641,50.82637,0</coordinates></Point>
 </Placemark>
 <Placemark>
-<name>6/20 Day26-07 尿尿小童Manneken</name>
+<name>6/20 Day26-07 Hôtel Tassel</name>
 <styleUrl>#belgium-point</styleUrl>
-<description><![CDATA[<table><tr><td><b>日期</b></td><td>6/20 星期六</td></tr><tr><td><b>區域</b></td><td>比利時</td></tr><tr><td><b>路線</b></td><td>Gent→Bruxelles</td></tr><tr><td><b>順序</b></td><td>7</td></tr><tr><td><b>查詢名</b></td><td>Manneken Pis Brussels</td></tr></table><p><a href="https://www.google.com/maps/search/?api=1&amp;query=Manneken+Pis+Brussels">Google Maps</a></p>]]></description>
+<description><![CDATA[<table><tr><td><b>日期</b></td><td>6/20 星期六</td></tr><tr><td><b>區域</b></td><td>比利時</td></tr><tr><td><b>路線</b></td><td>Gent→Bruxelles</td></tr><tr><td><b>順序</b></td><td>7</td></tr><tr><td><b>查詢名</b></td><td>Hotel Tassel Brussels</td></tr></table><p><a href="https://www.google.com/maps/search/?api=1&amp;query=Hotel+Tassel+Brussels">Google Maps</a></p>]]></description>
 <ExtendedData>
 <Data name="day_index"><value>27</value></Data>
 <Data name="date"><value>6/20</value></Data>
@@ -6649,19 +6649,19 @@
 <Data name="segment"><value>比利時</value></Data>
 <Data name="route_title"><value>Gent→Bruxelles</value></Data>
 <Data name="sequence"><value>7</value></Data>
-<Data name="place"><value>尿尿小童Manneken</value></Data>
-<Data name="query"><value>Manneken Pis Brussels</value></Data>
-<Data name="latitude"><value>50.8449861</value></Data>
-<Data name="longitude"><value>4.3499932</value></Data>
-<Data name="google_maps_url"><value>https://www.google.com/maps/search/?api=1&amp;query=Manneken+Pis+Brussels</value></Data>
-<Data name="source_text"><value>Hubert、布魯塞爾大廣場Grand-Place --Unesco（市政廳、城市博物館）、尿尿小童Manneken</value></Data>
+<Data name="place"><value>Hôtel Tassel</value></Data>
+<Data name="query"><value>Hotel Tassel Brussels</value></Data>
+<Data name="latitude"><value>50.8277831</value></Data>
+<Data name="longitude"><value>4.3619832</value></Data>
+<Data name="google_maps_url"><value>https://www.google.com/maps/search/?api=1&amp;query=Hotel+Tassel+Brussels</value></Data>
+<Data name="source_text"><value>● 12：00行3Km.Victor Horta新藝術建築-UNESCO：索爾維公館Museum Hôtel Solvay、塔希爾公館Hôtel Tassel、奧塔博物館Musée Victor Horta</value></Data>
 </ExtendedData>
-<Point><coordinates>4.3499932,50.8449861,0</coordinates></Point>
+<Point><coordinates>4.3619832,50.8277831,0</coordinates></Point>
 </Placemark>
 <Placemark>
-<name>6/20 Day26-08 Cathédrale Saints-Michel-et-Gudule</name>
+<name>6/20 Day26-08 Musée Victor Horta</name>
 <styleUrl>#belgium-point</styleUrl>
-<description><![CDATA[<table><tr><td><b>日期</b></td><td>6/20 星期六</td></tr><tr><td><b>區域</b></td><td>比利時</td></tr><tr><td><b>路線</b></td><td>Gent→Bruxelles</td></tr><tr><td><b>順序</b></td><td>8</td></tr><tr><td><b>查詢名</b></td><td>St Michael and St Gudula Cathedral Brussels</td></tr></table><p><a href="https://www.google.com/maps/search/?api=1&amp;query=St+Michael+and+St+Gudula+Cathedral+Brussels">Google Maps</a></p>]]></description>
+<description><![CDATA[<table><tr><td><b>日期</b></td><td>6/20 星期六</td></tr><tr><td><b>區域</b></td><td>比利時</td></tr><tr><td><b>路線</b></td><td>Gent→Bruxelles</td></tr><tr><td><b>順序</b></td><td>8</td></tr><tr><td><b>查詢名</b></td><td>Horta Museum Brussels</td></tr></table><p><a href="https://www.google.com/maps/search/?api=1&amp;query=Horta+Museum+Brussels">Google Maps</a></p>]]></description>
 <ExtendedData>
 <Data name="day_index"><value>27</value></Data>
 <Data name="date"><value>6/20</value></Data>
@@ -6670,19 +6670,19 @@
 <Data name="segment"><value>比利時</value></Data>
 <Data name="route_title"><value>Gent→Bruxelles</value></Data>
 <Data name="sequence"><value>8</value></Data>
-<Data name="place"><value>Cathédrale Saints-Michel-et-Gudule</value></Data>
-<Data name="query"><value>St Michael and St Gudula Cathedral Brussels</value></Data>
-<Data name="latitude"><value>50.8478433</value></Data>
-<Data name="longitude"><value>4.3600607</value></Data>
-<Data name="google_maps_url"><value>https://www.google.com/maps/search/?api=1&amp;query=St+Michael+and+St+Gudula+Cathedral+Brussels</value></Data>
-<Data name="source_text"><value>Pis、聖彌額爾聖古都勒主教座堂Cathédrale Saints-Michel-et-Gudule、國會柱、野餐</value></Data>
+<Data name="place"><value>Musée Victor Horta</value></Data>
+<Data name="query"><value>Horta Museum Brussels</value></Data>
+<Data name="latitude"><value>50.8240988</value></Data>
+<Data name="longitude"><value>4.3553798</value></Data>
+<Data name="google_maps_url"><value>https://www.google.com/maps/search/?api=1&amp;query=Horta+Museum+Brussels</value></Data>
+<Data name="source_text"><value>● 12：00行3Km.Victor Horta新藝術建築-UNESCO：索爾維公館Museum Hôtel Solvay、塔希爾公館Hôtel Tassel、奧塔博物館Musée Victor Horta</value></Data>
 </ExtendedData>
-<Point><coordinates>4.3600607,50.8478433,0</coordinates></Point>
+<Point><coordinates>4.3553798,50.8240988,0</coordinates></Point>
 </Placemark>
 <Placemark>
-<name>6/20 Day26-09 國會柱</name>
+<name>6/20 Day26-09 Bruxelles-Central</name>
 <styleUrl>#belgium-point</styleUrl>
-<description><![CDATA[<table><tr><td><b>日期</b></td><td>6/20 星期六</td></tr><tr><td><b>區域</b></td><td>比利時</td></tr><tr><td><b>路線</b></td><td>Gent→Bruxelles</td></tr><tr><td><b>順序</b></td><td>9</td></tr><tr><td><b>查詢名</b></td><td>Congress Column Brussels</td></tr></table><p><a href="https://www.google.com/maps/search/?api=1&amp;query=Congress+Column+Brussels">Google Maps</a></p>]]></description>
+<description><![CDATA[<table><tr><td><b>日期</b></td><td>6/20 星期六</td></tr><tr><td><b>區域</b></td><td>比利時</td></tr><tr><td><b>路線</b></td><td>Gent→Bruxelles</td></tr><tr><td><b>順序</b></td><td>9</td></tr><tr><td><b>查詢名</b></td><td>Brussels Central Station</td></tr></table><p><a href="https://www.google.com/maps/search/?api=1&amp;query=Brussels+Central+Station">Google Maps</a></p>]]></description>
 <ExtendedData>
 <Data name="day_index"><value>27</value></Data>
 <Data name="date"><value>6/20</value></Data>
@@ -6691,19 +6691,19 @@
 <Data name="segment"><value>比利時</value></Data>
 <Data name="route_title"><value>Gent→Bruxelles</value></Data>
 <Data name="sequence"><value>9</value></Data>
-<Data name="place"><value>國會柱</value></Data>
-<Data name="query"><value>Congress Column Brussels</value></Data>
-<Data name="latitude"><value>50.8509</value></Data>
-<Data name="longitude"><value>4.3632</value></Data>
-<Data name="google_maps_url"><value>https://www.google.com/maps/search/?api=1&amp;query=Congress+Column+Brussels</value></Data>
-<Data name="source_text"><value>Pis、聖彌額爾聖古都勒主教座堂Cathédrale Saints-Michel-et-Gudule、國會柱、野餐</value></Data>
+<Data name="place"><value>Bruxelles-Central</value></Data>
+<Data name="query"><value>Brussels Central Station</value></Data>
+<Data name="latitude"><value>50.8454639</value></Data>
+<Data name="longitude"><value>4.3569867</value></Data>
+<Data name="google_maps_url"><value>https://www.google.com/maps/search/?api=1&amp;query=Brussels+Central+Station</value></Data>
+<Data name="source_text"><value>●14：30徒步赴中央車站Bruxelles-Central、藝術之丘Mont des Arts、馬格里特博物館Musée Magritte、</value></Data>
 </ExtendedData>
-<Point><coordinates>4.3632,50.8509,0</coordinates></Point>
+<Point><coordinates>4.3569867,50.8454639,0</coordinates></Point>
 </Placemark>
 <Placemark>
-<name>6/20 Day26-10 Bruxelles-Central</name>
+<name>6/20 Day26-10 Mont des Arts</name>
 <styleUrl>#belgium-point</styleUrl>
-<description><![CDATA[<table><tr><td><b>日期</b></td><td>6/20 星期六</td></tr><tr><td><b>區域</b></td><td>比利時</td></tr><tr><td><b>路線</b></td><td>Gent→Bruxelles</td></tr><tr><td><b>順序</b></td><td>10</td></tr><tr><td><b>查詢名</b></td><td>Brussels Central Station</td></tr></table><p><a href="https://www.google.com/maps/search/?api=1&amp;query=Brussels+Central+Station">Google Maps</a></p>]]></description>
+<description><![CDATA[<table><tr><td><b>日期</b></td><td>6/20 星期六</td></tr><tr><td><b>區域</b></td><td>比利時</td></tr><tr><td><b>路線</b></td><td>Gent→Bruxelles</td></tr><tr><td><b>順序</b></td><td>10</td></tr><tr><td><b>查詢名</b></td><td>Mont des Arts Brussels</td></tr></table><p><a href="https://www.google.com/maps/search/?api=1&amp;query=Mont+des+Arts+Brussels">Google Maps</a></p>]]></description>
 <ExtendedData>
 <Data name="day_index"><value>27</value></Data>
 <Data name="date"><value>6/20</value></Data>
@@ -6712,19 +6712,19 @@
 <Data name="segment"><value>比利時</value></Data>
 <Data name="route_title"><value>Gent→Bruxelles</value></Data>
 <Data name="sequence"><value>10</value></Data>
-<Data name="place"><value>Bruxelles-Central</value></Data>
-<Data name="query"><value>Brussels Central Station</value></Data>
-<Data name="latitude"><value>50.8454639</value></Data>
-<Data name="longitude"><value>4.3569867</value></Data>
-<Data name="google_maps_url"><value>https://www.google.com/maps/search/?api=1&amp;query=Brussels+Central+Station</value></Data>
-<Data name="source_text"><value>●中央車站Bruxelles-Central、藝術之丘Mont des Arts、馬格里特博物館Musée Magritte、</value></Data>
+<Data name="place"><value>Mont des Arts</value></Data>
+<Data name="query"><value>Mont des Arts Brussels</value></Data>
+<Data name="latitude"><value>50.8438626</value></Data>
+<Data name="longitude"><value>4.3567662</value></Data>
+<Data name="google_maps_url"><value>https://www.google.com/maps/search/?api=1&amp;query=Mont+des+Arts+Brussels</value></Data>
+<Data name="source_text"><value>●14：30徒步赴中央車站Bruxelles-Central、藝術之丘Mont des Arts、馬格里特博物館Musée Magritte、</value></Data>
 </ExtendedData>
-<Point><coordinates>4.3569867,50.8454639,0</coordinates></Point>
+<Point><coordinates>4.3567662,50.8438626,0</coordinates></Point>
 </Placemark>
 <Placemark>
-<name>6/20 Day26-11 Mont des Arts</name>
+<name>6/20 Day26-11 Musée Magritte</name>
 <styleUrl>#belgium-point</styleUrl>
-<description><![CDATA[<table><tr><td><b>日期</b></td><td>6/20 星期六</td></tr><tr><td><b>區域</b></td><td>比利時</td></tr><tr><td><b>路線</b></td><td>Gent→Bruxelles</td></tr><tr><td><b>順序</b></td><td>11</td></tr><tr><td><b>查詢名</b></td><td>Mont des Arts Brussels</td></tr></table><p><a href="https://www.google.com/maps/search/?api=1&amp;query=Mont+des+Arts+Brussels">Google Maps</a></p>]]></description>
+<description><![CDATA[<table><tr><td><b>日期</b></td><td>6/20 星期六</td></tr><tr><td><b>區域</b></td><td>比利時</td></tr><tr><td><b>路線</b></td><td>Gent→Bruxelles</td></tr><tr><td><b>順序</b></td><td>11</td></tr><tr><td><b>查詢名</b></td><td>Magritte Museum Brussels</td></tr></table><p><a href="https://www.google.com/maps/search/?api=1&amp;query=Magritte+Museum+Brussels">Google Maps</a></p>]]></description>
 <ExtendedData>
 <Data name="day_index"><value>27</value></Data>
 <Data name="date"><value>6/20</value></Data>
@@ -6733,19 +6733,19 @@
 <Data name="segment"><value>比利時</value></Data>
 <Data name="route_title"><value>Gent→Bruxelles</value></Data>
 <Data name="sequence"><value>11</value></Data>
-<Data name="place"><value>Mont des Arts</value></Data>
-<Data name="query"><value>Mont des Arts Brussels</value></Data>
-<Data name="latitude"><value>50.8438626</value></Data>
-<Data name="longitude"><value>4.3567662</value></Data>
-<Data name="google_maps_url"><value>https://www.google.com/maps/search/?api=1&amp;query=Mont+des+Arts+Brussels</value></Data>
-<Data name="source_text"><value>●中央車站Bruxelles-Central、藝術之丘Mont des Arts、馬格里特博物館Musée Magritte、</value></Data>
+<Data name="place"><value>Musée Magritte</value></Data>
+<Data name="query"><value>Magritte Museum Brussels</value></Data>
+<Data name="latitude"><value>50.8424182</value></Data>
+<Data name="longitude"><value>4.358796</value></Data>
+<Data name="google_maps_url"><value>https://www.google.com/maps/search/?api=1&amp;query=Magritte+Museum+Brussels</value></Data>
+<Data name="source_text"><value>●14：30徒步赴中央車站Bruxelles-Central、藝術之丘Mont des Arts、馬格里特博物館Musée Magritte、</value></Data>
 </ExtendedData>
-<Point><coordinates>4.3567662,50.8438626,0</coordinates></Point>
+<Point><coordinates>4.358796,50.8424182,0</coordinates></Point>
 </Placemark>
 <Placemark>
-<name>6/20 Day26-12 Musée Magritte</name>
+<name>6/20 Day26-12 Place Royale Bruxelles</name>
 <styleUrl>#belgium-point</styleUrl>
-<description><![CDATA[<table><tr><td><b>日期</b></td><td>6/20 星期六</td></tr><tr><td><b>區域</b></td><td>比利時</td></tr><tr><td><b>路線</b></td><td>Gent→Bruxelles</td></tr><tr><td><b>順序</b></td><td>12</td></tr><tr><td><b>查詢名</b></td><td>Magritte Museum Brussels</td></tr></table><p><a href="https://www.google.com/maps/search/?api=1&amp;query=Magritte+Museum+Brussels">Google Maps</a></p>]]></description>
+<description><![CDATA[<table><tr><td><b>日期</b></td><td>6/20 星期六</td></tr><tr><td><b>區域</b></td><td>比利時</td></tr><tr><td><b>路線</b></td><td>Gent→Bruxelles</td></tr><tr><td><b>順序</b></td><td>12</td></tr><tr><td><b>查詢名</b></td><td>Place Royale Brussels</td></tr></table><p><a href="https://www.google.com/maps/search/?api=1&amp;query=Place+Royale+Brussels">Google Maps</a></p>]]></description>
 <ExtendedData>
 <Data name="day_index"><value>27</value></Data>
 <Data name="date"><value>6/20</value></Data>
@@ -6754,27 +6754,6 @@
 <Data name="segment"><value>比利時</value></Data>
 <Data name="route_title"><value>Gent→Bruxelles</value></Data>
 <Data name="sequence"><value>12</value></Data>
-<Data name="place"><value>Musée Magritte</value></Data>
-<Data name="query"><value>Magritte Museum Brussels</value></Data>
-<Data name="latitude"><value>50.8424182</value></Data>
-<Data name="longitude"><value>4.358796</value></Data>
-<Data name="google_maps_url"><value>https://www.google.com/maps/search/?api=1&amp;query=Magritte+Museum+Brussels</value></Data>
-<Data name="source_text"><value>●中央車站Bruxelles-Central、藝術之丘Mont des Arts、馬格里特博物館Musée Magritte、</value></Data>
-</ExtendedData>
-<Point><coordinates>4.358796,50.8424182,0</coordinates></Point>
-</Placemark>
-<Placemark>
-<name>6/20 Day26-13 Place Royale Bruxelles</name>
-<styleUrl>#belgium-point</styleUrl>
-<description><![CDATA[<table><tr><td><b>日期</b></td><td>6/20 星期六</td></tr><tr><td><b>區域</b></td><td>比利時</td></tr><tr><td><b>路線</b></td><td>Gent→Bruxelles</td></tr><tr><td><b>順序</b></td><td>13</td></tr><tr><td><b>查詢名</b></td><td>Place Royale Brussels</td></tr></table><p><a href="https://www.google.com/maps/search/?api=1&amp;query=Place+Royale+Brussels">Google Maps</a></p>]]></description>
-<ExtendedData>
-<Data name="day_index"><value>27</value></Data>
-<Data name="date"><value>6/20</value></Data>
-<Data name="weekday"><value>星期六</value></Data>
-<Data name="day_label"><value>Day26</value></Data>
-<Data name="segment"><value>比利時</value></Data>
-<Data name="route_title"><value>Gent→Bruxelles</value></Data>
-<Data name="sequence"><value>13</value></Data>
 <Data name="place"><value>Place Royale Bruxelles</value></Data>
 <Data name="query"><value>Place Royale Brussels</value></Data>
 <Data name="latitude"><value>50.8422845</value></Data>
@@ -6785,9 +6764,9 @@
 <Point><coordinates>4.359101,50.8422845,0</coordinates></Point>
 </Placemark>
 <Placemark>
-<name>6/20 Day26-14 Palais Royal de Bruxelles</name>
+<name>6/20 Day26-13 Palais Royal de Bruxelles</name>
 <styleUrl>#belgium-point</styleUrl>
-<description><![CDATA[<table><tr><td><b>日期</b></td><td>6/20 星期六</td></tr><tr><td><b>區域</b></td><td>比利時</td></tr><tr><td><b>路線</b></td><td>Gent→Bruxelles</td></tr><tr><td><b>順序</b></td><td>14</td></tr><tr><td><b>查詢名</b></td><td>Royal Palace of Brussels</td></tr></table><p><a href="https://www.google.com/maps/search/?api=1&amp;query=Royal+Palace+of+Brussels">Google Maps</a></p>]]></description>
+<description><![CDATA[<table><tr><td><b>日期</b></td><td>6/20 星期六</td></tr><tr><td><b>區域</b></td><td>比利時</td></tr><tr><td><b>路線</b></td><td>Gent→Bruxelles</td></tr><tr><td><b>順序</b></td><td>13</td></tr><tr><td><b>查詢名</b></td><td>Royal Palace of Brussels</td></tr></table><p><a href="https://www.google.com/maps/search/?api=1&amp;query=Royal+Palace+of+Brussels">Google Maps</a></p>]]></description>
 <ExtendedData>
 <Data name="day_index"><value>27</value></Data>
 <Data name="date"><value>6/20</value></Data>
@@ -6795,7 +6774,7 @@
 <Data name="day_label"><value>Day26</value></Data>
 <Data name="segment"><value>比利時</value></Data>
 <Data name="route_title"><value>Gent→Bruxelles</value></Data>
-<Data name="sequence"><value>14</value></Data>
+<Data name="sequence"><value>13</value></Data>
 <Data name="place"><value>Palais Royal de Bruxelles</value></Data>
 <Data name="query"><value>Royal Palace of Brussels</value></Data>
 <Data name="latitude"><value>50.8419</value></Data>
@@ -6806,9 +6785,9 @@
 <Point><coordinates>4.362,50.8419,0</coordinates></Point>
 </Placemark>
 <Placemark>
-<name>6/20 Day26-15 Musées Royaux des Beaux-Arts de Belgique</name>
+<name>6/20 Day26-14 Musées Royaux des Beaux-Arts de Belgique</name>
 <styleUrl>#belgium-point</styleUrl>
-<description><![CDATA[<table><tr><td><b>日期</b></td><td>6/20 星期六</td></tr><tr><td><b>區域</b></td><td>比利時</td></tr><tr><td><b>路線</b></td><td>Gent→Bruxelles</td></tr><tr><td><b>順序</b></td><td>15</td></tr><tr><td><b>查詢名</b></td><td>Royal Museums of Fine Arts of Belgium Brussels</td></tr></table><p><a href="https://www.google.com/maps/search/?api=1&amp;query=Royal+Museums+of+Fine+Arts+of+Belgium+Brussels">Google Maps</a></p>]]></description>
+<description><![CDATA[<table><tr><td><b>日期</b></td><td>6/20 星期六</td></tr><tr><td><b>區域</b></td><td>比利時</td></tr><tr><td><b>路線</b></td><td>Gent→Bruxelles</td></tr><tr><td><b>順序</b></td><td>14</td></tr><tr><td><b>查詢名</b></td><td>Royal Museums of Fine Arts of Belgium Brussels</td></tr></table><p><a href="https://www.google.com/maps/search/?api=1&amp;query=Royal+Museums+of+Fine+Arts+of+Belgium+Brussels">Google Maps</a></p>]]></description>
 <ExtendedData>
 <Data name="day_index"><value>27</value></Data>
 <Data name="date"><value>6/20</value></Data>
@@ -6816,7 +6795,7 @@
 <Data name="day_label"><value>Day26</value></Data>
 <Data name="segment"><value>比利時</value></Data>
 <Data name="route_title"><value>Gent→Bruxelles</value></Data>
-<Data name="sequence"><value>15</value></Data>
+<Data name="sequence"><value>14</value></Data>
 <Data name="place"><value>Musées Royaux des Beaux-Arts de Belgique</value></Data>
 <Data name="query"><value>Royal Museums of Fine Arts of Belgium Brussels</value></Data>
 <Data name="latitude"><value>50.8416804</value></Data>
@@ -6827,9 +6806,9 @@
 <Point><coordinates>4.3582377,50.8416804,0</coordinates></Point>
 </Placemark>
 <Placemark>
-<name>6/20 Day26-16 聖母教堂Church of Our Lady of Victories at the Sablon</name>
+<name>6/20 Day26-15 聖母教堂Church of Our Lady of Victories at the Sablon</name>
 <styleUrl>#belgium-point</styleUrl>
-<description><![CDATA[<table><tr><td><b>日期</b></td><td>6/20 星期六</td></tr><tr><td><b>區域</b></td><td>比利時</td></tr><tr><td><b>路線</b></td><td>Gent→Bruxelles</td></tr><tr><td><b>順序</b></td><td>16</td></tr><tr><td><b>查詢名</b></td><td>Church of Our Lady of Victories at the Sablon Brussels</td></tr></table><p><a href="https://www.google.com/maps/search/?api=1&amp;query=Church+of+Our+Lady+of+Victories+at+the+Sablon+Brussels">Google Maps</a></p>]]></description>
+<description><![CDATA[<table><tr><td><b>日期</b></td><td>6/20 星期六</td></tr><tr><td><b>區域</b></td><td>比利時</td></tr><tr><td><b>路線</b></td><td>Gent→Bruxelles</td></tr><tr><td><b>順序</b></td><td>15</td></tr><tr><td><b>查詢名</b></td><td>Church of Our Lady of Victories at the Sablon Brussels</td></tr></table><p><a href="https://www.google.com/maps/search/?api=1&amp;query=Church+of+Our+Lady+of+Victories+at+the+Sablon+Brussels">Google Maps</a></p>]]></description>
 <ExtendedData>
 <Data name="day_index"><value>27</value></Data>
 <Data name="date"><value>6/20</value></Data>
@@ -6837,7 +6816,7 @@
 <Data name="day_label"><value>Day26</value></Data>
 <Data name="segment"><value>比利時</value></Data>
 <Data name="route_title"><value>Gent→Bruxelles</value></Data>
-<Data name="sequence"><value>16</value></Data>
+<Data name="sequence"><value>15</value></Data>
 <Data name="place"><value>聖母教堂Church of Our Lady of Victories at the Sablon</value></Data>
 <Data name="query"><value>Church of Our Lady of Victories at the Sablon Brussels</value></Data>
 <Data name="latitude"><value>50.8408395</value></Data>
@@ -6850,7 +6829,7 @@
 <Placemark>
 <name>6/20 Day26 route - Gent→Bruxelles</name>
 <styleUrl>#day-27-line</styleUrl>
-<description><![CDATA[6/20 星期六<br>Gent→Bruxelles<br><a href="https://www.google.com/maps/dir/?api=1&amp;origin=National+Basilica+of+the+Sacred+Heart+Brussels&amp;destination=Church+of+Our+Lady+of+Victories+at+the+Sablon+Brussels&amp;travelmode=driving&amp;waypoints=Brussels+Belgium|La+Monnaie+Brussels|Jeanneke+Pis+Brussels|Royal+Gallery+of+Saint+Hubert+Brussels|Grand+Place+Brussels|Manneken+Pis+Brussels|St+Michael+and+St+Gudula+Cathedral+Brussels|Congress+Column+Brussels">Google Maps route</a>]]></description>
+<description><![CDATA[6/20 星期六<br>Gent→Bruxelles<br><a href="https://www.google.com/maps/dir/?api=1&amp;origin=National+Basilica+of+the+Sacred+Heart+Brussels&amp;destination=Church+of+Our+Lady+of+Victories+at+the+Sablon+Brussels&amp;travelmode=driving&amp;waypoints=Brussels+Belgium|Parc+du+Cinquantenaire+Brussels|European+Commission+Berlaymont+Brussels|European+Parliament+Brussels|Hotel+Solvay+Brussels|Hotel+Tassel+Brussels|Horta+Museum+Brussels|Brussels+Central+Station">Google Maps route</a>]]></description>
 <ExtendedData>
 <Data name="day_index"><value>27</value></Data>
 <Data name="date"><value>6/20</value></Data>
@@ -6858,16 +6837,16 @@
 <Data name="day_label"><value>Day26</value></Data>
 <Data name="segment"><value>比利時</value></Data>
 <Data name="route_title"><value>Gent→Bruxelles</value></Data>
-<Data name="google_maps_route_url"><value>https://www.google.com/maps/dir/?api=1&amp;origin=National+Basilica+of+the+Sacred+Heart+Brussels&amp;destination=Church+of+Our+Lady+of+Victories+at+the+Sablon+Brussels&amp;travelmode=driving&amp;waypoints=Brussels+Belgium|La+Monnaie+Brussels|Jeanneke+Pis+Brussels|Royal+Gallery+of+Saint+Hubert+Brussels|Grand+Place+Brussels|Manneken+Pis+Brussels|St+Michael+and+St+Gudula+Cathedral+Brussels|Congress+Column+Brussels</value></Data>
+<Data name="google_maps_route_url"><value>https://www.google.com/maps/dir/?api=1&amp;origin=National+Basilica+of+the+Sacred+Heart+Brussels&amp;destination=Church+of+Our+Lady+of+Victories+at+the+Sablon+Brussels&amp;travelmode=driving&amp;waypoints=Brussels+Belgium|Parc+du+Cinquantenaire+Brussels|European+Commission+Berlaymont+Brussels|European+Parliament+Brussels|Hotel+Solvay+Brussels|Hotel+Tassel+Brussels|Horta+Museum+Brussels|Brussels+Central+Station</value></Data>
 </ExtendedData>
 <LineString><tessellate>1</tessellate><coordinates>
-4.3169437,50.8670778,0 4.352493,50.8467372,0 4.3542408,50.8496004,0 4.3541145,50.8485237,0 4.3551287,50.848192,0 4.3525151,50.8467139,0 4.3499932,50.8449861,0 4.3600607,50.8478433,0 4.3632,50.8509,0 4.3569867,50.8454639,0 4.3567662,50.8438626,0 4.358796,50.8424182,0 4.359101,50.8422845,0 4.362,50.8419,0 4.3582377,50.8416804,0 4.3562044,50.8408395,0
+4.3169437,50.8670778,0 4.352493,50.8467372,0 4.3934924,50.8410369,0 4.3831577,50.8431372,0 4.3747747,50.8388017,0 4.3654641,50.82637,0 4.3619832,50.8277831,0 4.3553798,50.8240988,0 4.3569867,50.8454639,0 4.3567662,50.8438626,0 4.358796,50.8424182,0 4.359101,50.8422845,0 4.362,50.8419,0 4.3582377,50.8416804,0 4.3562044,50.8408395,0
 </coordinates></LineString>
 </Placemark>
 <Placemark>
-<name>6/21 Day27-01 歐盟總部</name>
+<name>6/21 Day27-01 La Monnaie</name>
 <styleUrl>#belgium-point</styleUrl>
-<description><![CDATA[<table><tr><td><b>日期</b></td><td>6/21 星期日</td></tr><tr><td><b>區域</b></td><td>比利時</td></tr><tr><td><b>路線</b></td><td>Bruxelles→Leiden</td></tr><tr><td><b>順序</b></td><td>1</td></tr><tr><td><b>查詢名</b></td><td>European Commission Berlaymont Brussels</td></tr></table><p><a href="https://www.google.com/maps/search/?api=1&amp;query=European+Commission+Berlaymont+Brussels">Google Maps</a></p>]]></description>
+<description><![CDATA[<table><tr><td><b>日期</b></td><td>6/21 星期日</td></tr><tr><td><b>區域</b></td><td>比利時</td></tr><tr><td><b>路線</b></td><td>Bruxelles→Leiden</td></tr><tr><td><b>順序</b></td><td>1</td></tr><tr><td><b>查詢名</b></td><td>La Monnaie Brussels</td></tr></table><p><a href="https://www.google.com/maps/search/?api=1&amp;query=La+Monnaie+Brussels">Google Maps</a></p>]]></description>
 <ExtendedData>
 <Data name="day_index"><value>28</value></Data>
 <Data name="date"><value>6/21</value></Data>
@@ -6876,19 +6855,19 @@
 <Data name="segment"><value>比利時</value></Data>
 <Data name="route_title"><value>Bruxelles→Leiden</value></Data>
 <Data name="sequence"><value>1</value></Data>
-<Data name="place"><value>歐盟總部</value></Data>
-<Data name="query"><value>European Commission Berlaymont Brussels</value></Data>
-<Data name="latitude"><value>50.8431372</value></Data>
-<Data name="longitude"><value>4.3831577</value></Data>
-<Data name="google_maps_url"><value>https://www.google.com/maps/search/?api=1&amp;query=European+Commission+Berlaymont+Brussels</value></Data>
-<Data name="source_text"><value>● 歐盟總部、歐洲議會、</value></Data>
+<Data name="place"><value>La Monnaie</value></Data>
+<Data name="query"><value>La Monnaie Brussels</value></Data>
+<Data name="latitude"><value>50.8496004</value></Data>
+<Data name="longitude"><value>4.3542408</value></Data>
+<Data name="google_maps_url"><value>https://www.google.com/maps/search/?api=1&amp;query=La+Monnaie+Brussels</value></Data>
+<Data name="source_text"><value>●皇家鑄幣局劇院La Monnaie、尿尿小妹Jeanneke Pis、聖休伯特拱廊街Galeries Royales Saint</value></Data>
 </ExtendedData>
-<Point><coordinates>4.3831577,50.8431372,0</coordinates></Point>
+<Point><coordinates>4.3542408,50.8496004,0</coordinates></Point>
 </Placemark>
 <Placemark>
-<name>6/21 Day27-02 歐洲議會</name>
+<name>6/21 Day27-02 Jeanneke Pis</name>
 <styleUrl>#belgium-point</styleUrl>
-<description><![CDATA[<table><tr><td><b>日期</b></td><td>6/21 星期日</td></tr><tr><td><b>區域</b></td><td>比利時</td></tr><tr><td><b>路線</b></td><td>Bruxelles→Leiden</td></tr><tr><td><b>順序</b></td><td>2</td></tr><tr><td><b>查詢名</b></td><td>European Parliament Brussels</td></tr></table><p><a href="https://www.google.com/maps/search/?api=1&amp;query=European+Parliament+Brussels">Google Maps</a></p>]]></description>
+<description><![CDATA[<table><tr><td><b>日期</b></td><td>6/21 星期日</td></tr><tr><td><b>區域</b></td><td>比利時</td></tr><tr><td><b>路線</b></td><td>Bruxelles→Leiden</td></tr><tr><td><b>順序</b></td><td>2</td></tr><tr><td><b>查詢名</b></td><td>Jeanneke Pis Brussels</td></tr></table><p><a href="https://www.google.com/maps/search/?api=1&amp;query=Jeanneke+Pis+Brussels">Google Maps</a></p>]]></description>
 <ExtendedData>
 <Data name="day_index"><value>28</value></Data>
 <Data name="date"><value>6/21</value></Data>
@@ -6897,19 +6876,19 @@
 <Data name="segment"><value>比利時</value></Data>
 <Data name="route_title"><value>Bruxelles→Leiden</value></Data>
 <Data name="sequence"><value>2</value></Data>
-<Data name="place"><value>歐洲議會</value></Data>
-<Data name="query"><value>European Parliament Brussels</value></Data>
-<Data name="latitude"><value>50.8388017</value></Data>
-<Data name="longitude"><value>4.3747747</value></Data>
-<Data name="google_maps_url"><value>https://www.google.com/maps/search/?api=1&amp;query=European+Parliament+Brussels</value></Data>
-<Data name="source_text"><value>● 歐盟總部、歐洲議會、</value></Data>
+<Data name="place"><value>Jeanneke Pis</value></Data>
+<Data name="query"><value>Jeanneke Pis Brussels</value></Data>
+<Data name="latitude"><value>50.8485237</value></Data>
+<Data name="longitude"><value>4.3541145</value></Data>
+<Data name="google_maps_url"><value>https://www.google.com/maps/search/?api=1&amp;query=Jeanneke+Pis+Brussels</value></Data>
+<Data name="source_text"><value>●皇家鑄幣局劇院La Monnaie、尿尿小妹Jeanneke Pis、聖休伯特拱廊街Galeries Royales Saint</value></Data>
 </ExtendedData>
-<Point><coordinates>4.3747747,50.8388017,0</coordinates></Point>
+<Point><coordinates>4.3541145,50.8485237,0</coordinates></Point>
 </Placemark>
 <Placemark>
-<name>6/21 Day27-03 Parc du Cinquantenaire</name>
+<name>6/21 Day27-03 聖休伯特拱廊街</name>
 <styleUrl>#belgium-point</styleUrl>
-<description><![CDATA[<table><tr><td><b>日期</b></td><td>6/21 星期日</td></tr><tr><td><b>區域</b></td><td>比利時</td></tr><tr><td><b>路線</b></td><td>Bruxelles→Leiden</td></tr><tr><td><b>順序</b></td><td>3</td></tr><tr><td><b>查詢名</b></td><td>Parc du Cinquantenaire Brussels</td></tr></table><p><a href="https://www.google.com/maps/search/?api=1&amp;query=Parc+du+Cinquantenaire+Brussels">Google Maps</a></p>]]></description>
+<description><![CDATA[<table><tr><td><b>日期</b></td><td>6/21 星期日</td></tr><tr><td><b>區域</b></td><td>比利時</td></tr><tr><td><b>路線</b></td><td>Bruxelles→Leiden</td></tr><tr><td><b>順序</b></td><td>3</td></tr><tr><td><b>查詢名</b></td><td>Royal Gallery of Saint Hubert Brussels</td></tr></table><p><a href="https://www.google.com/maps/search/?api=1&amp;query=Royal+Gallery+of+Saint+Hubert+Brussels">Google Maps</a></p>]]></description>
 <ExtendedData>
 <Data name="day_index"><value>28</value></Data>
 <Data name="date"><value>6/21</value></Data>
@@ -6918,19 +6897,19 @@
 <Data name="segment"><value>比利時</value></Data>
 <Data name="route_title"><value>Bruxelles→Leiden</value></Data>
 <Data name="sequence"><value>3</value></Data>
-<Data name="place"><value>Parc du Cinquantenaire</value></Data>
-<Data name="query"><value>Parc du Cinquantenaire Brussels</value></Data>
-<Data name="latitude"><value>50.8410369</value></Data>
-<Data name="longitude"><value>4.3934924</value></Data>
-<Data name="google_maps_url"><value>https://www.google.com/maps/search/?api=1&amp;query=Parc+du+Cinquantenaire+Brussels</value></Data>
-<Data name="source_text"><value>● 五十週年紀念公園Parc du Cinquantenaire，野餐</value></Data>
+<Data name="place"><value>聖休伯特拱廊街</value></Data>
+<Data name="query"><value>Royal Gallery of Saint Hubert Brussels</value></Data>
+<Data name="latitude"><value>50.848192</value></Data>
+<Data name="longitude"><value>4.3551287</value></Data>
+<Data name="google_maps_url"><value>https://www.google.com/maps/search/?api=1&amp;query=Royal+Gallery+of+Saint+Hubert+Brussels</value></Data>
+<Data name="source_text"><value>●皇家鑄幣局劇院La Monnaie、尿尿小妹Jeanneke Pis、聖休伯特拱廊街Galeries Royales Saint</value></Data>
 </ExtendedData>
-<Point><coordinates>4.3934924,50.8410369,0</coordinates></Point>
+<Point><coordinates>4.3551287,50.848192,0</coordinates></Point>
 </Placemark>
 <Placemark>
-<name>6/21 Day27-04 Museum Hôtel Solvay</name>
+<name>6/21 Day27-04 Grand-Place</name>
 <styleUrl>#belgium-point</styleUrl>
-<description><![CDATA[<table><tr><td><b>日期</b></td><td>6/21 星期日</td></tr><tr><td><b>區域</b></td><td>比利時</td></tr><tr><td><b>路線</b></td><td>Bruxelles→Leiden</td></tr><tr><td><b>順序</b></td><td>4</td></tr><tr><td><b>查詢名</b></td><td>Hotel Solvay Brussels</td></tr></table><p><a href="https://www.google.com/maps/search/?api=1&amp;query=Hotel+Solvay+Brussels">Google Maps</a></p>]]></description>
+<description><![CDATA[<table><tr><td><b>日期</b></td><td>6/21 星期日</td></tr><tr><td><b>區域</b></td><td>比利時</td></tr><tr><td><b>路線</b></td><td>Bruxelles→Leiden</td></tr><tr><td><b>順序</b></td><td>4</td></tr><tr><td><b>查詢名</b></td><td>Grand Place Brussels</td></tr></table><p><a href="https://www.google.com/maps/search/?api=1&amp;query=Grand+Place+Brussels">Google Maps</a></p>]]></description>
 <ExtendedData>
 <Data name="day_index"><value>28</value></Data>
 <Data name="date"><value>6/21</value></Data>
@@ -6939,19 +6918,19 @@
 <Data name="segment"><value>比利時</value></Data>
 <Data name="route_title"><value>Bruxelles→Leiden</value></Data>
 <Data name="sequence"><value>4</value></Data>
-<Data name="place"><value>Museum Hôtel Solvay</value></Data>
-<Data name="query"><value>Hotel Solvay Brussels</value></Data>
-<Data name="latitude"><value>50.82637</value></Data>
-<Data name="longitude"><value>4.3654641</value></Data>
-<Data name="google_maps_url"><value>https://www.google.com/maps/search/?api=1&amp;query=Hotel+Solvay+Brussels</value></Data>
-<Data name="source_text"><value>● Victor Horta新藝術建築-UNESCO：索爾維公館Museum Hôtel Solvay、塔希爾公館Hôtel Tassel、</value></Data>
+<Data name="place"><value>Grand-Place</value></Data>
+<Data name="query"><value>Grand Place Brussels</value></Data>
+<Data name="latitude"><value>50.8467139</value></Data>
+<Data name="longitude"><value>4.3525151</value></Data>
+<Data name="google_maps_url"><value>https://www.google.com/maps/search/?api=1&amp;query=Grand+Place+Brussels</value></Data>
+<Data name="source_text"><value>Hubert、布魯塞爾大廣場Grand-Place --Unesco（市政廳、城市博物館）、尿尿小童Manneken</value></Data>
 </ExtendedData>
-<Point><coordinates>4.3654641,50.82637,0</coordinates></Point>
+<Point><coordinates>4.3525151,50.8467139,0</coordinates></Point>
 </Placemark>
 <Placemark>
-<name>6/21 Day27-05 Hôtel Tassel</name>
+<name>6/21 Day27-05 尿尿小童Manneken</name>
 <styleUrl>#belgium-point</styleUrl>
-<description><![CDATA[<table><tr><td><b>日期</b></td><td>6/21 星期日</td></tr><tr><td><b>區域</b></td><td>比利時</td></tr><tr><td><b>路線</b></td><td>Bruxelles→Leiden</td></tr><tr><td><b>順序</b></td><td>5</td></tr><tr><td><b>查詢名</b></td><td>Hotel Tassel Brussels</td></tr></table><p><a href="https://www.google.com/maps/search/?api=1&amp;query=Hotel+Tassel+Brussels">Google Maps</a></p>]]></description>
+<description><![CDATA[<table><tr><td><b>日期</b></td><td>6/21 星期日</td></tr><tr><td><b>區域</b></td><td>比利時</td></tr><tr><td><b>路線</b></td><td>Bruxelles→Leiden</td></tr><tr><td><b>順序</b></td><td>5</td></tr><tr><td><b>查詢名</b></td><td>Manneken Pis Brussels</td></tr></table><p><a href="https://www.google.com/maps/search/?api=1&amp;query=Manneken+Pis+Brussels">Google Maps</a></p>]]></description>
 <ExtendedData>
 <Data name="day_index"><value>28</value></Data>
 <Data name="date"><value>6/21</value></Data>
@@ -6960,19 +6939,19 @@
 <Data name="segment"><value>比利時</value></Data>
 <Data name="route_title"><value>Bruxelles→Leiden</value></Data>
 <Data name="sequence"><value>5</value></Data>
-<Data name="place"><value>Hôtel Tassel</value></Data>
-<Data name="query"><value>Hotel Tassel Brussels</value></Data>
-<Data name="latitude"><value>50.8277831</value></Data>
-<Data name="longitude"><value>4.3619832</value></Data>
-<Data name="google_maps_url"><value>https://www.google.com/maps/search/?api=1&amp;query=Hotel+Tassel+Brussels</value></Data>
-<Data name="source_text"><value>● Victor Horta新藝術建築-UNESCO：索爾維公館Museum Hôtel Solvay、塔希爾公館Hôtel Tassel、</value></Data>
+<Data name="place"><value>尿尿小童Manneken</value></Data>
+<Data name="query"><value>Manneken Pis Brussels</value></Data>
+<Data name="latitude"><value>50.8449861</value></Data>
+<Data name="longitude"><value>4.3499932</value></Data>
+<Data name="google_maps_url"><value>https://www.google.com/maps/search/?api=1&amp;query=Manneken+Pis+Brussels</value></Data>
+<Data name="source_text"><value>Hubert、布魯塞爾大廣場Grand-Place --Unesco（市政廳、城市博物館）、尿尿小童Manneken</value></Data>
 </ExtendedData>
-<Point><coordinates>4.3619832,50.8277831,0</coordinates></Point>
+<Point><coordinates>4.3499932,50.8449861,0</coordinates></Point>
 </Placemark>
 <Placemark>
-<name>6/21 Day27-06 Musée Victor Horta</name>
+<name>6/21 Day27-06 Cathédrale Saints-Michel-et-Gudule</name>
 <styleUrl>#belgium-point</styleUrl>
-<description><![CDATA[<table><tr><td><b>日期</b></td><td>6/21 星期日</td></tr><tr><td><b>區域</b></td><td>比利時</td></tr><tr><td><b>路線</b></td><td>Bruxelles→Leiden</td></tr><tr><td><b>順序</b></td><td>6</td></tr><tr><td><b>查詢名</b></td><td>Horta Museum Brussels</td></tr></table><p><a href="https://www.google.com/maps/search/?api=1&amp;query=Horta+Museum+Brussels">Google Maps</a></p>]]></description>
+<description><![CDATA[<table><tr><td><b>日期</b></td><td>6/21 星期日</td></tr><tr><td><b>區域</b></td><td>比利時</td></tr><tr><td><b>路線</b></td><td>Bruxelles→Leiden</td></tr><tr><td><b>順序</b></td><td>6</td></tr><tr><td><b>查詢名</b></td><td>St Michael and St Gudula Cathedral Brussels</td></tr></table><p><a href="https://www.google.com/maps/search/?api=1&amp;query=St+Michael+and+St+Gudula+Cathedral+Brussels">Google Maps</a></p>]]></description>
 <ExtendedData>
 <Data name="day_index"><value>28</value></Data>
 <Data name="date"><value>6/21</value></Data>
@@ -6981,19 +6960,19 @@
 <Data name="segment"><value>比利時</value></Data>
 <Data name="route_title"><value>Bruxelles→Leiden</value></Data>
 <Data name="sequence"><value>6</value></Data>
-<Data name="place"><value>Musée Victor Horta</value></Data>
-<Data name="query"><value>Horta Museum Brussels</value></Data>
-<Data name="latitude"><value>50.8240988</value></Data>
-<Data name="longitude"><value>4.3553798</value></Data>
-<Data name="google_maps_url"><value>https://www.google.com/maps/search/?api=1&amp;query=Horta+Museum+Brussels</value></Data>
-<Data name="source_text"><value>奧塔博物館Musée Victor Horta</value></Data>
+<Data name="place"><value>Cathédrale Saints-Michel-et-Gudule</value></Data>
+<Data name="query"><value>St Michael and St Gudula Cathedral Brussels</value></Data>
+<Data name="latitude"><value>50.8478433</value></Data>
+<Data name="longitude"><value>4.3600607</value></Data>
+<Data name="google_maps_url"><value>https://www.google.com/maps/search/?api=1&amp;query=St+Michael+and+St+Gudula+Cathedral+Brussels</value></Data>
+<Data name="source_text"><value>Pis、聖彌額爾聖古都勒主教座堂Cathédrale Saints-Michel-et-Gudule、國會柱、</value></Data>
 </ExtendedData>
-<Point><coordinates>4.3553798,50.8240988,0</coordinates></Point>
+<Point><coordinates>4.3600607,50.8478433,0</coordinates></Point>
 </Placemark>
 <Placemark>
-<name>6/21 Day27-07 Leiden萊登</name>
+<name>6/21 Day27-07 國會柱</name>
 <styleUrl>#belgium-point</styleUrl>
-<description><![CDATA[<table><tr><td><b>日期</b></td><td>6/21 星期日</td></tr><tr><td><b>區域</b></td><td>比利時</td></tr><tr><td><b>路線</b></td><td>Bruxelles→Leiden</td></tr><tr><td><b>順序</b></td><td>7</td></tr><tr><td><b>查詢名</b></td><td>Leiden Netherlands</td></tr></table><p><a href="https://www.google.com/maps/search/?api=1&amp;query=Leiden+Netherlands">Google Maps</a></p>]]></description>
+<description><![CDATA[<table><tr><td><b>日期</b></td><td>6/21 星期日</td></tr><tr><td><b>區域</b></td><td>比利時</td></tr><tr><td><b>路線</b></td><td>Bruxelles→Leiden</td></tr><tr><td><b>順序</b></td><td>7</td></tr><tr><td><b>查詢名</b></td><td>Congress Column Brussels</td></tr></table><p><a href="https://www.google.com/maps/search/?api=1&amp;query=Congress+Column+Brussels">Google Maps</a></p>]]></description>
 <ExtendedData>
 <Data name="day_index"><value>28</value></Data>
 <Data name="date"><value>6/21</value></Data>
@@ -7002,19 +6981,19 @@
 <Data name="segment"><value>比利時</value></Data>
 <Data name="route_title"><value>Bruxelles→Leiden</value></Data>
 <Data name="sequence"><value>7</value></Data>
-<Data name="place"><value>Leiden萊登</value></Data>
-<Data name="query"><value>Leiden Netherlands</value></Data>
-<Data name="latitude"><value>52.1594747</value></Data>
-<Data name="longitude"><value>4.4908843</value></Data>
-<Data name="google_maps_url"><value>https://www.google.com/maps/search/?api=1&amp;query=Leiden+Netherlands</value></Data>
-<Data name="source_text"><value>※ 15：00行191Km 2h10 Leiden萊登：</value></Data>
+<Data name="place"><value>國會柱</value></Data>
+<Data name="query"><value>Congress Column Brussels</value></Data>
+<Data name="latitude"><value>50.8509</value></Data>
+<Data name="longitude"><value>4.3632</value></Data>
+<Data name="google_maps_url"><value>https://www.google.com/maps/search/?api=1&amp;query=Congress+Column+Brussels</value></Data>
+<Data name="source_text"><value>Pis、聖彌額爾聖古都勒主教座堂Cathédrale Saints-Michel-et-Gudule、國會柱、</value></Data>
 </ExtendedData>
-<Point><coordinates>4.4908843,52.1594747,0</coordinates></Point>
+<Point><coordinates>4.3632,50.8509,0</coordinates></Point>
 </Placemark>
 <Placemark>
-<name>6/21 Day27 route - Bruxelles→Leiden</name>
-<styleUrl>#day-28-line</styleUrl>
-<description><![CDATA[6/21 星期日<br>Bruxelles→Leiden<br><a href="https://www.google.com/maps/dir/?api=1&amp;origin=European+Commission+Berlaymont+Brussels&amp;destination=Leiden+Netherlands&amp;travelmode=driving&amp;waypoints=European+Parliament+Brussels|Parc+du+Cinquantenaire+Brussels|Hotel+Solvay+Brussels|Hotel+Tassel+Brussels|Horta+Museum+Brussels">Google Maps route</a>]]></description>
+<name>6/21 Day27-08 Leiden萊登</name>
+<styleUrl>#belgium-point</styleUrl>
+<description><![CDATA[<table><tr><td><b>日期</b></td><td>6/21 星期日</td></tr><tr><td><b>區域</b></td><td>比利時</td></tr><tr><td><b>路線</b></td><td>Bruxelles→Leiden</td></tr><tr><td><b>順序</b></td><td>8</td></tr><tr><td><b>查詢名</b></td><td>Leiden Netherlands</td></tr></table><p><a href="https://www.google.com/maps/search/?api=1&amp;query=Leiden+Netherlands">Google Maps</a></p>]]></description>
 <ExtendedData>
 <Data name="day_index"><value>28</value></Data>
 <Data name="date"><value>6/21</value></Data>
@@ -7022,10 +7001,31 @@
 <Data name="day_label"><value>Day27</value></Data>
 <Data name="segment"><value>比利時</value></Data>
 <Data name="route_title"><value>Bruxelles→Leiden</value></Data>
-<Data name="google_maps_route_url"><value>https://www.google.com/maps/dir/?api=1&amp;origin=European+Commission+Berlaymont+Brussels&amp;destination=Leiden+Netherlands&amp;travelmode=driving&amp;waypoints=European+Parliament+Brussels|Parc+du+Cinquantenaire+Brussels|Hotel+Solvay+Brussels|Hotel+Tassel+Brussels|Horta+Museum+Brussels</value></Data>
+<Data name="sequence"><value>8</value></Data>
+<Data name="place"><value>Leiden萊登</value></Data>
+<Data name="query"><value>Leiden Netherlands</value></Data>
+<Data name="latitude"><value>52.1594747</value></Data>
+<Data name="longitude"><value>4.4908843</value></Data>
+<Data name="google_maps_url"><value>https://www.google.com/maps/search/?api=1&amp;query=Leiden+Netherlands</value></Data>
+<Data name="source_text"><value>※ 12：30行191Km 2h10 Leiden萊登：</value></Data>
+</ExtendedData>
+<Point><coordinates>4.4908843,52.1594747,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>6/21 Day27 route - Bruxelles→Leiden</name>
+<styleUrl>#day-28-line</styleUrl>
+<description><![CDATA[6/21 星期日<br>Bruxelles→Leiden<br><a href="https://www.google.com/maps/dir/?api=1&amp;origin=La+Monnaie+Brussels&amp;destination=Leiden+Netherlands&amp;travelmode=driving&amp;waypoints=Jeanneke+Pis+Brussels|Royal+Gallery+of+Saint+Hubert+Brussels|Grand+Place+Brussels|Manneken+Pis+Brussels|St+Michael+and+St+Gudula+Cathedral+Brussels|Congress+Column+Brussels">Google Maps route</a>]]></description>
+<ExtendedData>
+<Data name="day_index"><value>28</value></Data>
+<Data name="date"><value>6/21</value></Data>
+<Data name="weekday"><value>星期日</value></Data>
+<Data name="day_label"><value>Day27</value></Data>
+<Data name="segment"><value>比利時</value></Data>
+<Data name="route_title"><value>Bruxelles→Leiden</value></Data>
+<Data name="google_maps_route_url"><value>https://www.google.com/maps/dir/?api=1&amp;origin=La+Monnaie+Brussels&amp;destination=Leiden+Netherlands&amp;travelmode=driving&amp;waypoints=Jeanneke+Pis+Brussels|Royal+Gallery+of+Saint+Hubert+Brussels|Grand+Place+Brussels|Manneken+Pis+Brussels|St+Michael+and+St+Gudula+Cathedral+Brussels|Congress+Column+Brussels</value></Data>
 </ExtendedData>
 <LineString><tessellate>1</tessellate><coordinates>
-4.3831577,50.8431372,0 4.3747747,50.8388017,0 4.3934924,50.8410369,0 4.3654641,50.82637,0 4.3619832,50.8277831,0 4.3553798,50.8240988,0 4.4908843,52.1594747,0
+4.3542408,50.8496004,0 4.3541145,50.8485237,0 4.3551287,50.848192,0 4.3525151,50.8467139,0 4.3499932,50.8449861,0 4.3600607,50.8478433,0 4.3632,50.8509,0 4.4908843,52.1594747,0
 </coordinates></LineString>
 </Placemark>
 <Placemark>
@@ -7066,7 +7066,7 @@
 <Data name="latitude"><value>25.079651</value></Data>
 <Data name="longitude"><value>121.234216</value></Data>
 <Data name="google_maps_url"><value>https://www.google.com/maps/search/?api=1&amp;query=Taiwan+Taoyuan+International+Airport</value></Data>
-<Data name="source_text"><value>※ 06：15返抵TPE桃機。搭桃捷+高鐵+台鐵 返家</value></Data>
+<Data name="source_text"><value>※ 時差+6h，06：15返抵TPE桃機。搭桃捷+高鐵+台鐵 返家</value></Data>
 </ExtendedData>
 <Point><coordinates>121.234216,25.079651,0</coordinates></Point>
 </Placemark>
