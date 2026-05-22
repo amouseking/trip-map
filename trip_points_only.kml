@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <kml xmlns="http://www.opengis.net/kml/2.2">
 <Document>
-<name>2026 蘇格蘭丹麥荷比自助遊行程 6.1版 - 景點點位</name>
+<name>2026 蘇格蘭丹麥荷比自助遊行程 7版 - 景點點位</name>
 <Style id="scotland-point"><IconStyle><color>ffED3A7C</color><scale>0.85</scale></IconStyle></Style>
 <Style id="scotland-line"><LineStyle><color>ccED3A7C</color><width>4</width></LineStyle></Style>
 <Style id="denmark-point"><IconStyle><color>ff577804</color><scale>0.85</scale></IconStyle></Style>
@@ -101,7 +101,7 @@
 <Data name="latitude"><value>55.950785</value></Data>
 <Data name="longitude"><value>-3.361453</value></Data>
 <Data name="google_maps_url"><value>https://www.google.com/maps/search/?api=1&amp;query=Edinburgh+Airport</value></Data>
-<Data name="source_text"><value>搭英航BA 1464，21:35飛往愛丁堡EDI，22:50到。 【在機場寄存大行李10P/天】</value></Data>
+<Data name="source_text"><value>搭英航BA 1464，21:35飛往愛丁堡EDI，22:50到。   【在機場Bounce Luggage Storage寄存</value></Data>
 </ExtendedData>
 <Point><coordinates>-3.361453,55.950785,0</coordinates></Point>
 </Placemark>
@@ -122,14 +122,14 @@
 <Data name="latitude"><value>55.951554</value></Data>
 <Data name="longitude"><value>-3.1916356</value></Data>
 <Data name="google_maps_url"><value>https://www.google.com/maps/search/?api=1&amp;query=Waverley+Bridge+Edinburgh</value></Data>
-<Data name="source_text"><value>機場巴士stop A搭100Airlink 6P 在終點站Waverley Bridge下車，走600m投宿民宿。</value></Data>
+<Data name="source_text"><value>機場巴士stop A搭100Airlink 6P 在終點站Waverley Bridge (Stop WA)下車，走600m，</value></Data>
 </ExtendedData>
 <Point><coordinates>-3.1916356,55.951554,0</coordinates></Point>
 </Placemark>
 <Placemark>
-<name>5/26 Day1-01 Holyrood Park</name>
+<name>5/26 Day1-01 St.Marys Metropolitan Cathedral</name>
 <styleUrl>#scotland-point</styleUrl>
-<description><![CDATA[<table><tr><td><b>日期</b></td><td>5/26 星期二</td></tr><tr><td><b>區域</b></td><td>蘇格蘭</td></tr><tr><td><b>路線</b></td><td>愛丁堡EDI</td></tr><tr><td><b>順序</b></td><td>1</td></tr><tr><td><b>查詢名</b></td><td>Holyrood Park Edinburgh</td></tr></table><p><a href="https://www.google.com/maps/search/?api=1&amp;query=Holyrood+Park+Edinburgh">Google Maps</a></p>]]></description>
+<description><![CDATA[<table><tr><td><b>日期</b></td><td>5/26 星期二</td></tr><tr><td><b>區域</b></td><td>蘇格蘭</td></tr><tr><td><b>路線</b></td><td>愛丁堡EDI</td></tr><tr><td><b>順序</b></td><td>1</td></tr><tr><td><b>查詢名</b></td><td>St Mary&#x27;s Metropolitan Cathedral Edinburgh</td></tr></table><p><a href="https://www.google.com/maps/search/?api=1&amp;query=St+Mary%27s+Metropolitan+Cathedral+Edinburgh">Google Maps</a></p>]]></description>
 <ExtendedData>
 <Data name="day_index"><value>2</value></Data>
 <Data name="date"><value>5/26</value></Data>
@@ -138,19 +138,19 @@
 <Data name="segment"><value>蘇格蘭</value></Data>
 <Data name="route_title"><value>愛丁堡EDI</value></Data>
 <Data name="sequence"><value>1</value></Data>
-<Data name="place"><value>Holyrood Park</value></Data>
-<Data name="query"><value>Holyrood Park Edinburgh</value></Data>
-<Data name="latitude"><value>55.9456399</value></Data>
-<Data name="longitude"><value>-3.1638003</value></Data>
-<Data name="google_maps_url"><value>https://www.google.com/maps/search/?api=1&amp;query=Holyrood+Park+Edinburgh</value></Data>
-<Data name="source_text"><value>※ 9：00出門，Holyrood Park，2.9Km亞瑟王座山 251mh</value></Data>
+<Data name="place"><value>St.Marys Metropolitan Cathedral</value></Data>
+<Data name="query"><value>St Mary&#x27;s Metropolitan Cathedral Edinburgh</value></Data>
+<Data name="latitude"><value>55.9560194</value></Data>
+<Data name="longitude"><value>-3.1878977</value></Data>
+<Data name="google_maps_url"><value>https://www.google.com/maps/search/?api=1&amp;query=St+Mary%27s+Metropolitan+Cathedral+Edinburgh</value></Data>
+<Data name="source_text"><value>※ 10：00出門，先往北走1.1Km到St.Marys Metropolitan Cathedral，走750m 上Calton</value></Data>
 </ExtendedData>
-<Point><coordinates>-3.1638003,55.9456399,0</coordinates></Point>
+<Point><coordinates>-3.1878977,55.9560194,0</coordinates></Point>
 </Placemark>
 <Placemark>
-<name>5/26 Day1-02 亞瑟王座山</name>
+<name>5/26 Day1-02 Holyrood Palace聖十字宮</name>
 <styleUrl>#scotland-point</styleUrl>
-<description><![CDATA[<table><tr><td><b>日期</b></td><td>5/26 星期二</td></tr><tr><td><b>區域</b></td><td>蘇格蘭</td></tr><tr><td><b>路線</b></td><td>愛丁堡EDI</td></tr><tr><td><b>順序</b></td><td>2</td></tr><tr><td><b>查詢名</b></td><td>Arthur&#x27;s Seat Edinburgh</td></tr></table><p><a href="https://www.google.com/maps/search/?api=1&amp;query=Arthur%27s+Seat+Edinburgh">Google Maps</a></p>]]></description>
+<description><![CDATA[<table><tr><td><b>日期</b></td><td>5/26 星期二</td></tr><tr><td><b>區域</b></td><td>蘇格蘭</td></tr><tr><td><b>路線</b></td><td>愛丁堡EDI</td></tr><tr><td><b>順序</b></td><td>2</td></tr><tr><td><b>查詢名</b></td><td>Palace of Holyroodhouse Edinburgh</td></tr></table><p><a href="https://www.google.com/maps/search/?api=1&amp;query=Palace+of+Holyroodhouse+Edinburgh">Google Maps</a></p>]]></description>
 <ExtendedData>
 <Data name="day_index"><value>2</value></Data>
 <Data name="date"><value>5/26</value></Data>
@@ -159,19 +159,19 @@
 <Data name="segment"><value>蘇格蘭</value></Data>
 <Data name="route_title"><value>愛丁堡EDI</value></Data>
 <Data name="sequence"><value>2</value></Data>
-<Data name="place"><value>亞瑟王座山</value></Data>
-<Data name="query"><value>Arthur&#x27;s Seat Edinburgh</value></Data>
-<Data name="latitude"><value>55.9440693</value></Data>
-<Data name="longitude"><value>-3.161603</value></Data>
-<Data name="google_maps_url"><value>https://www.google.com/maps/search/?api=1&amp;query=Arthur%27s+Seat+Edinburgh</value></Data>
-<Data name="source_text"><value>※ 9：00出門，Holyrood Park，2.9Km亞瑟王座山 251mh</value></Data>
+<Data name="place"><value>Holyrood Palace聖十字宮</value></Data>
+<Data name="query"><value>Palace of Holyroodhouse Edinburgh</value></Data>
+<Data name="latitude"><value>55.9526948</value></Data>
+<Data name="longitude"><value>-3.171613</value></Data>
+<Data name="google_maps_url"><value>https://www.google.com/maps/search/?api=1&amp;query=Palace+of+Holyroodhouse+Edinburgh</value></Data>
+<Data name="source_text"><value>Hill俯瞰全城，走1Km 12：00參觀Holyrood Palace聖十字宮，(9：30~16：30)，14：00途經國會，</value></Data>
 </ExtendedData>
-<Point><coordinates>-3.161603,55.9440693,0</coordinates></Point>
+<Point><coordinates>-3.171613,55.9526948,0</coordinates></Point>
 </Placemark>
 <Placemark>
-<name>5/26 Day1-03 Holyrood Palace聖十字宮</name>
+<name>5/26 Day1-03 國會</name>
 <styleUrl>#scotland-point</styleUrl>
-<description><![CDATA[<table><tr><td><b>日期</b></td><td>5/26 星期二</td></tr><tr><td><b>區域</b></td><td>蘇格蘭</td></tr><tr><td><b>路線</b></td><td>愛丁堡EDI</td></tr><tr><td><b>順序</b></td><td>3</td></tr><tr><td><b>查詢名</b></td><td>Palace of Holyroodhouse Edinburgh</td></tr></table><p><a href="https://www.google.com/maps/search/?api=1&amp;query=Palace+of+Holyroodhouse+Edinburgh">Google Maps</a></p>]]></description>
+<description><![CDATA[<table><tr><td><b>日期</b></td><td>5/26 星期二</td></tr><tr><td><b>區域</b></td><td>蘇格蘭</td></tr><tr><td><b>路線</b></td><td>愛丁堡EDI</td></tr><tr><td><b>順序</b></td><td>3</td></tr><tr><td><b>查詢名</b></td><td>Scottish Parliament Edinburgh</td></tr></table><p><a href="https://www.google.com/maps/search/?api=1&amp;query=Scottish+Parliament+Edinburgh">Google Maps</a></p>]]></description>
 <ExtendedData>
 <Data name="day_index"><value>2</value></Data>
 <Data name="date"><value>5/26</value></Data>
@@ -180,19 +180,19 @@
 <Data name="segment"><value>蘇格蘭</value></Data>
 <Data name="route_title"><value>愛丁堡EDI</value></Data>
 <Data name="sequence"><value>3</value></Data>
-<Data name="place"><value>Holyrood Palace聖十字宮</value></Data>
-<Data name="query"><value>Palace of Holyroodhouse Edinburgh</value></Data>
-<Data name="latitude"><value>55.9526948</value></Data>
-<Data name="longitude"><value>-3.171613</value></Data>
-<Data name="google_maps_url"><value>https://www.google.com/maps/search/?api=1&amp;query=Palace+of+Holyroodhouse+Edinburgh</value></Data>
-<Data name="source_text"><value>※ 11：00 Holyrood Palace聖十字宮，(5/01購票享折扣22P，9：30~16：30)</value></Data>
+<Data name="place"><value>國會</value></Data>
+<Data name="query"><value>Scottish Parliament Edinburgh</value></Data>
+<Data name="latitude"><value>55.9524685</value></Data>
+<Data name="longitude"><value>-3.1756629</value></Data>
+<Data name="google_maps_url"><value>https://www.google.com/maps/search/?api=1&amp;query=Scottish+Parliament+Edinburgh</value></Data>
+<Data name="source_text"><value>Hill俯瞰全城，走1Km 12：00參觀Holyrood Palace聖十字宮，(9：30~16：30)，14：00途經國會，</value></Data>
 </ExtendedData>
-<Point><coordinates>-3.171613,55.9526948,0</coordinates></Point>
+<Point><coordinates>-3.1756629,55.9524685,0</coordinates></Point>
 </Placemark>
 <Placemark>
-<name>5/26 Day1-04 國會</name>
+<name>5/26 Day1-04 Canongate Kirk</name>
 <styleUrl>#scotland-point</styleUrl>
-<description><![CDATA[<table><tr><td><b>日期</b></td><td>5/26 星期二</td></tr><tr><td><b>區域</b></td><td>蘇格蘭</td></tr><tr><td><b>路線</b></td><td>愛丁堡EDI</td></tr><tr><td><b>順序</b></td><td>4</td></tr><tr><td><b>查詢名</b></td><td>Scottish Parliament Edinburgh</td></tr></table><p><a href="https://www.google.com/maps/search/?api=1&amp;query=Scottish+Parliament+Edinburgh">Google Maps</a></p>]]></description>
+<description><![CDATA[<table><tr><td><b>日期</b></td><td>5/26 星期二</td></tr><tr><td><b>區域</b></td><td>蘇格蘭</td></tr><tr><td><b>路線</b></td><td>愛丁堡EDI</td></tr><tr><td><b>順序</b></td><td>4</td></tr><tr><td><b>查詢名</b></td><td>Canongate Kirk Edinburgh</td></tr></table><p><a href="https://www.google.com/maps/search/?api=1&amp;query=Canongate+Kirk+Edinburgh">Google Maps</a></p>]]></description>
 <ExtendedData>
 <Data name="day_index"><value>2</value></Data>
 <Data name="date"><value>5/26</value></Data>
@@ -201,19 +201,19 @@
 <Data name="segment"><value>蘇格蘭</value></Data>
 <Data name="route_title"><value>愛丁堡EDI</value></Data>
 <Data name="sequence"><value>4</value></Data>
-<Data name="place"><value>國會</value></Data>
-<Data name="query"><value>Scottish Parliament Edinburgh</value></Data>
-<Data name="latitude"><value>55.9524685</value></Data>
-<Data name="longitude"><value>-3.1756629</value></Data>
-<Data name="google_maps_url"><value>https://www.google.com/maps/search/?api=1&amp;query=Scottish+Parliament+Edinburgh</value></Data>
-<Data name="source_text"><value>※ 12：30國會，Canongate Kirk、愛丁堡博物館、愛丁堡大學，</value></Data>
+<Data name="place"><value>Canongate Kirk</value></Data>
+<Data name="query"><value>Canongate Kirk Edinburgh</value></Data>
+<Data name="latitude"><value>55.9518201</value></Data>
+<Data name="longitude"><value>-3.1796423</value></Data>
+<Data name="google_maps_url"><value>https://www.google.com/maps/search/?api=1&amp;query=Canongate+Kirk+Edinburgh</value></Data>
+<Data name="source_text"><value>午餐外購：Oink Hog Roast三明治，Canongate Kirk、愛丁堡博物館、</value></Data>
 </ExtendedData>
-<Point><coordinates>-3.1756629,55.9524685,0</coordinates></Point>
+<Point><coordinates>-3.1796423,55.9518201,0</coordinates></Point>
 </Placemark>
 <Placemark>
-<name>5/26 Day1-05 Canongate Kirk</name>
+<name>5/26 Day1-05 愛丁堡博物館</name>
 <styleUrl>#scotland-point</styleUrl>
-<description><![CDATA[<table><tr><td><b>日期</b></td><td>5/26 星期二</td></tr><tr><td><b>區域</b></td><td>蘇格蘭</td></tr><tr><td><b>路線</b></td><td>愛丁堡EDI</td></tr><tr><td><b>順序</b></td><td>5</td></tr><tr><td><b>查詢名</b></td><td>Canongate Kirk Edinburgh</td></tr></table><p><a href="https://www.google.com/maps/search/?api=1&amp;query=Canongate+Kirk+Edinburgh">Google Maps</a></p>]]></description>
+<description><![CDATA[<table><tr><td><b>日期</b></td><td>5/26 星期二</td></tr><tr><td><b>區域</b></td><td>蘇格蘭</td></tr><tr><td><b>路線</b></td><td>愛丁堡EDI</td></tr><tr><td><b>順序</b></td><td>5</td></tr><tr><td><b>查詢名</b></td><td>Museum of Edinburgh</td></tr></table><p><a href="https://www.google.com/maps/search/?api=1&amp;query=Museum+of+Edinburgh">Google Maps</a></p>]]></description>
 <ExtendedData>
 <Data name="day_index"><value>2</value></Data>
 <Data name="date"><value>5/26</value></Data>
@@ -222,19 +222,19 @@
 <Data name="segment"><value>蘇格蘭</value></Data>
 <Data name="route_title"><value>愛丁堡EDI</value></Data>
 <Data name="sequence"><value>5</value></Data>
-<Data name="place"><value>Canongate Kirk</value></Data>
-<Data name="query"><value>Canongate Kirk Edinburgh</value></Data>
-<Data name="latitude"><value>55.9518201</value></Data>
-<Data name="longitude"><value>-3.1796423</value></Data>
-<Data name="google_maps_url"><value>https://www.google.com/maps/search/?api=1&amp;query=Canongate+Kirk+Edinburgh</value></Data>
-<Data name="source_text"><value>※ 12：30國會，Canongate Kirk、愛丁堡博物館、愛丁堡大學，</value></Data>
+<Data name="place"><value>愛丁堡博物館</value></Data>
+<Data name="query"><value>Museum of Edinburgh</value></Data>
+<Data name="latitude"><value>55.9512103</value></Data>
+<Data name="longitude"><value>-3.1795004</value></Data>
+<Data name="google_maps_url"><value>https://www.google.com/maps/search/?api=1&amp;query=Museum+of+Edinburgh</value></Data>
+<Data name="source_text"><value>午餐外購：Oink Hog Roast三明治，Canongate Kirk、愛丁堡博物館、</value></Data>
 </ExtendedData>
-<Point><coordinates>-3.1796423,55.9518201,0</coordinates></Point>
+<Point><coordinates>-3.1795004,55.9512103,0</coordinates></Point>
 </Placemark>
 <Placemark>
-<name>5/26 Day1-06 愛丁堡博物館</name>
+<name>5/26 Day1-06 愛丁堡大學</name>
 <styleUrl>#scotland-point</styleUrl>
-<description><![CDATA[<table><tr><td><b>日期</b></td><td>5/26 星期二</td></tr><tr><td><b>區域</b></td><td>蘇格蘭</td></tr><tr><td><b>路線</b></td><td>愛丁堡EDI</td></tr><tr><td><b>順序</b></td><td>6</td></tr><tr><td><b>查詢名</b></td><td>Museum of Edinburgh</td></tr></table><p><a href="https://www.google.com/maps/search/?api=1&amp;query=Museum+of+Edinburgh">Google Maps</a></p>]]></description>
+<description><![CDATA[<table><tr><td><b>日期</b></td><td>5/26 星期二</td></tr><tr><td><b>區域</b></td><td>蘇格蘭</td></tr><tr><td><b>路線</b></td><td>愛丁堡EDI</td></tr><tr><td><b>順序</b></td><td>6</td></tr><tr><td><b>查詢名</b></td><td>University of Edinburgh</td></tr></table><p><a href="https://www.google.com/maps/search/?api=1&amp;query=University+of+Edinburgh">Google Maps</a></p>]]></description>
 <ExtendedData>
 <Data name="day_index"><value>2</value></Data>
 <Data name="date"><value>5/26</value></Data>
@@ -243,19 +243,19 @@
 <Data name="segment"><value>蘇格蘭</value></Data>
 <Data name="route_title"><value>愛丁堡EDI</value></Data>
 <Data name="sequence"><value>6</value></Data>
-<Data name="place"><value>愛丁堡博物館</value></Data>
-<Data name="query"><value>Museum of Edinburgh</value></Data>
-<Data name="latitude"><value>55.9512103</value></Data>
-<Data name="longitude"><value>-3.1795004</value></Data>
-<Data name="google_maps_url"><value>https://www.google.com/maps/search/?api=1&amp;query=Museum+of+Edinburgh</value></Data>
-<Data name="source_text"><value>※ 12：30國會，Canongate Kirk、愛丁堡博物館、愛丁堡大學，</value></Data>
+<Data name="place"><value>愛丁堡大學</value></Data>
+<Data name="query"><value>University of Edinburgh</value></Data>
+<Data name="latitude"><value>55.9440765</value></Data>
+<Data name="longitude"><value>-3.1883736</value></Data>
+<Data name="google_maps_url"><value>https://www.google.com/maps/search/?api=1&amp;query=University+of+Edinburgh</value></Data>
+<Data name="source_text"><value>愛丁堡大學，往西北到John Knox House、City Art Center、Waverley Market、</value></Data>
 </ExtendedData>
-<Point><coordinates>-3.1795004,55.9512103,0</coordinates></Point>
+<Point><coordinates>-3.1883736,55.9440765,0</coordinates></Point>
 </Placemark>
 <Placemark>
-<name>5/26 Day1-07 愛丁堡大學</name>
+<name>5/26 Day1-07 John Knox House</name>
 <styleUrl>#scotland-point</styleUrl>
-<description><![CDATA[<table><tr><td><b>日期</b></td><td>5/26 星期二</td></tr><tr><td><b>區域</b></td><td>蘇格蘭</td></tr><tr><td><b>路線</b></td><td>愛丁堡EDI</td></tr><tr><td><b>順序</b></td><td>7</td></tr><tr><td><b>查詢名</b></td><td>University of Edinburgh</td></tr></table><p><a href="https://www.google.com/maps/search/?api=1&amp;query=University+of+Edinburgh">Google Maps</a></p>]]></description>
+<description><![CDATA[<table><tr><td><b>日期</b></td><td>5/26 星期二</td></tr><tr><td><b>區域</b></td><td>蘇格蘭</td></tr><tr><td><b>路線</b></td><td>愛丁堡EDI</td></tr><tr><td><b>順序</b></td><td>7</td></tr><tr><td><b>查詢名</b></td><td>John Knox House Edinburgh</td></tr></table><p><a href="https://www.google.com/maps/search/?api=1&amp;query=John+Knox+House+Edinburgh">Google Maps</a></p>]]></description>
 <ExtendedData>
 <Data name="day_index"><value>2</value></Data>
 <Data name="date"><value>5/26</value></Data>
@@ -264,19 +264,19 @@
 <Data name="segment"><value>蘇格蘭</value></Data>
 <Data name="route_title"><value>愛丁堡EDI</value></Data>
 <Data name="sequence"><value>7</value></Data>
-<Data name="place"><value>愛丁堡大學</value></Data>
-<Data name="query"><value>University of Edinburgh</value></Data>
-<Data name="latitude"><value>55.9440765</value></Data>
-<Data name="longitude"><value>-3.1883736</value></Data>
-<Data name="google_maps_url"><value>https://www.google.com/maps/search/?api=1&amp;query=University+of+Edinburgh</value></Data>
-<Data name="source_text"><value>※ 12：30國會，Canongate Kirk、愛丁堡博物館、愛丁堡大學，</value></Data>
+<Data name="place"><value>John Knox House</value></Data>
+<Data name="query"><value>John Knox House Edinburgh</value></Data>
+<Data name="latitude"><value>55.9506494</value></Data>
+<Data name="longitude"><value>-3.1850976</value></Data>
+<Data name="google_maps_url"><value>https://www.google.com/maps/search/?api=1&amp;query=John+Knox+House+Edinburgh</value></Data>
+<Data name="source_text"><value>愛丁堡大學，往西北到John Knox House、City Art Center、Waverley Market、</value></Data>
 </ExtendedData>
-<Point><coordinates>-3.1883736,55.9440765,0</coordinates></Point>
+<Point><coordinates>-3.1850976,55.9506494,0</coordinates></Point>
 </Placemark>
 <Placemark>
-<name>5/26 Day1-08 Calton Hill</name>
+<name>5/26 Day1-08 Waverley Market</name>
 <styleUrl>#scotland-point</styleUrl>
-<description><![CDATA[<table><tr><td><b>日期</b></td><td>5/26 星期二</td></tr><tr><td><b>區域</b></td><td>蘇格蘭</td></tr><tr><td><b>路線</b></td><td>愛丁堡EDI</td></tr><tr><td><b>順序</b></td><td>8</td></tr><tr><td><b>查詢名</b></td><td>Calton Hill Edinburgh</td></tr></table><p><a href="https://www.google.com/maps/search/?api=1&amp;query=Calton+Hill+Edinburgh">Google Maps</a></p>]]></description>
+<description><![CDATA[<table><tr><td><b>日期</b></td><td>5/26 星期二</td></tr><tr><td><b>區域</b></td><td>蘇格蘭</td></tr><tr><td><b>路線</b></td><td>愛丁堡EDI</td></tr><tr><td><b>順序</b></td><td>8</td></tr><tr><td><b>查詢名</b></td><td>Waverley Market Edinburgh</td></tr></table><p><a href="https://www.google.com/maps/search/?api=1&amp;query=Waverley+Market+Edinburgh">Google Maps</a></p>]]></description>
 <ExtendedData>
 <Data name="day_index"><value>2</value></Data>
 <Data name="date"><value>5/26</value></Data>
@@ -285,19 +285,19 @@
 <Data name="segment"><value>蘇格蘭</value></Data>
 <Data name="route_title"><value>愛丁堡EDI</value></Data>
 <Data name="sequence"><value>8</value></Data>
-<Data name="place"><value>Calton Hill</value></Data>
-<Data name="query"><value>Calton Hill Edinburgh</value></Data>
-<Data name="latitude"><value>55.9553527</value></Data>
-<Data name="longitude"><value>-3.1823966</value></Data>
-<Data name="google_maps_url"><value>https://www.google.com/maps/search/?api=1&amp;query=Calton+Hill+Edinburgh</value></Data>
-<Data name="source_text"><value>※ Calton Hill、St.Marys Metropolitan Cathedral、Waverley Market、John Knox House、</value></Data>
+<Data name="place"><value>Waverley Market</value></Data>
+<Data name="query"><value>Waverley Market Edinburgh</value></Data>
+<Data name="latitude"><value>55.9526216</value></Data>
+<Data name="longitude"><value>-3.1904185</value></Data>
+<Data name="google_maps_url"><value>https://www.google.com/maps/search/?api=1&amp;query=Waverley+Market+Edinburgh</value></Data>
+<Data name="source_text"><value>愛丁堡大學，往西北到John Knox House、City Art Center、Waverley Market、</value></Data>
 </ExtendedData>
-<Point><coordinates>-3.1823966,55.9553527,0</coordinates></Point>
+<Point><coordinates>-3.1904185,55.9526216,0</coordinates></Point>
 </Placemark>
 <Placemark>
-<name>5/26 Day1-09 St.Marys Metropolitan Cathedral</name>
+<name>5/26 Day1-09 Waverley Bridge</name>
 <styleUrl>#scotland-point</styleUrl>
-<description><![CDATA[<table><tr><td><b>日期</b></td><td>5/26 星期二</td></tr><tr><td><b>區域</b></td><td>蘇格蘭</td></tr><tr><td><b>路線</b></td><td>愛丁堡EDI</td></tr><tr><td><b>順序</b></td><td>9</td></tr><tr><td><b>查詢名</b></td><td>St Mary&#x27;s Metropolitan Cathedral Edinburgh</td></tr></table><p><a href="https://www.google.com/maps/search/?api=1&amp;query=St+Mary%27s+Metropolitan+Cathedral+Edinburgh">Google Maps</a></p>]]></description>
+<description><![CDATA[<table><tr><td><b>日期</b></td><td>5/26 星期二</td></tr><tr><td><b>區域</b></td><td>蘇格蘭</td></tr><tr><td><b>路線</b></td><td>愛丁堡EDI</td></tr><tr><td><b>順序</b></td><td>9</td></tr><tr><td><b>查詢名</b></td><td>Waverley Bridge Edinburgh</td></tr></table><p><a href="https://www.google.com/maps/search/?api=1&amp;query=Waverley+Bridge+Edinburgh">Google Maps</a></p>]]></description>
 <ExtendedData>
 <Data name="day_index"><value>2</value></Data>
 <Data name="date"><value>5/26</value></Data>
@@ -306,69 +306,6 @@
 <Data name="segment"><value>蘇格蘭</value></Data>
 <Data name="route_title"><value>愛丁堡EDI</value></Data>
 <Data name="sequence"><value>9</value></Data>
-<Data name="place"><value>St.Marys Metropolitan Cathedral</value></Data>
-<Data name="query"><value>St Mary&#x27;s Metropolitan Cathedral Edinburgh</value></Data>
-<Data name="latitude"><value>55.9560194</value></Data>
-<Data name="longitude"><value>-3.1878977</value></Data>
-<Data name="google_maps_url"><value>https://www.google.com/maps/search/?api=1&amp;query=St+Mary%27s+Metropolitan+Cathedral+Edinburgh</value></Data>
-<Data name="source_text"><value>※ Calton Hill、St.Marys Metropolitan Cathedral、Waverley Market、John Knox House、</value></Data>
-</ExtendedData>
-<Point><coordinates>-3.1878977,55.9560194,0</coordinates></Point>
-</Placemark>
-<Placemark>
-<name>5/26 Day1-10 Waverley Market</name>
-<styleUrl>#scotland-point</styleUrl>
-<description><![CDATA[<table><tr><td><b>日期</b></td><td>5/26 星期二</td></tr><tr><td><b>區域</b></td><td>蘇格蘭</td></tr><tr><td><b>路線</b></td><td>愛丁堡EDI</td></tr><tr><td><b>順序</b></td><td>10</td></tr><tr><td><b>查詢名</b></td><td>Waverley Market Edinburgh</td></tr></table><p><a href="https://www.google.com/maps/search/?api=1&amp;query=Waverley+Market+Edinburgh">Google Maps</a></p>]]></description>
-<ExtendedData>
-<Data name="day_index"><value>2</value></Data>
-<Data name="date"><value>5/26</value></Data>
-<Data name="weekday"><value>星期二</value></Data>
-<Data name="day_label"><value>Day1</value></Data>
-<Data name="segment"><value>蘇格蘭</value></Data>
-<Data name="route_title"><value>愛丁堡EDI</value></Data>
-<Data name="sequence"><value>10</value></Data>
-<Data name="place"><value>Waverley Market</value></Data>
-<Data name="query"><value>Waverley Market Edinburgh</value></Data>
-<Data name="latitude"><value>55.9526216</value></Data>
-<Data name="longitude"><value>-3.1904185</value></Data>
-<Data name="google_maps_url"><value>https://www.google.com/maps/search/?api=1&amp;query=Waverley+Market+Edinburgh</value></Data>
-<Data name="source_text"><value>※ Calton Hill、St.Marys Metropolitan Cathedral、Waverley Market、John Knox House、</value></Data>
-</ExtendedData>
-<Point><coordinates>-3.1904185,55.9526216,0</coordinates></Point>
-</Placemark>
-<Placemark>
-<name>5/26 Day1-11 John Knox House</name>
-<styleUrl>#scotland-point</styleUrl>
-<description><![CDATA[<table><tr><td><b>日期</b></td><td>5/26 星期二</td></tr><tr><td><b>區域</b></td><td>蘇格蘭</td></tr><tr><td><b>路線</b></td><td>愛丁堡EDI</td></tr><tr><td><b>順序</b></td><td>11</td></tr><tr><td><b>查詢名</b></td><td>John Knox House Edinburgh</td></tr></table><p><a href="https://www.google.com/maps/search/?api=1&amp;query=John+Knox+House+Edinburgh">Google Maps</a></p>]]></description>
-<ExtendedData>
-<Data name="day_index"><value>2</value></Data>
-<Data name="date"><value>5/26</value></Data>
-<Data name="weekday"><value>星期二</value></Data>
-<Data name="day_label"><value>Day1</value></Data>
-<Data name="segment"><value>蘇格蘭</value></Data>
-<Data name="route_title"><value>愛丁堡EDI</value></Data>
-<Data name="sequence"><value>11</value></Data>
-<Data name="place"><value>John Knox House</value></Data>
-<Data name="query"><value>John Knox House Edinburgh</value></Data>
-<Data name="latitude"><value>55.9506494</value></Data>
-<Data name="longitude"><value>-3.1850976</value></Data>
-<Data name="google_maps_url"><value>https://www.google.com/maps/search/?api=1&amp;query=John+Knox+House+Edinburgh</value></Data>
-<Data name="source_text"><value>※ Calton Hill、St.Marys Metropolitan Cathedral、Waverley Market、John Knox House、</value></Data>
-</ExtendedData>
-<Point><coordinates>-3.1850976,55.9506494,0</coordinates></Point>
-</Placemark>
-<Placemark>
-<name>5/26 Day1-12 Waverley Bridge</name>
-<styleUrl>#scotland-point</styleUrl>
-<description><![CDATA[<table><tr><td><b>日期</b></td><td>5/26 星期二</td></tr><tr><td><b>區域</b></td><td>蘇格蘭</td></tr><tr><td><b>路線</b></td><td>愛丁堡EDI</td></tr><tr><td><b>順序</b></td><td>12</td></tr><tr><td><b>查詢名</b></td><td>Waverley Bridge Edinburgh</td></tr></table><p><a href="https://www.google.com/maps/search/?api=1&amp;query=Waverley+Bridge+Edinburgh">Google Maps</a></p>]]></description>
-<ExtendedData>
-<Data name="day_index"><value>2</value></Data>
-<Data name="date"><value>5/26</value></Data>
-<Data name="weekday"><value>星期二</value></Data>
-<Data name="day_label"><value>Day1</value></Data>
-<Data name="segment"><value>蘇格蘭</value></Data>
-<Data name="route_title"><value>愛丁堡EDI</value></Data>
-<Data name="sequence"><value>12</value></Data>
 <Data name="place"><value>Waverley Bridge</value></Data>
 <Data name="query"><value>Waverley Bridge Edinburgh</value></Data>
 <Data name="latitude"><value>55.951554</value></Data>
@@ -379,9 +316,9 @@
 <Point><coordinates>-3.1916356,55.951554,0</coordinates></Point>
 </Placemark>
 <Placemark>
-<name>5/26 Day1-13 EDI機場</name>
+<name>5/26 Day1-10 EDI機場</name>
 <styleUrl>#scotland-point</styleUrl>
-<description><![CDATA[<table><tr><td><b>日期</b></td><td>5/26 星期二</td></tr><tr><td><b>區域</b></td><td>蘇格蘭</td></tr><tr><td><b>路線</b></td><td>愛丁堡EDI</td></tr><tr><td><b>順序</b></td><td>13</td></tr><tr><td><b>查詢名</b></td><td>Edinburgh Airport</td></tr></table><p><a href="https://www.google.com/maps/search/?api=1&amp;query=Edinburgh+Airport">Google Maps</a></p>]]></description>
+<description><![CDATA[<table><tr><td><b>日期</b></td><td>5/26 星期二</td></tr><tr><td><b>區域</b></td><td>蘇格蘭</td></tr><tr><td><b>路線</b></td><td>愛丁堡EDI</td></tr><tr><td><b>順序</b></td><td>10</td></tr><tr><td><b>查詢名</b></td><td>Edinburgh Airport</td></tr></table><p><a href="https://www.google.com/maps/search/?api=1&amp;query=Edinburgh+Airport">Google Maps</a></p>]]></description>
 <ExtendedData>
 <Data name="day_index"><value>2</value></Data>
 <Data name="date"><value>5/26</value></Data>
@@ -389,7 +326,7 @@
 <Data name="day_label"><value>Day1</value></Data>
 <Data name="segment"><value>蘇格蘭</value></Data>
 <Data name="route_title"><value>愛丁堡EDI</value></Data>
-<Data name="sequence"><value>13</value></Data>
+<Data name="sequence"><value>10</value></Data>
 <Data name="place"><value>EDI機場</value></Data>
 <Data name="query"><value>Edinburgh Airport</value></Data>
 <Data name="latitude"><value>55.950785</value></Data>
@@ -605,7 +542,7 @@
 <Data name="latitude"><value>55.8685825</value></Data>
 <Data name="longitude"><value>-4.2906278</value></Data>
 <Data name="google_maps_url"><value>https://www.google.com/maps/search/?api=1&amp;query=Kelvingrove+Art+Gallery+and+Museum+Glasgow</value></Data>
-<Data name="source_text"><value>※ 12：00 Kelvingrove Art Gallery and Museum、Kelvin Hall博物館、河濱運輸</value></Data>
+<Data name="source_text"><value>※ 12：00 Kelvingrove Art Gallery and Museum、Kelvin Hall博物館、河濱運輸博物館、</value></Data>
 </ExtendedData>
 <Point><coordinates>-4.2906278,55.8685825,0</coordinates></Point>
 </Placemark>
@@ -626,12 +563,12 @@
 <Data name="latitude"><value>55.8685554</value></Data>
 <Data name="longitude"><value>-4.2942503</value></Data>
 <Data name="google_maps_url"><value>https://www.google.com/maps/search/?api=1&amp;query=Kelvin+Hall+Glasgow</value></Data>
-<Data name="source_text"><value>※ 12：00 Kelvingrove Art Gallery and Museum、Kelvin Hall博物館、河濱運輸</value></Data>
+<Data name="source_text"><value>※ 12：00 Kelvingrove Art Gallery and Museum、Kelvin Hall博物館、河濱運輸博物館、</value></Data>
 </ExtendedData>
 <Point><coordinates>-4.2942503,55.8685554,0</coordinates></Point>
 </Placemark>
 <Placemark>
-<name>5/28 Day3-07 河濱運輸</name>
+<name>5/28 Day3-07 河濱運輸博物館</name>
 <styleUrl>#scotland-point</styleUrl>
 <description><![CDATA[<table><tr><td><b>日期</b></td><td>5/28 星期四</td></tr><tr><td><b>區域</b></td><td>蘇格蘭</td></tr><tr><td><b>路線</b></td><td>Glasgow</td></tr><tr><td><b>順序</b></td><td>7</td></tr><tr><td><b>查詢名</b></td><td>Riverside Museum Glasgow</td></tr></table><p><a href="https://www.google.com/maps/search/?api=1&amp;query=Riverside+Museum+Glasgow">Google Maps</a></p>]]></description>
 <ExtendedData>
@@ -642,12 +579,12 @@
 <Data name="segment"><value>蘇格蘭</value></Data>
 <Data name="route_title"><value>Glasgow</value></Data>
 <Data name="sequence"><value>7</value></Data>
-<Data name="place"><value>河濱運輸</value></Data>
+<Data name="place"><value>河濱運輸博物館</value></Data>
 <Data name="query"><value>Riverside Museum Glasgow</value></Data>
 <Data name="latitude"><value>55.8652309</value></Data>
 <Data name="longitude"><value>-4.3061682</value></Data>
 <Data name="google_maps_url"><value>https://www.google.com/maps/search/?api=1&amp;query=Riverside+Museum+Glasgow</value></Data>
-<Data name="source_text"><value>※ 12：00 Kelvingrove Art Gallery and Museum、Kelvin Hall博物館、河濱運輸</value></Data>
+<Data name="source_text"><value>※ 12：00 Kelvingrove Art Gallery and Museum、Kelvin Hall博物館、河濱運輸博物館、</value></Data>
 </ExtendedData>
 <Point><coordinates>-4.3061682,55.8652309,0</coordinates></Point>
 </Placemark>
@@ -1403,7 +1340,7 @@
 <Data name="latitude"><value>57.324</value></Data>
 <Data name="longitude"><value>-4.4427</value></Data>
 <Data name="google_maps_url"><value>https://www.google.com/maps/search/?api=1&amp;query=Urquhart+Castle+Loch+Ness</value></Data>
-<Data name="source_text"><value>※ 12：30行155Km 2.5hrs，Ness湖畔Urquhart Castle，已預約15：30進</value></Data>
+<Data name="source_text"><value>※ 12：30行155Km 15：00抵Ness湖畔，15：30進Urquhart Castle，已預約</value></Data>
 </ExtendedData>
 <Point><coordinates>-4.4427,57.324,0</coordinates></Point>
 </Placemark>
@@ -1445,7 +1382,7 @@
 <Data name="latitude"><value>57.5838113</value></Data>
 <Data name="longitude"><value>-4.0702864</value></Data>
 <Data name="google_maps_url"><value>https://www.google.com/maps/search/?api=1&amp;query=Fort+George+Inverness+Scotland</value></Data>
-<Data name="source_text"><value>※ 22Km Fort George，12Km Cawdor Castle（14世紀，馬克白場景）</value></Data>
+<Data name="source_text"><value>※ 22Km 8：30Fort George，9：00行12Km Cawdor Castle（14世紀，馬克白場景）</value></Data>
 </ExtendedData>
 <Point><coordinates>-4.0702864,57.5838113,0</coordinates></Point>
 </Placemark>
@@ -1466,7 +1403,7 @@
 <Data name="latitude"><value>57.5241827</value></Data>
 <Data name="longitude"><value>-3.9265525</value></Data>
 <Data name="google_maps_url"><value>https://www.google.com/maps/search/?api=1&amp;query=Cawdor+Castle+Scotland</value></Data>
-<Data name="source_text"><value>※ 22Km Fort George，12Km Cawdor Castle（14世紀，馬克白場景）</value></Data>
+<Data name="source_text"><value>※ 22Km 8：30Fort George，9：00行12Km Cawdor Castle（14世紀，馬克白場景）</value></Data>
 </ExtendedData>
 <Point><coordinates>-3.9265525,57.5241827,0</coordinates></Point>
 </Placemark>
@@ -1844,7 +1781,7 @@
 <Data name="latitude"><value>56.1387387</value></Data>
 <Data name="longitude"><value>-3.9176162</value></Data>
 <Data name="google_maps_url"><value>https://www.google.com/maps/search/?api=1&amp;query=National+Wallace+Monument+Stirling</value></Data>
-<Data name="source_text"><value>※ Stirling：Ntional Wallace Monument，Stirling Castle，已預約9：30進，Church</value></Data>
+<Data name="source_text"><value>※ Stirling：Ntional Wallace Monument，注意：城堡停車場可能封閉！</value></Data>
 </ExtendedData>
 <Point><coordinates>-3.9176162,56.1387387,0</coordinates></Point>
 </Placemark>
@@ -1865,12 +1802,12 @@
 <Data name="latitude"><value>56.1240308</value></Data>
 <Data name="longitude"><value>-3.9480016</value></Data>
 <Data name="google_maps_url"><value>https://www.google.com/maps/search/?api=1&amp;query=Stirling+Castle</value></Data>
-<Data name="source_text"><value>※ Stirling：Ntional Wallace Monument，Stirling Castle，已預約9：30進，Church</value></Data>
+<Data name="source_text"><value>9：30進Stirling Castle，已預約，Church of the Holy Rude，Smith Art Gallery &amp; Museum，Bannockburn Heritage Center，野餐或自理</value></Data>
 </ExtendedData>
 <Point><coordinates>-3.9480016,56.1240308,0</coordinates></Point>
 </Placemark>
 <Placemark>
-<name>6/05 Day11-03 ofthe Holy Rude</name>
+<name>6/05 Day11-03 Church of the Holy Rude</name>
 <styleUrl>#scotland-point</styleUrl>
 <description><![CDATA[<table><tr><td><b>日期</b></td><td>6/05 星期五</td></tr><tr><td><b>區域</b></td><td>蘇格蘭</td></tr><tr><td><b>路線</b></td><td>Stirling→EDI機場→Edinburgh</td></tr><tr><td><b>順序</b></td><td>3</td></tr><tr><td><b>查詢名</b></td><td>Church of the Holy Rude Stirling</td></tr></table><p><a href="https://www.google.com/maps/search/?api=1&amp;query=Church+of+the+Holy+Rude+Stirling">Google Maps</a></p>]]></description>
 <ExtendedData>
@@ -1881,12 +1818,12 @@
 <Data name="segment"><value>蘇格蘭</value></Data>
 <Data name="route_title"><value>Stirling→EDI機場→Edinburgh</value></Data>
 <Data name="sequence"><value>3</value></Data>
-<Data name="place"><value>ofthe Holy Rude</value></Data>
+<Data name="place"><value>Church of the Holy Rude</value></Data>
 <Data name="query"><value>Church of the Holy Rude Stirling</value></Data>
 <Data name="latitude"><value>56.1207972</value></Data>
 <Data name="longitude"><value>-3.9445321</value></Data>
 <Data name="google_maps_url"><value>https://www.google.com/maps/search/?api=1&amp;query=Church+of+the+Holy+Rude+Stirling</value></Data>
-<Data name="source_text"><value>ofthe Holy Rude，Smith Art Gallery &amp; Museum，Bannockburn Heritage Center，</value></Data>
+<Data name="source_text"><value>9：30進Stirling Castle，已預約，Church of the Holy Rude，Smith Art Gallery &amp; Museum，Bannockburn Heritage Center，野餐或自理</value></Data>
 </ExtendedData>
 <Point><coordinates>-3.9445321,56.1207972,0</coordinates></Point>
 </Placemark>
@@ -1907,7 +1844,7 @@
 <Data name="latitude"><value>56.1189</value></Data>
 <Data name="longitude"><value>-3.9464</value></Data>
 <Data name="google_maps_url"><value>https://www.google.com/maps/search/?api=1&amp;query=The+Stirling+Smith+Art+Gallery+and+Museum</value></Data>
-<Data name="source_text"><value>ofthe Holy Rude，Smith Art Gallery &amp; Museum，Bannockburn Heritage Center，</value></Data>
+<Data name="source_text"><value>9：30進Stirling Castle，已預約，Church of the Holy Rude，Smith Art Gallery &amp; Museum，Bannockburn Heritage Center，野餐或自理</value></Data>
 </ExtendedData>
 <Point><coordinates>-3.9464,56.1189,0</coordinates></Point>
 </Placemark>
@@ -1928,7 +1865,7 @@
 <Data name="latitude"><value>56.0922</value></Data>
 <Data name="longitude"><value>-3.9364</value></Data>
 <Data name="google_maps_url"><value>https://www.google.com/maps/search/?api=1&amp;query=Battle+of+Bannockburn+Visitor+Centre+Stirling</value></Data>
-<Data name="source_text"><value>ofthe Holy Rude，Smith Art Gallery &amp; Museum，Bannockburn Heritage Center，</value></Data>
+<Data name="source_text"><value>9：30進Stirling Castle，已預約，Church of the Holy Rude，Smith Art Gallery &amp; Museum，Bannockburn Heritage Center，野餐或自理</value></Data>
 </ExtendedData>
 <Point><coordinates>-3.9364,56.0922,0</coordinates></Point>
 </Placemark>
@@ -1949,7 +1886,7 @@
 <Data name="latitude"><value>55.950785</value></Data>
 <Data name="longitude"><value>-3.361453</value></Data>
 <Data name="google_maps_url"><value>https://www.google.com/maps/search/?api=1&amp;query=Edinburgh+Airport</value></Data>
-<Data name="source_text"><value>13：20可延後，行56Km，（加油，14：30 EDI機場還車）    （10天約行車1600Km）</value></Data>
+<Data name="source_text"><value>● 15：30兩司機開空車行20km 45分赴EDI機場還車，要先加滿油，(16：15)  （10天約行車1600Km）</value></Data>
 </ExtendedData>
 <Point><coordinates>-3.361453,55.950785,0</coordinates></Point>
 </Placemark>
@@ -1970,30 +1907,9 @@
 <Data name="latitude"><value>55.951554</value></Data>
 <Data name="longitude"><value>-3.1916356</value></Data>
 <Data name="google_maps_url"><value>https://www.google.com/maps/search/?api=1&amp;query=Waverley+Bridge+Edinburgh</value></Data>
-<Data name="source_text"><value>機場巴士stop A 搭Airlink 100（約25分，6P終點站Waverley Bridge）在Princes St.West Stop PF站下車，走800m投宿Festival Lets。  或</value></Data>
+<Data name="source_text"><value>機場巴士stop A 搭Airlink 100（約25分，6P)，在終點站Waverley Bridge WA站下車，</value></Data>
 </ExtendedData>
 <Point><coordinates>-3.1916356,55.951554,0</coordinates></Point>
-</Placemark>
-<Placemark>
-<name>6/05 Day11-08 The Royal Mile</name>
-<styleUrl>#scotland-point</styleUrl>
-<description><![CDATA[<table><tr><td><b>日期</b></td><td>6/05 星期五</td></tr><tr><td><b>區域</b></td><td>蘇格蘭</td></tr><tr><td><b>路線</b></td><td>Stirling→EDI機場→Edinburgh</td></tr><tr><td><b>順序</b></td><td>8</td></tr><tr><td><b>查詢名</b></td><td>Royal Mile Edinburgh</td></tr></table><p><a href="https://www.google.com/maps/search/?api=1&amp;query=Royal+Mile+Edinburgh">Google Maps</a></p>]]></description>
-<ExtendedData>
-<Data name="day_index"><value>12</value></Data>
-<Data name="date"><value>6/05</value></Data>
-<Data name="weekday"><value>星期五</value></Data>
-<Data name="day_label"><value>Day11</value></Data>
-<Data name="segment"><value>蘇格蘭</value></Data>
-<Data name="route_title"><value>Stirling→EDI機場→Edinburgh</value></Data>
-<Data name="sequence"><value>8</value></Data>
-<Data name="place"><value>The Royal Mile</value></Data>
-<Data name="query"><value>Royal Mile Edinburgh</value></Data>
-<Data name="latitude"><value>55.9506704</value></Data>
-<Data name="longitude"><value>-3.1839798</value></Data>
-<Data name="google_maps_url"><value>https://www.google.com/maps/search/?api=1&amp;query=Royal+Mile+Edinburgh</value></Data>
-<Data name="source_text"><value>The Royal Mile</value></Data>
-</ExtendedData>
-<Point><coordinates>-3.1839798,55.9506704,0</coordinates></Point>
 </Placemark>
 <Placemark>
 <name>6/06 Day12-01 St.Gile’s Cathedral</name>
@@ -2138,7 +2054,7 @@
 <Data name="latitude"><value>55.9487433</value></Data>
 <Data name="longitude"><value>-3.1958749</value></Data>
 <Data name="google_maps_url"><value>https://www.google.com/maps/search/?api=1&amp;query=The+Scotch+Whisky+Experience+Edinburgh</value></Data>
-<Data name="source_text"><value>※ The Scotch Whisky Experince：(要預先購票30P 13：00~14：30) 決定放棄！</value></Data>
+<Data name="source_text"><value>※ The Scotch Whisky Experince不入</value></Data>
 </ExtendedData>
 <Point><coordinates>-3.1958749,55.9487433,0</coordinates></Point>
 </Placemark>
@@ -2159,7 +2075,7 @@
 <Data name="latitude"><value>55.9486867</value></Data>
 <Data name="longitude"><value>-3.2004175</value></Data>
 <Data name="google_maps_url"><value>https://www.google.com/maps/search/?api=1&amp;query=Edinburgh+Castle</value></Data>
-<Data name="source_text"><value>● 15：30 進Edinburgh Castle UNESCO：已預約 (2hrs 9：30~18：00)</value></Data>
+<Data name="source_text"><value>● 15：30 進Edinburgh Castle UNESCO：已預約 (2.5hrs ~18：00)</value></Data>
 </ExtendedData>
 <Point><coordinates>-3.2004175,55.9486867,0</coordinates></Point>
 </Placemark>
@@ -2306,30 +2222,9 @@
 <Data name="latitude"><value>55.630879</value></Data>
 <Data name="longitude"><value>12.649502</value></Data>
 <Data name="google_maps_url"><value>https://www.google.com/maps/search/?api=1&amp;query=Copenhagen+Airport+Lufthavnen+Station</value></Data>
-<Data name="source_text"><value>※ 搭地鐵M2黃Lufthavnen站→Christianshavn站→轉M1綠→Vestamager終點站（28分 13Km），</value></Data>
+<Data name="source_text"><value>※ 14：00搭地鐵M2黃Lufthavnen站→Christianshavn站→轉M1綠→Bella Center站→ Netto</value></Data>
 </ExtendedData>
 <Point><coordinates>12.649502,55.630879,0</coordinates></Point>
-</Placemark>
-<Placemark>
-<name>6/07 Day13-04 丹麥國家美術館 SMK</name>
-<styleUrl>#denmark-point</styleUrl>
-<description><![CDATA[<table><tr><td><b>日期</b></td><td>6/07 星期日</td></tr><tr><td><b>區域</b></td><td>丹麥</td></tr><tr><td><b>路線</b></td><td>EDI機場→Copenhagen</td></tr><tr><td><b>順序</b></td><td>4</td></tr><tr><td><b>查詢名</b></td><td>SMK Statens Museum for Kunst Copenhagen</td></tr></table><p><a href="https://www.google.com/maps/search/?api=1&amp;query=SMK+Statens+Museum+for+Kunst+Copenhagen">Google Maps</a></p>]]></description>
-<ExtendedData>
-<Data name="day_index"><value>14</value></Data>
-<Data name="date"><value>6/07</value></Data>
-<Data name="weekday"><value>星期日</value></Data>
-<Data name="day_label"><value>Day13</value></Data>
-<Data name="segment"><value>丹麥</value></Data>
-<Data name="route_title"><value>EDI機場→Copenhagen</value></Data>
-<Data name="sequence"><value>4</value></Data>
-<Data name="place"><value>丹麥國家美術館 SMK</value></Data>
-<Data name="query"><value>SMK Statens Museum for Kunst Copenhagen</value></Data>
-<Data name="latitude"><value>55.6886945</value></Data>
-<Data name="longitude"><value>12.5783724</value></Data>
-<Data name="google_maps_url"><value>https://www.google.com/maps/search/?api=1&amp;query=SMK+Statens+Museum+for+Kunst+Copenhagen</value></Data>
-<Data name="source_text"><value>※ 15：30 Vestamager站搭M1→Norreport→走800m 16：30丹麥國家美術館 SMK – Statens Museum</value></Data>
-</ExtendedData>
-<Point><coordinates>12.5783724,55.6886945,0</coordinates></Point>
 </Placemark>
 <Placemark>
 <name>6/08 Day14-01 腓特烈堡城堡</name>
@@ -2348,7 +2243,7 @@
 <Data name="latitude"><value>55.9351046</value></Data>
 <Data name="longitude"><value>12.3017435</value></Data>
 <Data name="google_maps_url"><value>https://www.google.com/maps/search/?api=1&amp;query=Frederiksborg+Castle+Denmark</value></Data>
-<Data name="source_text"><value>9：50腓特烈堡城堡 Frederiksborg Slot ：（哥本卡10~17時)為國立歷史博物館，有教堂Slotskirke</value></Data>
+<Data name="source_text"><value>走1.2Km 15分， 9：50腓特烈堡城堡 Frederiksborg Slot ：（哥本卡10~17時)為國立歷史博物館，有教堂Slotskirke</value></Data>
 </ExtendedData>
 <Point><coordinates>12.3017435,55.9351046,0</coordinates></Point>
 </Placemark>
@@ -2369,7 +2264,7 @@
 <Data name="latitude"><value>55.9349</value></Data>
 <Data name="longitude"><value>12.3014</value></Data>
 <Data name="google_maps_url"><value>https://www.google.com/maps/search/?api=1&amp;query=Frederiksborg+Castle+Chapel</value></Data>
-<Data name="source_text"><value>9：50腓特烈堡城堡 Frederiksborg Slot ：（哥本卡10~17時)為國立歷史博物館，有教堂Slotskirke</value></Data>
+<Data name="source_text"><value>走1.2Km 15分， 9：50腓特烈堡城堡 Frederiksborg Slot ：（哥本卡10~17時)為國立歷史博物館，有教堂Slotskirke</value></Data>
 </ExtendedData>
 <Point><coordinates>12.3014,55.9349,0</coordinates></Point>
 </Placemark>
@@ -2474,7 +2369,7 @@
 <Data name="latitude"><value>55.6733426</value></Data>
 <Data name="longitude"><value>12.5690422</value></Data>
 <Data name="google_maps_url"><value>https://www.google.com/maps/search/?api=1&amp;query=Tivoli+Gardens+Copenhagen</value></Data>
-<Data name="source_text"><value>※ 中央車站，Tivoli Gardens 1843，安徒生Andersen博物館、雕像，市政廳廣場，</value></Data>
+<Data name="source_text"><value>※ Vestamager站M1綠→中央車站，Tivoli Gardens 1843，安徒生Andersen博物館、雕像，市政廳廣場，</value></Data>
 </ExtendedData>
 <Point><coordinates>12.5690422,55.6733426,0</coordinates></Point>
 </Placemark>
@@ -2495,7 +2390,7 @@
 <Data name="latitude"><value>55.6762</value></Data>
 <Data name="longitude"><value>12.5685</value></Data>
 <Data name="google_maps_url"><value>https://www.google.com/maps/search/?api=1&amp;query=Hans+Christian+Andersen+Experience+Copenhagen</value></Data>
-<Data name="source_text"><value>※ 中央車站，Tivoli Gardens 1843，安徒生Andersen博物館、雕像，市政廳廣場，</value></Data>
+<Data name="source_text"><value>※ Vestamager站M1綠→中央車站，Tivoli Gardens 1843，安徒生Andersen博物館、雕像，市政廳廣場，</value></Data>
 </ExtendedData>
 <Point><coordinates>12.5685,55.6762,0</coordinates></Point>
 </Placemark>
@@ -2516,7 +2411,7 @@
 <Data name="latitude"><value>55.6760623</value></Data>
 <Data name="longitude"><value>12.5689089</value></Data>
 <Data name="google_maps_url"><value>https://www.google.com/maps/search/?api=1&amp;query=Copenhagen+City+Hall+Square</value></Data>
-<Data name="source_text"><value>※ 中央車站，Tivoli Gardens 1843，安徒生Andersen博物館、雕像，市政廳廣場，</value></Data>
+<Data name="source_text"><value>※ Vestamager站M1綠→中央車站，Tivoli Gardens 1843，安徒生Andersen博物館、雕像，市政廳廣場，</value></Data>
 </ExtendedData>
 <Point><coordinates>12.5689089,55.6760623,0</coordinates></Point>
 </Placemark>
@@ -2621,7 +2516,7 @@
 <Data name="latitude"><value>55.6813577</value></Data>
 <Data name="longitude"><value>12.5757938</value></Data>
 <Data name="google_maps_url"><value>https://www.google.com/maps/search/?api=1&amp;query=The+Round+Tower+Copenhagen</value></Data>
-<Data name="source_text"><value>11：30圓塔The Round Tower（1637 Tycho Brahe雕像，要登頂，10~18時，哥本卡），三一</value></Data>
+<Data name="source_text"><value>11：30圓塔The Round Tower（1637 Tycho Brahe第谷雕像，要登頂，10~18時，哥本卡），</value></Data>
 </ExtendedData>
 <Point><coordinates>12.5757938,55.6813577,0</coordinates></Point>
 </Placemark>
@@ -2642,7 +2537,7 @@
 <Data name="latitude"><value>55.6815725</value></Data>
 <Data name="longitude"><value>12.576134</value></Data>
 <Data name="google_maps_url"><value>https://www.google.com/maps/search/?api=1&amp;query=Trinitatis+Church+Copenhagen</value></Data>
-<Data name="source_text"><value>教堂 Trinitatis Church →800m</value></Data>
+<Data name="source_text"><value>三一教堂 Trinitatis Church 、野餐 →800m</value></Data>
 </ExtendedData>
 <Point><coordinates>12.576134,55.6815725,0</coordinates></Point>
 </Placemark>
@@ -2705,7 +2600,7 @@
 <Data name="latitude"><value>56.039052</value></Data>
 <Data name="longitude"><value>12.6212071</value></Data>
 <Data name="google_maps_url"><value>https://www.google.com/maps/search/?api=1&amp;query=Kronborg+Castle+Helsing%C3%B8r</value></Data>
-<Data name="source_text"><value>※ 在Copenhagen H中央車站，搭Re普通列車46Km 45分到Helsingor站，走15分到克倫堡 Kronborg：        （哥本卡10~17時UNESCO）Hkamlet場景，宮殿2F展示室、3F大廳，外有砲台，</value></Data>
+<Data name="source_text"><value>※ Vestamager站M1綠→在Copenhagen H中央車站，搭Re普通列車46Km 45分到Helsingor站，走15分到克倫堡 Kronborg：        （哥本卡10~17時UNESCO）Hkamlet場景，宮殿2F展示室、3F大廳，外有砲台，</value></Data>
 </ExtendedData>
 <Point><coordinates>12.6212071,56.039052,0</coordinates></Point>
 </Placemark>
@@ -3041,7 +2936,7 @@
 <Data name="latitude"><value>55.630879</value></Data>
 <Data name="longitude"><value>12.649502</value></Data>
 <Data name="google_maps_url"><value>https://www.google.com/maps/search/?api=1&amp;query=Copenhagen+Airport+Lufthavnen+Station</value></Data>
-<Data name="source_text"><value>走430m，Vestamager站搭地鐵M1綠→Christianshavn站→轉M2黃→Lufthavnen站（28分13Km）</value></Data>
+<Data name="source_text"><value>2. 搭地鐵M1綠 5：16(或5：26、5：36) →Orestad站→轉Re1008(或1010、200)→Lufthavnen站</value></Data>
 </ExtendedData>
 <Point><coordinates>12.649502,55.630879,0</coordinates></Point>
 </Placemark>
@@ -3062,7 +2957,7 @@
 <Data name="latitude"><value>55.618023</value></Data>
 <Data name="longitude"><value>12.650762</value></Data>
 <Data name="google_maps_url"><value>https://www.google.com/maps/search/?api=1&amp;query=Copenhagen+Airport</value></Data>
-<Data name="source_text"><value>※赴CPH機場，【託運23Kg，隨身頭頂55*40*23cm +腳底40*30*15cm】，搭SAS 8：10飛往荷蘭</value></Data>
+<Data name="source_text"><value>※ 05：30抵CPH機場，【託運23Kg，隨身頭頂55*40*23cm +腳底40*30*15cm】，Checkin 3人，代號ZJU4N2，搭SAS 8：10飛往荷蘭</value></Data>
 </ExtendedData>
 <Point><coordinates>12.650762,55.618023,0</coordinates></Point>
 </Placemark>
@@ -3104,7 +2999,7 @@
 <Data name="latitude"><value>52.379189</value></Data>
 <Data name="longitude"><value>4.899431</value></Data>
 <Data name="google_maps_url"><value>https://www.google.com/maps/search/?api=1&amp;query=I+amsterdam+Store+Amsterdam+Centraal</value></Data>
-<Data name="source_text"><value>※ 蕭已購【阿姆卡】I Amsterdam City Card（3天115歐4313元*5人，兆豐卡，須至中央火車站</value></Data>
+<Data name="source_text"><value>※ 已購【阿姆卡】I Amsterdam City Card（3天115歐4313元*5人，兆豐卡，須至中央火車站</value></Data>
 </ExtendedData>
 <Point><coordinates>4.899431,52.379189,0</coordinates></Point>
 </Placemark>
@@ -3125,7 +3020,7 @@
 <Data name="latitude"><value>52.379189</value></Data>
 <Data name="longitude"><value>4.899431</value></Data>
 <Data name="google_maps_url"><value>https://www.google.com/maps/search/?api=1&amp;query=Amsterdam+Centraal+Station</value></Data>
-<Data name="source_text"><value>※ 蕭已購【阿姆卡】I Amsterdam City Card（3天115歐4313元*5人，兆豐卡，須至中央火車站</value></Data>
+<Data name="source_text"><value>※ 已購【阿姆卡】I Amsterdam City Card（3天115歐4313元*5人，兆豐卡，須至中央火車站</value></Data>
 </ExtendedData>
 <Point><coordinates>4.899431,52.379189,0</coordinates></Point>
 </Placemark>
@@ -4574,7 +4469,7 @@
 <Data name="latitude"><value>52.079333</value></Data>
 <Data name="longitude"><value>4.3123736</value></Data>
 <Data name="google_maps_url"><value>https://www.google.com/maps/search/?api=1&amp;query=Binnenhof+The+Hague</value></Data>
-<Data name="source_text"><value>Binnenhof博物館，西北側步道、騎士館Ridderzaal、Hofvijver湖、●莫瑞泰斯皇家美術館</value></Data>
+<Data name="source_text"><value>Binnenhof博物館，西北側步道、騎士館Ridderzaal、Hofvijver湖、</value></Data>
 </ExtendedData>
 <Point><coordinates>4.3123736,52.079333,0</coordinates></Point>
 </Placemark>
@@ -4595,7 +4490,7 @@
 <Data name="latitude"><value>52.0796132</value></Data>
 <Data name="longitude"><value>4.3133804</value></Data>
 <Data name="google_maps_url"><value>https://www.google.com/maps/search/?api=1&amp;query=Ridderzaal+The+Hague</value></Data>
-<Data name="source_text"><value>Binnenhof博物館，西北側步道、騎士館Ridderzaal、Hofvijver湖、●莫瑞泰斯皇家美術館</value></Data>
+<Data name="source_text"><value>Binnenhof博物館，西北側步道、騎士館Ridderzaal、Hofvijver湖、</value></Data>
 </ExtendedData>
 <Point><coordinates>4.3133804,52.0796132,0</coordinates></Point>
 </Placemark>
@@ -4616,7 +4511,7 @@
 <Data name="latitude"><value>52.0802524</value></Data>
 <Data name="longitude"><value>4.3116209</value></Data>
 <Data name="google_maps_url"><value>https://www.google.com/maps/search/?api=1&amp;query=Hofvijver+The+Hague</value></Data>
-<Data name="source_text"><value>Binnenhof博物館，西北側步道、騎士館Ridderzaal、Hofvijver湖、●莫瑞泰斯皇家美術館</value></Data>
+<Data name="source_text"><value>Binnenhof博物館，西北側步道、騎士館Ridderzaal、Hofvijver湖、</value></Data>
 </ExtendedData>
 <Point><coordinates>4.3116209,52.0802524,0</coordinates></Point>
 </Placemark>
@@ -4637,7 +4532,7 @@
 <Data name="latitude"><value>52.0803906</value></Data>
 <Data name="longitude"><value>4.3143086</value></Data>
 <Data name="google_maps_url"><value>https://www.google.com/maps/search/?api=1&amp;query=Mauritshuis+The+Hague</value></Data>
-<Data name="source_text"><value>Binnenhof博物館，西北側步道、騎士館Ridderzaal、Hofvijver湖、●莫瑞泰斯皇家美術館</value></Data>
+<Data name="source_text"><value>●莫瑞泰斯皇家美術館</value></Data>
 </ExtendedData>
 <Point><coordinates>4.3143086,52.0803906,0</coordinates></Point>
 </Placemark>
@@ -5036,7 +4931,7 @@
 <Data name="latitude"><value>51.9096125</value></Data>
 <Data name="longitude"><value>4.4854612</value></Data>
 <Data name="google_maps_url"><value>https://www.google.com/maps/search/?api=1&amp;query=Erasmus+Bridge+Rotterdam</value></Data>
-<Data name="source_text"><value>Apple、天鵝橋Erasmus Bridge、對岸Fenix Museum of Migration、鹿特丹海事博物館 Maritime</value></Data>
+<Data name="source_text"><value>Apple、天鵝橋Erasmus Bridge、對岸Fenix Museum of Migration、鹿特丹海事博物館 Maritime Museum Rotterdam、博物館倉庫Art Depot Museum Boijmans Van Beuningen、鹿特丹自然史博物館</value></Data>
 </ExtendedData>
 <Point><coordinates>4.4854612,51.9096125,0</coordinates></Point>
 </Placemark>
@@ -5057,14 +4952,14 @@
 <Data name="latitude"><value>51.9020434</value></Data>
 <Data name="longitude"><value>4.4843047</value></Data>
 <Data name="google_maps_url"><value>https://www.google.com/maps/search/?api=1&amp;query=Fenix+Museum+Rotterdam</value></Data>
-<Data name="source_text"><value>Apple、天鵝橋Erasmus Bridge、對岸Fenix Museum of Migration、鹿特丹海事博物館 Maritime</value></Data>
+<Data name="source_text"><value>Apple、天鵝橋Erasmus Bridge、對岸Fenix Museum of Migration、鹿特丹海事博物館 Maritime Museum Rotterdam、博物館倉庫Art Depot Museum Boijmans Van Beuningen、鹿特丹自然史博物館</value></Data>
 </ExtendedData>
 <Point><coordinates>4.4843047,51.9020434,0</coordinates></Point>
 </Placemark>
 <Placemark>
-<name>6/17 Day23-28 Art Depot Museum Boijmans Van Beuningen</name>
+<name>6/17 Day23-28 Maritime Museum Rotterdam</name>
 <styleUrl>#netherlands-point</styleUrl>
-<description><![CDATA[<table><tr><td><b>日期</b></td><td>6/17 星期三</td></tr><tr><td><b>區域</b></td><td>荷蘭</td></tr><tr><td><b>路線</b></td><td>Utrecht→Haag→Rotterdam</td></tr><tr><td><b>順序</b></td><td>28</td></tr><tr><td><b>查詢名</b></td><td>Depot Boijmans Van Beuningen Rotterdam</td></tr></table><p><a href="https://www.google.com/maps/search/?api=1&amp;query=Depot+Boijmans+Van+Beuningen+Rotterdam">Google Maps</a></p>]]></description>
+<description><![CDATA[<table><tr><td><b>日期</b></td><td>6/17 星期三</td></tr><tr><td><b>區域</b></td><td>荷蘭</td></tr><tr><td><b>路線</b></td><td>Utrecht→Haag→Rotterdam</td></tr><tr><td><b>順序</b></td><td>28</td></tr><tr><td><b>查詢名</b></td><td>Maritime Museum Rotterdam</td></tr></table><p><a href="https://www.google.com/maps/search/?api=1&amp;query=Maritime+Museum+Rotterdam">Google Maps</a></p>]]></description>
 <ExtendedData>
 <Data name="day_index"><value>24</value></Data>
 <Data name="date"><value>6/17</value></Data>
@@ -5073,19 +4968,19 @@
 <Data name="segment"><value>荷蘭</value></Data>
 <Data name="route_title"><value>Utrecht→Haag→Rotterdam</value></Data>
 <Data name="sequence"><value>28</value></Data>
-<Data name="place"><value>Art Depot Museum Boijmans Van Beuningen</value></Data>
-<Data name="query"><value>Depot Boijmans Van Beuningen Rotterdam</value></Data>
-<Data name="latitude"><value>51.9138029</value></Data>
-<Data name="longitude"><value>4.4712212</value></Data>
-<Data name="google_maps_url"><value>https://www.google.com/maps/search/?api=1&amp;query=Depot+Boijmans+Van+Beuningen+Rotterdam</value></Data>
-<Data name="source_text"><value>Museum Rotterdam、博物館倉庫Art Depot Museum Boijmans Van Beuningen、鹿特丹自然史博物館</value></Data>
+<Data name="place"><value>Maritime Museum Rotterdam</value></Data>
+<Data name="query"><value>Maritime Museum Rotterdam</value></Data>
+<Data name="latitude"><value>51.9176272</value></Data>
+<Data name="longitude"><value>4.4818867</value></Data>
+<Data name="google_maps_url"><value>https://www.google.com/maps/search/?api=1&amp;query=Maritime+Museum+Rotterdam</value></Data>
+<Data name="source_text"><value>Apple、天鵝橋Erasmus Bridge、對岸Fenix Museum of Migration、鹿特丹海事博物館 Maritime Museum Rotterdam、博物館倉庫Art Depot Museum Boijmans Van Beuningen、鹿特丹自然史博物館</value></Data>
 </ExtendedData>
-<Point><coordinates>4.4712212,51.9138029,0</coordinates></Point>
+<Point><coordinates>4.4818867,51.9176272,0</coordinates></Point>
 </Placemark>
 <Placemark>
-<name>6/17 Day23-29 Natuurhistorisch Museum Rotterdam</name>
+<name>6/17 Day23-29 Art Depot Museum Boijmans Van Beuningen</name>
 <styleUrl>#netherlands-point</styleUrl>
-<description><![CDATA[<table><tr><td><b>日期</b></td><td>6/17 星期三</td></tr><tr><td><b>區域</b></td><td>荷蘭</td></tr><tr><td><b>路線</b></td><td>Utrecht→Haag→Rotterdam</td></tr><tr><td><b>順序</b></td><td>29</td></tr><tr><td><b>查詢名</b></td><td>Natural History Museum Rotterdam</td></tr></table><p><a href="https://www.google.com/maps/search/?api=1&amp;query=Natural+History+Museum+Rotterdam">Google Maps</a></p>]]></description>
+<description><![CDATA[<table><tr><td><b>日期</b></td><td>6/17 星期三</td></tr><tr><td><b>區域</b></td><td>荷蘭</td></tr><tr><td><b>路線</b></td><td>Utrecht→Haag→Rotterdam</td></tr><tr><td><b>順序</b></td><td>29</td></tr><tr><td><b>查詢名</b></td><td>Depot Boijmans Van Beuningen Rotterdam</td></tr></table><p><a href="https://www.google.com/maps/search/?api=1&amp;query=Depot+Boijmans+Van+Beuningen+Rotterdam">Google Maps</a></p>]]></description>
 <ExtendedData>
 <Data name="day_index"><value>24</value></Data>
 <Data name="date"><value>6/17</value></Data>
@@ -5094,6 +4989,27 @@
 <Data name="segment"><value>荷蘭</value></Data>
 <Data name="route_title"><value>Utrecht→Haag→Rotterdam</value></Data>
 <Data name="sequence"><value>29</value></Data>
+<Data name="place"><value>Art Depot Museum Boijmans Van Beuningen</value></Data>
+<Data name="query"><value>Depot Boijmans Van Beuningen Rotterdam</value></Data>
+<Data name="latitude"><value>51.9138029</value></Data>
+<Data name="longitude"><value>4.4712212</value></Data>
+<Data name="google_maps_url"><value>https://www.google.com/maps/search/?api=1&amp;query=Depot+Boijmans+Van+Beuningen+Rotterdam</value></Data>
+<Data name="source_text"><value>Apple、天鵝橋Erasmus Bridge、對岸Fenix Museum of Migration、鹿特丹海事博物館 Maritime Museum Rotterdam、博物館倉庫Art Depot Museum Boijmans Van Beuningen、鹿特丹自然史博物館</value></Data>
+</ExtendedData>
+<Point><coordinates>4.4712212,51.9138029,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>6/17 Day23-30 Natuurhistorisch Museum Rotterdam</name>
+<styleUrl>#netherlands-point</styleUrl>
+<description><![CDATA[<table><tr><td><b>日期</b></td><td>6/17 星期三</td></tr><tr><td><b>區域</b></td><td>荷蘭</td></tr><tr><td><b>路線</b></td><td>Utrecht→Haag→Rotterdam</td></tr><tr><td><b>順序</b></td><td>30</td></tr><tr><td><b>查詢名</b></td><td>Natural History Museum Rotterdam</td></tr></table><p><a href="https://www.google.com/maps/search/?api=1&amp;query=Natural+History+Museum+Rotterdam">Google Maps</a></p>]]></description>
+<ExtendedData>
+<Data name="day_index"><value>24</value></Data>
+<Data name="date"><value>6/17</value></Data>
+<Data name="weekday"><value>星期三</value></Data>
+<Data name="day_label"><value>Day23</value></Data>
+<Data name="segment"><value>荷蘭</value></Data>
+<Data name="route_title"><value>Utrecht→Haag→Rotterdam</value></Data>
+<Data name="sequence"><value>30</value></Data>
 <Data name="place"><value>Natuurhistorisch Museum Rotterdam</value></Data>
 <Data name="query"><value>Natural History Museum Rotterdam</value></Data>
 <Data name="latitude"><value>51.9107703</value></Data>
@@ -5104,9 +5020,9 @@
 <Point><coordinates>4.4724785,51.9107703,0</coordinates></Point>
 </Placemark>
 <Placemark>
-<name>6/17 Day23-30 Euromast</name>
+<name>6/17 Day23-31 Euromast</name>
 <styleUrl>#netherlands-point</styleUrl>
-<description><![CDATA[<table><tr><td><b>日期</b></td><td>6/17 星期三</td></tr><tr><td><b>區域</b></td><td>荷蘭</td></tr><tr><td><b>路線</b></td><td>Utrecht→Haag→Rotterdam</td></tr><tr><td><b>順序</b></td><td>30</td></tr><tr><td><b>查詢名</b></td><td>Euromast Rotterdam</td></tr></table><p><a href="https://www.google.com/maps/search/?api=1&amp;query=Euromast+Rotterdam">Google Maps</a></p>]]></description>
+<description><![CDATA[<table><tr><td><b>日期</b></td><td>6/17 星期三</td></tr><tr><td><b>區域</b></td><td>荷蘭</td></tr><tr><td><b>路線</b></td><td>Utrecht→Haag→Rotterdam</td></tr><tr><td><b>順序</b></td><td>31</td></tr><tr><td><b>查詢名</b></td><td>Euromast Rotterdam</td></tr></table><p><a href="https://www.google.com/maps/search/?api=1&amp;query=Euromast+Rotterdam">Google Maps</a></p>]]></description>
 <ExtendedData>
 <Data name="day_index"><value>24</value></Data>
 <Data name="date"><value>6/17</value></Data>
@@ -5114,7 +5030,7 @@
 <Data name="day_label"><value>Day23</value></Data>
 <Data name="segment"><value>荷蘭</value></Data>
 <Data name="route_title"><value>Utrecht→Haag→Rotterdam</value></Data>
-<Data name="sequence"><value>30</value></Data>
+<Data name="sequence"><value>31</value></Data>
 <Data name="place"><value>Euromast</value></Data>
 <Data name="query"><value>Euromast Rotterdam</value></Data>
 <Data name="latitude"><value>51.9054047</value></Data>
@@ -5125,9 +5041,9 @@
 <Point><coordinates>4.4666044,51.9054047,0</coordinates></Point>
 </Placemark>
 <Placemark>
-<name>6/17 Day23-31 Het Park</name>
+<name>6/17 Day23-32 Het Park</name>
 <styleUrl>#netherlands-point</styleUrl>
-<description><![CDATA[<table><tr><td><b>日期</b></td><td>6/17 星期三</td></tr><tr><td><b>區域</b></td><td>荷蘭</td></tr><tr><td><b>路線</b></td><td>Utrecht→Haag→Rotterdam</td></tr><tr><td><b>順序</b></td><td>31</td></tr><tr><td><b>查詢名</b></td><td>Het Park Rotterdam</td></tr></table><p><a href="https://www.google.com/maps/search/?api=1&amp;query=Het+Park+Rotterdam">Google Maps</a></p>]]></description>
+<description><![CDATA[<table><tr><td><b>日期</b></td><td>6/17 星期三</td></tr><tr><td><b>區域</b></td><td>荷蘭</td></tr><tr><td><b>路線</b></td><td>Utrecht→Haag→Rotterdam</td></tr><tr><td><b>順序</b></td><td>32</td></tr><tr><td><b>查詢名</b></td><td>Het Park Rotterdam</td></tr></table><p><a href="https://www.google.com/maps/search/?api=1&amp;query=Het+Park+Rotterdam">Google Maps</a></p>]]></description>
 <ExtendedData>
 <Data name="day_index"><value>24</value></Data>
 <Data name="date"><value>6/17</value></Data>
@@ -5135,7 +5051,7 @@
 <Data name="day_label"><value>Day23</value></Data>
 <Data name="segment"><value>荷蘭</value></Data>
 <Data name="route_title"><value>Utrecht→Haag→Rotterdam</value></Data>
-<Data name="sequence"><value>31</value></Data>
+<Data name="sequence"><value>32</value></Data>
 <Data name="place"><value>Het Park</value></Data>
 <Data name="query"><value>Het Park Rotterdam</value></Data>
 <Data name="latitude"><value>51.9061574</value></Data>
@@ -6238,9 +6154,9 @@
 <Point><coordinates>4.3553798,50.8240988,0</coordinates></Point>
 </Placemark>
 <Placemark>
-<name>6/20 Day26-09 Bruxelles-Central</name>
+<name>6/20 Day26-09 聖母教堂</name>
 <styleUrl>#belgium-point</styleUrl>
-<description><![CDATA[<table><tr><td><b>日期</b></td><td>6/20 星期六</td></tr><tr><td><b>區域</b></td><td>比利時</td></tr><tr><td><b>路線</b></td><td>Gent→Bruxelles</td></tr><tr><td><b>順序</b></td><td>9</td></tr><tr><td><b>查詢名</b></td><td>Brussels Central Station</td></tr></table><p><a href="https://www.google.com/maps/search/?api=1&amp;query=Brussels+Central+Station">Google Maps</a></p>]]></description>
+<description><![CDATA[<table><tr><td><b>日期</b></td><td>6/20 星期六</td></tr><tr><td><b>區域</b></td><td>比利時</td></tr><tr><td><b>路線</b></td><td>Gent→Bruxelles</td></tr><tr><td><b>順序</b></td><td>9</td></tr><tr><td><b>查詢名</b></td><td>Church of Our Lady of Victories at the Sablon Brussels</td></tr></table><p><a href="https://www.google.com/maps/search/?api=1&amp;query=Church+of+Our+Lady+of+Victories+at+the+Sablon+Brussels">Google Maps</a></p>]]></description>
 <ExtendedData>
 <Data name="day_index"><value>27</value></Data>
 <Data name="date"><value>6/20</value></Data>
@@ -6249,19 +6165,19 @@
 <Data name="segment"><value>比利時</value></Data>
 <Data name="route_title"><value>Gent→Bruxelles</value></Data>
 <Data name="sequence"><value>9</value></Data>
-<Data name="place"><value>Bruxelles-Central</value></Data>
-<Data name="query"><value>Brussels Central Station</value></Data>
-<Data name="latitude"><value>50.8454639</value></Data>
-<Data name="longitude"><value>4.3569867</value></Data>
-<Data name="google_maps_url"><value>https://www.google.com/maps/search/?api=1&amp;query=Brussels+Central+Station</value></Data>
-<Data name="source_text"><value>●14：30徒步赴中央車站Bruxelles-Central、藝術之丘Mont des Arts、馬格里特博物館Musée Magritte、</value></Data>
+<Data name="place"><value>聖母教堂</value></Data>
+<Data name="query"><value>Church of Our Lady of Victories at the Sablon Brussels</value></Data>
+<Data name="latitude"><value>50.8408395</value></Data>
+<Data name="longitude"><value>4.3562044</value></Data>
+<Data name="google_maps_url"><value>https://www.google.com/maps/search/?api=1&amp;query=Church+of+Our+Lady+of+Victories+at+the+Sablon+Brussels</value></Data>
+<Data name="source_text"><value>●14：30徒步赴市區Gerard Mercator銅像、聖母教堂Church of Our Lady of Victories at</value></Data>
 </ExtendedData>
-<Point><coordinates>4.3569867,50.8454639,0</coordinates></Point>
+<Point><coordinates>4.3562044,50.8408395,0</coordinates></Point>
 </Placemark>
 <Placemark>
-<name>6/20 Day26-10 Mont des Arts</name>
+<name>6/20 Day26-10 Musées Royaux des Beaux-Arts de Belgique</name>
 <styleUrl>#belgium-point</styleUrl>
-<description><![CDATA[<table><tr><td><b>日期</b></td><td>6/20 星期六</td></tr><tr><td><b>區域</b></td><td>比利時</td></tr><tr><td><b>路線</b></td><td>Gent→Bruxelles</td></tr><tr><td><b>順序</b></td><td>10</td></tr><tr><td><b>查詢名</b></td><td>Mont des Arts Brussels</td></tr></table><p><a href="https://www.google.com/maps/search/?api=1&amp;query=Mont+des+Arts+Brussels">Google Maps</a></p>]]></description>
+<description><![CDATA[<table><tr><td><b>日期</b></td><td>6/20 星期六</td></tr><tr><td><b>區域</b></td><td>比利時</td></tr><tr><td><b>路線</b></td><td>Gent→Bruxelles</td></tr><tr><td><b>順序</b></td><td>10</td></tr><tr><td><b>查詢名</b></td><td>Royal Museums of Fine Arts of Belgium Brussels</td></tr></table><p><a href="https://www.google.com/maps/search/?api=1&amp;query=Royal+Museums+of+Fine+Arts+of+Belgium+Brussels">Google Maps</a></p>]]></description>
 <ExtendedData>
 <Data name="day_index"><value>27</value></Data>
 <Data name="date"><value>6/20</value></Data>
@@ -6270,14 +6186,14 @@
 <Data name="segment"><value>比利時</value></Data>
 <Data name="route_title"><value>Gent→Bruxelles</value></Data>
 <Data name="sequence"><value>10</value></Data>
-<Data name="place"><value>Mont des Arts</value></Data>
-<Data name="query"><value>Mont des Arts Brussels</value></Data>
-<Data name="latitude"><value>50.8438626</value></Data>
-<Data name="longitude"><value>4.3567662</value></Data>
-<Data name="google_maps_url"><value>https://www.google.com/maps/search/?api=1&amp;query=Mont+des+Arts+Brussels</value></Data>
-<Data name="source_text"><value>●14：30徒步赴中央車站Bruxelles-Central、藝術之丘Mont des Arts、馬格里特博物館Musée Magritte、</value></Data>
+<Data name="place"><value>Musées Royaux des Beaux-Arts de Belgique</value></Data>
+<Data name="query"><value>Royal Museums of Fine Arts of Belgium Brussels</value></Data>
+<Data name="latitude"><value>50.8416804</value></Data>
+<Data name="longitude"><value>4.3582377</value></Data>
+<Data name="google_maps_url"><value>https://www.google.com/maps/search/?api=1&amp;query=Royal+Museums+of+Fine+Arts+of+Belgium+Brussels</value></Data>
+<Data name="source_text"><value>the Sablon、皇家美術館Musées Royaux des Beaux-Arts de Belgique、馬格里特博物館</value></Data>
 </ExtendedData>
-<Point><coordinates>4.3567662,50.8438626,0</coordinates></Point>
+<Point><coordinates>4.3582377,50.8416804,0</coordinates></Point>
 </Placemark>
 <Placemark>
 <name>6/20 Day26-11 Musée Magritte</name>
@@ -6296,7 +6212,7 @@
 <Data name="latitude"><value>50.8424182</value></Data>
 <Data name="longitude"><value>4.358796</value></Data>
 <Data name="google_maps_url"><value>https://www.google.com/maps/search/?api=1&amp;query=Magritte+Museum+Brussels</value></Data>
-<Data name="source_text"><value>●14：30徒步赴中央車站Bruxelles-Central、藝術之丘Mont des Arts、馬格里特博物館Musée Magritte、</value></Data>
+<Data name="source_text"><value>Musée Magritte、皇家廣場Place Royale Bruxelles、藝術之丘Mont des Arts、布魯塞爾王宮</value></Data>
 </ExtendedData>
 <Point><coordinates>4.358796,50.8424182,0</coordinates></Point>
 </Placemark>
@@ -6317,14 +6233,14 @@
 <Data name="latitude"><value>50.8422845</value></Data>
 <Data name="longitude"><value>4.359101</value></Data>
 <Data name="google_maps_url"><value>https://www.google.com/maps/search/?api=1&amp;query=Place+Royale+Brussels</value></Data>
-<Data name="source_text"><value>皇家廣場Place Royale Bruxelles、布魯塞爾王宮Palais Royal de Bruxelles（周邊有公園）、</value></Data>
+<Data name="source_text"><value>Musée Magritte、皇家廣場Place Royale Bruxelles、藝術之丘Mont des Arts、布魯塞爾王宮</value></Data>
 </ExtendedData>
 <Point><coordinates>4.359101,50.8422845,0</coordinates></Point>
 </Placemark>
 <Placemark>
-<name>6/20 Day26-13 Palais Royal de Bruxelles</name>
+<name>6/20 Day26-13 Mont des Arts</name>
 <styleUrl>#belgium-point</styleUrl>
-<description><![CDATA[<table><tr><td><b>日期</b></td><td>6/20 星期六</td></tr><tr><td><b>區域</b></td><td>比利時</td></tr><tr><td><b>路線</b></td><td>Gent→Bruxelles</td></tr><tr><td><b>順序</b></td><td>13</td></tr><tr><td><b>查詢名</b></td><td>Royal Palace of Brussels</td></tr></table><p><a href="https://www.google.com/maps/search/?api=1&amp;query=Royal+Palace+of+Brussels">Google Maps</a></p>]]></description>
+<description><![CDATA[<table><tr><td><b>日期</b></td><td>6/20 星期六</td></tr><tr><td><b>區域</b></td><td>比利時</td></tr><tr><td><b>路線</b></td><td>Gent→Bruxelles</td></tr><tr><td><b>順序</b></td><td>13</td></tr><tr><td><b>查詢名</b></td><td>Mont des Arts Brussels</td></tr></table><p><a href="https://www.google.com/maps/search/?api=1&amp;query=Mont+des+Arts+Brussels">Google Maps</a></p>]]></description>
 <ExtendedData>
 <Data name="day_index"><value>27</value></Data>
 <Data name="date"><value>6/20</value></Data>
@@ -6333,19 +6249,19 @@
 <Data name="segment"><value>比利時</value></Data>
 <Data name="route_title"><value>Gent→Bruxelles</value></Data>
 <Data name="sequence"><value>13</value></Data>
-<Data name="place"><value>Palais Royal de Bruxelles</value></Data>
-<Data name="query"><value>Royal Palace of Brussels</value></Data>
-<Data name="latitude"><value>50.8419</value></Data>
-<Data name="longitude"><value>4.362</value></Data>
-<Data name="google_maps_url"><value>https://www.google.com/maps/search/?api=1&amp;query=Royal+Palace+of+Brussels</value></Data>
-<Data name="source_text"><value>皇家廣場Place Royale Bruxelles、布魯塞爾王宮Palais Royal de Bruxelles（周邊有公園）、</value></Data>
+<Data name="place"><value>Mont des Arts</value></Data>
+<Data name="query"><value>Mont des Arts Brussels</value></Data>
+<Data name="latitude"><value>50.8438626</value></Data>
+<Data name="longitude"><value>4.3567662</value></Data>
+<Data name="google_maps_url"><value>https://www.google.com/maps/search/?api=1&amp;query=Mont+des+Arts+Brussels</value></Data>
+<Data name="source_text"><value>Musée Magritte、皇家廣場Place Royale Bruxelles、藝術之丘Mont des Arts、布魯塞爾王宮</value></Data>
 </ExtendedData>
-<Point><coordinates>4.362,50.8419,0</coordinates></Point>
+<Point><coordinates>4.3567662,50.8438626,0</coordinates></Point>
 </Placemark>
 <Placemark>
-<name>6/20 Day26-14 Musées Royaux des Beaux-Arts de Belgique</name>
+<name>6/20 Day26-14 Palais Royal de Bruxelles</name>
 <styleUrl>#belgium-point</styleUrl>
-<description><![CDATA[<table><tr><td><b>日期</b></td><td>6/20 星期六</td></tr><tr><td><b>區域</b></td><td>比利時</td></tr><tr><td><b>路線</b></td><td>Gent→Bruxelles</td></tr><tr><td><b>順序</b></td><td>14</td></tr><tr><td><b>查詢名</b></td><td>Royal Museums of Fine Arts of Belgium Brussels</td></tr></table><p><a href="https://www.google.com/maps/search/?api=1&amp;query=Royal+Museums+of+Fine+Arts+of+Belgium+Brussels">Google Maps</a></p>]]></description>
+<description><![CDATA[<table><tr><td><b>日期</b></td><td>6/20 星期六</td></tr><tr><td><b>區域</b></td><td>比利時</td></tr><tr><td><b>路線</b></td><td>Gent→Bruxelles</td></tr><tr><td><b>順序</b></td><td>14</td></tr><tr><td><b>查詢名</b></td><td>Royal Palace of Brussels</td></tr></table><p><a href="https://www.google.com/maps/search/?api=1&amp;query=Royal+Palace+of+Brussels">Google Maps</a></p>]]></description>
 <ExtendedData>
 <Data name="day_index"><value>27</value></Data>
 <Data name="date"><value>6/20</value></Data>
@@ -6354,19 +6270,19 @@
 <Data name="segment"><value>比利時</value></Data>
 <Data name="route_title"><value>Gent→Bruxelles</value></Data>
 <Data name="sequence"><value>14</value></Data>
-<Data name="place"><value>Musées Royaux des Beaux-Arts de Belgique</value></Data>
-<Data name="query"><value>Royal Museums of Fine Arts of Belgium Brussels</value></Data>
-<Data name="latitude"><value>50.8416804</value></Data>
-<Data name="longitude"><value>4.3582377</value></Data>
-<Data name="google_maps_url"><value>https://www.google.com/maps/search/?api=1&amp;query=Royal+Museums+of+Fine+Arts+of+Belgium+Brussels</value></Data>
-<Data name="source_text"><value>皇家美術博物館Musées Royaux des Beaux-Arts de Belgique、聖母教堂Church of Our Lady of Victories at the Sablon、</value></Data>
+<Data name="place"><value>Palais Royal de Bruxelles</value></Data>
+<Data name="query"><value>Royal Palace of Brussels</value></Data>
+<Data name="latitude"><value>50.8419</value></Data>
+<Data name="longitude"><value>4.362</value></Data>
+<Data name="google_maps_url"><value>https://www.google.com/maps/search/?api=1&amp;query=Royal+Palace+of+Brussels</value></Data>
+<Data name="source_text"><value>Palais Royal de Bruxelles（北側有公園）、中央車站Bruxelles-Central、</value></Data>
 </ExtendedData>
-<Point><coordinates>4.3582377,50.8416804,0</coordinates></Point>
+<Point><coordinates>4.362,50.8419,0</coordinates></Point>
 </Placemark>
 <Placemark>
-<name>6/20 Day26-15 聖母教堂Church of Our Lady of Victories at the Sablon</name>
+<name>6/20 Day26-15 Bruxelles-Central</name>
 <styleUrl>#belgium-point</styleUrl>
-<description><![CDATA[<table><tr><td><b>日期</b></td><td>6/20 星期六</td></tr><tr><td><b>區域</b></td><td>比利時</td></tr><tr><td><b>路線</b></td><td>Gent→Bruxelles</td></tr><tr><td><b>順序</b></td><td>15</td></tr><tr><td><b>查詢名</b></td><td>Church of Our Lady of Victories at the Sablon Brussels</td></tr></table><p><a href="https://www.google.com/maps/search/?api=1&amp;query=Church+of+Our+Lady+of+Victories+at+the+Sablon+Brussels">Google Maps</a></p>]]></description>
+<description><![CDATA[<table><tr><td><b>日期</b></td><td>6/20 星期六</td></tr><tr><td><b>區域</b></td><td>比利時</td></tr><tr><td><b>路線</b></td><td>Gent→Bruxelles</td></tr><tr><td><b>順序</b></td><td>15</td></tr><tr><td><b>查詢名</b></td><td>Brussels Central Station</td></tr></table><p><a href="https://www.google.com/maps/search/?api=1&amp;query=Brussels+Central+Station">Google Maps</a></p>]]></description>
 <ExtendedData>
 <Data name="day_index"><value>27</value></Data>
 <Data name="date"><value>6/20</value></Data>
@@ -6375,14 +6291,14 @@
 <Data name="segment"><value>比利時</value></Data>
 <Data name="route_title"><value>Gent→Bruxelles</value></Data>
 <Data name="sequence"><value>15</value></Data>
-<Data name="place"><value>聖母教堂Church of Our Lady of Victories at the Sablon</value></Data>
-<Data name="query"><value>Church of Our Lady of Victories at the Sablon Brussels</value></Data>
-<Data name="latitude"><value>50.8408395</value></Data>
-<Data name="longitude"><value>4.3562044</value></Data>
-<Data name="google_maps_url"><value>https://www.google.com/maps/search/?api=1&amp;query=Church+of+Our+Lady+of+Victories+at+the+Sablon+Brussels</value></Data>
-<Data name="source_text"><value>皇家美術博物館Musées Royaux des Beaux-Arts de Belgique、聖母教堂Church of Our Lady of Victories at the Sablon、</value></Data>
+<Data name="place"><value>Bruxelles-Central</value></Data>
+<Data name="query"><value>Brussels Central Station</value></Data>
+<Data name="latitude"><value>50.8454639</value></Data>
+<Data name="longitude"><value>4.3569867</value></Data>
+<Data name="google_maps_url"><value>https://www.google.com/maps/search/?api=1&amp;query=Brussels+Central+Station</value></Data>
+<Data name="source_text"><value>Palais Royal de Bruxelles（北側有公園）、中央車站Bruxelles-Central、</value></Data>
 </ExtendedData>
-<Point><coordinates>4.3562044,50.8408395,0</coordinates></Point>
+<Point><coordinates>4.3569867,50.8454639,0</coordinates></Point>
 </Placemark>
 <Placemark>
 <name>6/21 Day27-01 La Monnaie</name>
@@ -6401,7 +6317,7 @@
 <Data name="latitude"><value>50.8496004</value></Data>
 <Data name="longitude"><value>4.3542408</value></Data>
 <Data name="google_maps_url"><value>https://www.google.com/maps/search/?api=1&amp;query=La+Monnaie+Brussels</value></Data>
-<Data name="source_text"><value>●皇家鑄幣局劇院La Monnaie、尿尿小妹Jeanneke Pis、聖休伯特拱廊街Galeries Royales Saint</value></Data>
+<Data name="source_text"><value>●皇家鑄幣局劇院La Monnaie、尿尿小妹Jeanneke Pis、聖休伯特拱廊街Galeries Royales Saint Hubert、布魯塞爾大廣場Grand-Place --Unesco（市政廳、城市博物館）、尿尿小童Manneken</value></Data>
 </ExtendedData>
 <Point><coordinates>4.3542408,50.8496004,0</coordinates></Point>
 </Placemark>
@@ -6422,7 +6338,7 @@
 <Data name="latitude"><value>50.8485237</value></Data>
 <Data name="longitude"><value>4.3541145</value></Data>
 <Data name="google_maps_url"><value>https://www.google.com/maps/search/?api=1&amp;query=Jeanneke+Pis+Brussels</value></Data>
-<Data name="source_text"><value>●皇家鑄幣局劇院La Monnaie、尿尿小妹Jeanneke Pis、聖休伯特拱廊街Galeries Royales Saint</value></Data>
+<Data name="source_text"><value>●皇家鑄幣局劇院La Monnaie、尿尿小妹Jeanneke Pis、聖休伯特拱廊街Galeries Royales Saint Hubert、布魯塞爾大廣場Grand-Place --Unesco（市政廳、城市博物館）、尿尿小童Manneken</value></Data>
 </ExtendedData>
 <Point><coordinates>4.3541145,50.8485237,0</coordinates></Point>
 </Placemark>
@@ -6443,7 +6359,7 @@
 <Data name="latitude"><value>50.848192</value></Data>
 <Data name="longitude"><value>4.3551287</value></Data>
 <Data name="google_maps_url"><value>https://www.google.com/maps/search/?api=1&amp;query=Royal+Gallery+of+Saint+Hubert+Brussels</value></Data>
-<Data name="source_text"><value>●皇家鑄幣局劇院La Monnaie、尿尿小妹Jeanneke Pis、聖休伯特拱廊街Galeries Royales Saint</value></Data>
+<Data name="source_text"><value>●皇家鑄幣局劇院La Monnaie、尿尿小妹Jeanneke Pis、聖休伯特拱廊街Galeries Royales Saint Hubert、布魯塞爾大廣場Grand-Place --Unesco（市政廳、城市博物館）、尿尿小童Manneken</value></Data>
 </ExtendedData>
 <Point><coordinates>4.3551287,50.848192,0</coordinates></Point>
 </Placemark>
@@ -6464,7 +6380,7 @@
 <Data name="latitude"><value>50.8467139</value></Data>
 <Data name="longitude"><value>4.3525151</value></Data>
 <Data name="google_maps_url"><value>https://www.google.com/maps/search/?api=1&amp;query=Grand+Place+Brussels</value></Data>
-<Data name="source_text"><value>Hubert、布魯塞爾大廣場Grand-Place --Unesco（市政廳、城市博物館）、尿尿小童Manneken</value></Data>
+<Data name="source_text"><value>●皇家鑄幣局劇院La Monnaie、尿尿小妹Jeanneke Pis、聖休伯特拱廊街Galeries Royales Saint Hubert、布魯塞爾大廣場Grand-Place --Unesco（市政廳、城市博物館）、尿尿小童Manneken</value></Data>
 </ExtendedData>
 <Point><coordinates>4.3525151,50.8467139,0</coordinates></Point>
 </Placemark>
@@ -6485,7 +6401,7 @@
 <Data name="latitude"><value>50.8449861</value></Data>
 <Data name="longitude"><value>4.3499932</value></Data>
 <Data name="google_maps_url"><value>https://www.google.com/maps/search/?api=1&amp;query=Manneken+Pis+Brussels</value></Data>
-<Data name="source_text"><value>Hubert、布魯塞爾大廣場Grand-Place --Unesco（市政廳、城市博物館）、尿尿小童Manneken</value></Data>
+<Data name="source_text"><value>●皇家鑄幣局劇院La Monnaie、尿尿小妹Jeanneke Pis、聖休伯特拱廊街Galeries Royales Saint Hubert、布魯塞爾大廣場Grand-Place --Unesco（市政廳、城市博物館）、尿尿小童Manneken</value></Data>
 </ExtendedData>
 <Point><coordinates>4.3499932,50.8449861,0</coordinates></Point>
 </Placemark>
@@ -6548,7 +6464,7 @@
 <Data name="latitude"><value>52.1594747</value></Data>
 <Data name="longitude"><value>4.4908843</value></Data>
 <Data name="google_maps_url"><value>https://www.google.com/maps/search/?api=1&amp;query=Leiden+Netherlands</value></Data>
-<Data name="source_text"><value>※ 12：30行191Km 2h10 Leiden萊登：</value></Data>
+<Data name="source_text"><value>※ 12：30行191Km 14：40抵Leiden萊登：</value></Data>
 </ExtendedData>
 <Point><coordinates>4.4908843,52.1594747,0</coordinates></Point>
 </Placemark>
