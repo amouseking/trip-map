@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <kml xmlns="http://www.opengis.net/kml/2.2">
 <Document>
-<name>2026 蘇格蘭丹麥荷比自助遊行程 7版 - 景點點位</name>
+<name>2026 蘇格蘭丹麥荷比自助遊行程 7.1版 - 景點點位</name>
 <Style id="scotland-point"><IconStyle><color>ffED3A7C</color><scale>0.85</scale></IconStyle></Style>
 <Style id="scotland-line"><LineStyle><color>ccED3A7C</color><width>4</width></LineStyle></Style>
 <Style id="denmark-point"><IconStyle><color>ff577804</color><scale>0.85</scale></IconStyle></Style>
@@ -4138,9 +4138,9 @@
 <Point><coordinates>5.9454656,52.2337719,0</coordinates></Point>
 </Placemark>
 <Placemark>
-<name>6/16 Day22-03 De Hoge Veluwe高費呂韋森林國家公園</name>
+<name>6/16 Day22-03 Kasteel de Haar</name>
 <styleUrl>#netherlands-point</styleUrl>
-<description><![CDATA[<table><tr><td><b>日期</b></td><td>6/16 星期二</td></tr><tr><td><b>區域</b></td><td>荷蘭</td></tr><tr><td><b>路線</b></td><td>羊角村→190Km→Utrecht</td></tr><tr><td><b>順序</b></td><td>3</td></tr><tr><td><b>查詢名</b></td><td>De Hoge Veluwe National Park</td></tr></table><p><a href="https://www.google.com/maps/search/?api=1&amp;query=De+Hoge+Veluwe+National+Park">Google Maps</a></p>]]></description>
+<description><![CDATA[<table><tr><td><b>日期</b></td><td>6/16 星期二</td></tr><tr><td><b>區域</b></td><td>荷蘭</td></tr><tr><td><b>路線</b></td><td>羊角村→190Km→Utrecht</td></tr><tr><td><b>順序</b></td><td>3</td></tr><tr><td><b>查詢名</b></td><td>Kasteel de Haar</td></tr></table><p><a href="https://www.google.com/maps/search/?api=1&amp;query=Kasteel+de+Haar">Google Maps</a></p>]]></description>
 <ExtendedData>
 <Data name="day_index"><value>23</value></Data>
 <Data name="date"><value>6/16</value></Data>
@@ -4149,69 +4149,6 @@
 <Data name="segment"><value>荷蘭</value></Data>
 <Data name="route_title"><value>羊角村→190Km→Utrecht</value></Data>
 <Data name="sequence"><value>3</value></Data>
-<Data name="place"><value>De Hoge Veluwe高費呂韋森林國家公園</value></Data>
-<Data name="query"><value>De Hoge Veluwe National Park</value></Data>
-<Data name="latitude"><value>52.0797058</value></Data>
-<Data name="longitude"><value>5.8310773</value></Data>
-<Data name="google_maps_url"><value>https://www.google.com/maps/search/?api=1&amp;query=De+Hoge+Veluwe+National+Park</value></Data>
-<Data name="source_text"><value>※ 12：00行23Km De Hoge Veluwe高費呂韋森林國家公園，13.4歐 1.5h，有「梵谷森林」之別稱，</value></Data>
-</ExtendedData>
-<Point><coordinates>5.8310773,52.0797058,0</coordinates></Point>
-</Placemark>
-<Placemark>
-<name>6/16 Day22-04 Museonder地下生態博物館</name>
-<styleUrl>#netherlands-point</styleUrl>
-<description><![CDATA[<table><tr><td><b>日期</b></td><td>6/16 星期二</td></tr><tr><td><b>區域</b></td><td>荷蘭</td></tr><tr><td><b>路線</b></td><td>羊角村→190Km→Utrecht</td></tr><tr><td><b>順序</b></td><td>4</td></tr><tr><td><b>查詢名</b></td><td>Museonder De Hoge Veluwe</td></tr></table><p><a href="https://www.google.com/maps/search/?api=1&amp;query=Museonder+De+Hoge+Veluwe">Google Maps</a></p>]]></description>
-<ExtendedData>
-<Data name="day_index"><value>23</value></Data>
-<Data name="date"><value>6/16</value></Data>
-<Data name="weekday"><value>星期二</value></Data>
-<Data name="day_label"><value>Day22</value></Data>
-<Data name="segment"><value>荷蘭</value></Data>
-<Data name="route_title"><value>羊角村→190Km→Utrecht</value></Data>
-<Data name="sequence"><value>4</value></Data>
-<Data name="place"><value>Museonder地下生態博物館</value></Data>
-<Data name="query"><value>Museonder De Hoge Veluwe</value></Data>
-<Data name="latitude"><value>52.098069</value></Data>
-<Data name="longitude"><value>5.829171</value></Data>
-<Data name="google_maps_url"><value>https://www.google.com/maps/search/?api=1&amp;query=Museonder+De+Hoge+Veluwe</value></Data>
-<Data name="source_text"><value>可免費租腳踏車。Museonder地下生態博物館（免費），</value></Data>
-</ExtendedData>
-<Point><coordinates>5.829171,52.098069,0</coordinates></Point>
-</Placemark>
-<Placemark>
-<name>6/16 Day22-05 庫勒慕勒美術館</name>
-<styleUrl>#netherlands-point</styleUrl>
-<description><![CDATA[<table><tr><td><b>日期</b></td><td>6/16 星期二</td></tr><tr><td><b>區域</b></td><td>荷蘭</td></tr><tr><td><b>路線</b></td><td>羊角村→190Km→Utrecht</td></tr><tr><td><b>順序</b></td><td>5</td></tr><tr><td><b>查詢名</b></td><td>Kröller-Müller Museum</td></tr></table><p><a href="https://www.google.com/maps/search/?api=1&amp;query=Kr%C3%B6ller-M%C3%BCller+Museum">Google Maps</a></p>]]></description>
-<ExtendedData>
-<Data name="day_index"><value>23</value></Data>
-<Data name="date"><value>6/16</value></Data>
-<Data name="weekday"><value>星期二</value></Data>
-<Data name="day_label"><value>Day22</value></Data>
-<Data name="segment"><value>荷蘭</value></Data>
-<Data name="route_title"><value>羊角村→190Km→Utrecht</value></Data>
-<Data name="sequence"><value>5</value></Data>
-<Data name="place"><value>庫勒慕勒美術館</value></Data>
-<Data name="query"><value>Kröller-Müller Museum</value></Data>
-<Data name="latitude"><value>52.0959135</value></Data>
-<Data name="longitude"><value>5.8178298</value></Data>
-<Data name="google_maps_url"><value>https://www.google.com/maps/search/?api=1&amp;query=Kr%C3%B6ller-M%C3%BCller+Museum</value></Data>
-<Data name="source_text"><value>◎庫勒慕勒美術館 Kröller Müller Museum 珍藏許多梵谷作品，13.5歐 1.5h。博物館四周展示</value></Data>
-</ExtendedData>
-<Point><coordinates>5.8178298,52.0959135,0</coordinates></Point>
-</Placemark>
-<Placemark>
-<name>6/16 Day22-06 Kasteel de Haar</name>
-<styleUrl>#netherlands-point</styleUrl>
-<description><![CDATA[<table><tr><td><b>日期</b></td><td>6/16 星期二</td></tr><tr><td><b>區域</b></td><td>荷蘭</td></tr><tr><td><b>路線</b></td><td>羊角村→190Km→Utrecht</td></tr><tr><td><b>順序</b></td><td>6</td></tr><tr><td><b>查詢名</b></td><td>Kasteel de Haar</td></tr></table><p><a href="https://www.google.com/maps/search/?api=1&amp;query=Kasteel+de+Haar">Google Maps</a></p>]]></description>
-<ExtendedData>
-<Data name="day_index"><value>23</value></Data>
-<Data name="date"><value>6/16</value></Data>
-<Data name="weekday"><value>星期二</value></Data>
-<Data name="day_label"><value>Day22</value></Data>
-<Data name="segment"><value>荷蘭</value></Data>
-<Data name="route_title"><value>羊角村→190Km→Utrecht</value></Data>
-<Data name="sequence"><value>6</value></Data>
 <Data name="place"><value>Kasteel de Haar</value></Data>
 <Data name="query"><value>Kasteel de Haar</value></Data>
 <Data name="latitude"><value>52.1214446</value></Data>
@@ -4222,9 +4159,9 @@
 <Point><coordinates>4.9862156,52.1214446,0</coordinates></Point>
 </Placemark>
 <Placemark>
-<name>6/16 Day22-07 Utrecht烏特勒支</name>
+<name>6/16 Day22-04 Utrecht烏特勒支</name>
 <styleUrl>#netherlands-point</styleUrl>
-<description><![CDATA[<table><tr><td><b>日期</b></td><td>6/16 星期二</td></tr><tr><td><b>區域</b></td><td>荷蘭</td></tr><tr><td><b>路線</b></td><td>羊角村→190Km→Utrecht</td></tr><tr><td><b>順序</b></td><td>7</td></tr><tr><td><b>查詢名</b></td><td>Utrecht Netherlands</td></tr></table><p><a href="https://www.google.com/maps/search/?api=1&amp;query=Utrecht+Netherlands">Google Maps</a></p>]]></description>
+<description><![CDATA[<table><tr><td><b>日期</b></td><td>6/16 星期二</td></tr><tr><td><b>區域</b></td><td>荷蘭</td></tr><tr><td><b>路線</b></td><td>羊角村→190Km→Utrecht</td></tr><tr><td><b>順序</b></td><td>4</td></tr><tr><td><b>查詢名</b></td><td>Utrecht Netherlands</td></tr></table><p><a href="https://www.google.com/maps/search/?api=1&amp;query=Utrecht+Netherlands">Google Maps</a></p>]]></description>
 <ExtendedData>
 <Data name="day_index"><value>23</value></Data>
 <Data name="date"><value>6/16</value></Data>
@@ -4232,7 +4169,7 @@
 <Data name="day_label"><value>Day22</value></Data>
 <Data name="segment"><value>荷蘭</value></Data>
 <Data name="route_title"><value>羊角村→190Km→Utrecht</value></Data>
-<Data name="sequence"><value>7</value></Data>
+<Data name="sequence"><value>4</value></Data>
 <Data name="place"><value>Utrecht烏特勒支</value></Data>
 <Data name="query"><value>Utrecht Netherlands</value></Data>
 <Data name="latitude"><value>52.0907006</value></Data>
@@ -4243,9 +4180,9 @@
 <Point><coordinates>5.1215634,52.0907006,0</coordinates></Point>
 </Placemark>
 <Placemark>
-<name>6/16 Day22-08 聖馬丁主教座堂Domkerk</name>
+<name>6/16 Day22-05 聖馬丁主教座堂Domkerk</name>
 <styleUrl>#netherlands-point</styleUrl>
-<description><![CDATA[<table><tr><td><b>日期</b></td><td>6/16 星期二</td></tr><tr><td><b>區域</b></td><td>荷蘭</td></tr><tr><td><b>路線</b></td><td>羊角村→190Km→Utrecht</td></tr><tr><td><b>順序</b></td><td>8</td></tr><tr><td><b>查詢名</b></td><td>Domkerk Utrecht</td></tr></table><p><a href="https://www.google.com/maps/search/?api=1&amp;query=Domkerk+Utrecht">Google Maps</a></p>]]></description>
+<description><![CDATA[<table><tr><td><b>日期</b></td><td>6/16 星期二</td></tr><tr><td><b>區域</b></td><td>荷蘭</td></tr><tr><td><b>路線</b></td><td>羊角村→190Km→Utrecht</td></tr><tr><td><b>順序</b></td><td>5</td></tr><tr><td><b>查詢名</b></td><td>Domkerk Utrecht</td></tr></table><p><a href="https://www.google.com/maps/search/?api=1&amp;query=Domkerk+Utrecht">Google Maps</a></p>]]></description>
 <ExtendedData>
 <Data name="day_index"><value>23</value></Data>
 <Data name="date"><value>6/16</value></Data>
@@ -4253,7 +4190,7 @@
 <Data name="day_label"><value>Day22</value></Data>
 <Data name="segment"><value>荷蘭</value></Data>
 <Data name="route_title"><value>羊角村→190Km→Utrecht</value></Data>
-<Data name="sequence"><value>8</value></Data>
+<Data name="sequence"><value>5</value></Data>
 <Data name="place"><value>聖馬丁主教座堂Domkerk</value></Data>
 <Data name="query"><value>Domkerk Utrecht</value></Data>
 <Data name="latitude"><value>52.0909</value></Data>
@@ -4264,9 +4201,9 @@
 <Point><coordinates>5.1217,52.0909,0</coordinates></Point>
 </Placemark>
 <Placemark>
-<name>6/16 Day22-09 Domtoren</name>
+<name>6/16 Day22-06 Domtoren</name>
 <styleUrl>#netherlands-point</styleUrl>
-<description><![CDATA[<table><tr><td><b>日期</b></td><td>6/16 星期二</td></tr><tr><td><b>區域</b></td><td>荷蘭</td></tr><tr><td><b>路線</b></td><td>羊角村→190Km→Utrecht</td></tr><tr><td><b>順序</b></td><td>9</td></tr><tr><td><b>查詢名</b></td><td>Dom Tower Utrecht</td></tr></table><p><a href="https://www.google.com/maps/search/?api=1&amp;query=Dom+Tower+Utrecht">Google Maps</a></p>]]></description>
+<description><![CDATA[<table><tr><td><b>日期</b></td><td>6/16 星期二</td></tr><tr><td><b>區域</b></td><td>荷蘭</td></tr><tr><td><b>路線</b></td><td>羊角村→190Km→Utrecht</td></tr><tr><td><b>順序</b></td><td>6</td></tr><tr><td><b>查詢名</b></td><td>Dom Tower Utrecht</td></tr></table><p><a href="https://www.google.com/maps/search/?api=1&amp;query=Dom+Tower+Utrecht">Google Maps</a></p>]]></description>
 <ExtendedData>
 <Data name="day_index"><value>23</value></Data>
 <Data name="date"><value>6/16</value></Data>
@@ -4274,7 +4211,7 @@
 <Data name="day_label"><value>Day22</value></Data>
 <Data name="segment"><value>荷蘭</value></Data>
 <Data name="route_title"><value>羊角村→190Km→Utrecht</value></Data>
-<Data name="sequence"><value>9</value></Data>
+<Data name="sequence"><value>6</value></Data>
 <Data name="place"><value>Domtoren</value></Data>
 <Data name="query"><value>Dom Tower Utrecht</value></Data>
 <Data name="latitude"><value>52.0906531</value></Data>
@@ -4285,9 +4222,9 @@
 <Point><coordinates>5.1213086,52.0906531,0</coordinates></Point>
 </Placemark>
 <Placemark>
-<name>6/16 Day22-10 Nationaal Museum van Speelklok</name>
+<name>6/16 Day22-07 Nationaal Museum van Speelklok</name>
 <styleUrl>#netherlands-point</styleUrl>
-<description><![CDATA[<table><tr><td><b>日期</b></td><td>6/16 星期二</td></tr><tr><td><b>區域</b></td><td>荷蘭</td></tr><tr><td><b>路線</b></td><td>羊角村→190Km→Utrecht</td></tr><tr><td><b>順序</b></td><td>10</td></tr><tr><td><b>查詢名</b></td><td>Museum Speelklok Utrecht</td></tr></table><p><a href="https://www.google.com/maps/search/?api=1&amp;query=Museum+Speelklok+Utrecht">Google Maps</a></p>]]></description>
+<description><![CDATA[<table><tr><td><b>日期</b></td><td>6/16 星期二</td></tr><tr><td><b>區域</b></td><td>荷蘭</td></tr><tr><td><b>路線</b></td><td>羊角村→190Km→Utrecht</td></tr><tr><td><b>順序</b></td><td>7</td></tr><tr><td><b>查詢名</b></td><td>Museum Speelklok Utrecht</td></tr></table><p><a href="https://www.google.com/maps/search/?api=1&amp;query=Museum+Speelklok+Utrecht">Google Maps</a></p>]]></description>
 <ExtendedData>
 <Data name="day_index"><value>23</value></Data>
 <Data name="date"><value>6/16</value></Data>
@@ -4295,7 +4232,7 @@
 <Data name="day_label"><value>Day22</value></Data>
 <Data name="segment"><value>荷蘭</value></Data>
 <Data name="route_title"><value>羊角村→190Km→Utrecht</value></Data>
-<Data name="sequence"><value>10</value></Data>
+<Data name="sequence"><value>7</value></Data>
 <Data name="place"><value>Nationaal Museum van Speelklok</value></Data>
 <Data name="query"><value>Museum Speelklok Utrecht</value></Data>
 <Data name="latitude"><value>52.0907282</value></Data>
@@ -4306,9 +4243,9 @@
 <Point><coordinates>5.1194134,52.0907282,0</coordinates></Point>
 </Placemark>
 <Placemark>
-<name>6/16 Day22-11 中央火車站</name>
+<name>6/16 Day22-08 中央火車站</name>
 <styleUrl>#netherlands-point</styleUrl>
-<description><![CDATA[<table><tr><td><b>日期</b></td><td>6/16 星期二</td></tr><tr><td><b>區域</b></td><td>荷蘭</td></tr><tr><td><b>路線</b></td><td>羊角村→190Km→Utrecht</td></tr><tr><td><b>順序</b></td><td>11</td></tr><tr><td><b>查詢名</b></td><td>Utrecht Centraal</td></tr></table><p><a href="https://www.google.com/maps/search/?api=1&amp;query=Utrecht+Centraal">Google Maps</a></p>]]></description>
+<description><![CDATA[<table><tr><td><b>日期</b></td><td>6/16 星期二</td></tr><tr><td><b>區域</b></td><td>荷蘭</td></tr><tr><td><b>路線</b></td><td>羊角村→190Km→Utrecht</td></tr><tr><td><b>順序</b></td><td>8</td></tr><tr><td><b>查詢名</b></td><td>Utrecht Centraal</td></tr></table><p><a href="https://www.google.com/maps/search/?api=1&amp;query=Utrecht+Centraal">Google Maps</a></p>]]></description>
 <ExtendedData>
 <Data name="day_index"><value>23</value></Data>
 <Data name="date"><value>6/16</value></Data>
@@ -4316,7 +4253,7 @@
 <Data name="day_label"><value>Day22</value></Data>
 <Data name="segment"><value>荷蘭</value></Data>
 <Data name="route_title"><value>羊角村→190Km→Utrecht</value></Data>
-<Data name="sequence"><value>11</value></Data>
+<Data name="sequence"><value>8</value></Data>
 <Data name="place"><value>中央火車站</value></Data>
 <Data name="query"><value>Utrecht Centraal</value></Data>
 <Data name="latitude"><value>52.089444</value></Data>
@@ -4327,9 +4264,9 @@
 <Point><coordinates>5.110278,52.089444,0</coordinates></Point>
 </Placemark>
 <Placemark>
-<name>6/16 Day22-12 Hoog Catharijne</name>
+<name>6/16 Day22-09 Hoog Catharijne</name>
 <styleUrl>#netherlands-point</styleUrl>
-<description><![CDATA[<table><tr><td><b>日期</b></td><td>6/16 星期二</td></tr><tr><td><b>區域</b></td><td>荷蘭</td></tr><tr><td><b>路線</b></td><td>羊角村→190Km→Utrecht</td></tr><tr><td><b>順序</b></td><td>12</td></tr><tr><td><b>查詢名</b></td><td>Hoog Catharijne Utrecht</td></tr></table><p><a href="https://www.google.com/maps/search/?api=1&amp;query=Hoog+Catharijne+Utrecht">Google Maps</a></p>]]></description>
+<description><![CDATA[<table><tr><td><b>日期</b></td><td>6/16 星期二</td></tr><tr><td><b>區域</b></td><td>荷蘭</td></tr><tr><td><b>路線</b></td><td>羊角村→190Km→Utrecht</td></tr><tr><td><b>順序</b></td><td>9</td></tr><tr><td><b>查詢名</b></td><td>Hoog Catharijne Utrecht</td></tr></table><p><a href="https://www.google.com/maps/search/?api=1&amp;query=Hoog+Catharijne+Utrecht">Google Maps</a></p>]]></description>
 <ExtendedData>
 <Data name="day_index"><value>23</value></Data>
 <Data name="date"><value>6/16</value></Data>
@@ -4337,7 +4274,7 @@
 <Data name="day_label"><value>Day22</value></Data>
 <Data name="segment"><value>荷蘭</value></Data>
 <Data name="route_title"><value>羊角村→190Km→Utrecht</value></Data>
-<Data name="sequence"><value>12</value></Data>
+<Data name="sequence"><value>9</value></Data>
 <Data name="place"><value>Hoog Catharijne</value></Data>
 <Data name="query"><value>Hoog Catharijne Utrecht</value></Data>
 <Data name="latitude"><value>52.0908341</value></Data>
@@ -4348,9 +4285,9 @@
 <Point><coordinates>5.111988,52.0908341,0</coordinates></Point>
 </Placemark>
 <Placemark>
-<name>6/16 Day22-13 TivoliVredenburg</name>
+<name>6/16 Day22-10 TivoliVredenburg</name>
 <styleUrl>#netherlands-point</styleUrl>
-<description><![CDATA[<table><tr><td><b>日期</b></td><td>6/16 星期二</td></tr><tr><td><b>區域</b></td><td>荷蘭</td></tr><tr><td><b>路線</b></td><td>羊角村→190Km→Utrecht</td></tr><tr><td><b>順序</b></td><td>13</td></tr><tr><td><b>查詢名</b></td><td>TivoliVredenburg Utrecht</td></tr></table><p><a href="https://www.google.com/maps/search/?api=1&amp;query=TivoliVredenburg+Utrecht">Google Maps</a></p>]]></description>
+<description><![CDATA[<table><tr><td><b>日期</b></td><td>6/16 星期二</td></tr><tr><td><b>區域</b></td><td>荷蘭</td></tr><tr><td><b>路線</b></td><td>羊角村→190Km→Utrecht</td></tr><tr><td><b>順序</b></td><td>10</td></tr><tr><td><b>查詢名</b></td><td>TivoliVredenburg Utrecht</td></tr></table><p><a href="https://www.google.com/maps/search/?api=1&amp;query=TivoliVredenburg+Utrecht">Google Maps</a></p>]]></description>
 <ExtendedData>
 <Data name="day_index"><value>23</value></Data>
 <Data name="date"><value>6/16</value></Data>
@@ -4358,7 +4295,7 @@
 <Data name="day_label"><value>Day22</value></Data>
 <Data name="segment"><value>荷蘭</value></Data>
 <Data name="route_title"><value>羊角村→190Km→Utrecht</value></Data>
-<Data name="sequence"><value>13</value></Data>
+<Data name="sequence"><value>10</value></Data>
 <Data name="place"><value>TivoliVredenburg</value></Data>
 <Data name="query"><value>TivoliVredenburg Utrecht</value></Data>
 <Data name="latitude"><value>52.0924542</value></Data>
@@ -4369,9 +4306,9 @@
 <Point><coordinates>5.1127685,52.0924542,0</coordinates></Point>
 </Placemark>
 <Placemark>
-<name>6/16 Day22-14 Museum Catharijne convent</name>
+<name>6/16 Day22-11 Museum Catharijne convent</name>
 <styleUrl>#netherlands-point</styleUrl>
-<description><![CDATA[<table><tr><td><b>日期</b></td><td>6/16 星期二</td></tr><tr><td><b>區域</b></td><td>荷蘭</td></tr><tr><td><b>路線</b></td><td>羊角村→190Km→Utrecht</td></tr><tr><td><b>順序</b></td><td>14</td></tr><tr><td><b>查詢名</b></td><td>Museum Catharijneconvent Utrecht</td></tr></table><p><a href="https://www.google.com/maps/search/?api=1&amp;query=Museum+Catharijneconvent+Utrecht">Google Maps</a></p>]]></description>
+<description><![CDATA[<table><tr><td><b>日期</b></td><td>6/16 星期二</td></tr><tr><td><b>區域</b></td><td>荷蘭</td></tr><tr><td><b>路線</b></td><td>羊角村→190Km→Utrecht</td></tr><tr><td><b>順序</b></td><td>11</td></tr><tr><td><b>查詢名</b></td><td>Museum Catharijneconvent Utrecht</td></tr></table><p><a href="https://www.google.com/maps/search/?api=1&amp;query=Museum+Catharijneconvent+Utrecht">Google Maps</a></p>]]></description>
 <ExtendedData>
 <Data name="day_index"><value>23</value></Data>
 <Data name="date"><value>6/16</value></Data>
@@ -4379,7 +4316,7 @@
 <Data name="day_label"><value>Day22</value></Data>
 <Data name="segment"><value>荷蘭</value></Data>
 <Data name="route_title"><value>羊角村→190Km→Utrecht</value></Data>
-<Data name="sequence"><value>14</value></Data>
+<Data name="sequence"><value>11</value></Data>
 <Data name="place"><value>Museum Catharijne convent</value></Data>
 <Data name="query"><value>Museum Catharijneconvent Utrecht</value></Data>
 <Data name="latitude"><value>52.0874931</value></Data>
